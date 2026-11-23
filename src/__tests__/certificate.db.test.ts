@@ -21,7 +21,7 @@ import {
   preparaCaricamentoById, confermaCaricamentoById,
 } from "@/features/certificates/lifecycle";
 import { EMAIL_VENDITE } from "@/features/billing/notifica-vendita";
-import { salvaAnagrafica, leggiAnagrafica, anagraficaBloccata } from "@/features/certificates/anagrafica";
+import { salvaAnagrafica, leggiAnagrafica, anagraficaBloccata, correggiAnagraficaAttestato } from "@/features/certificates/anagrafica";
 import { isStorageConfigured, deleteCertificatePdf } from "@/lib/supabase/storage";
 import { verifyChain } from "@/features/audit/log";
 
@@ -164,6 +164,23 @@ describe("Certificati — provvisorio, accreditato caricato, verifica", () => {
     await expect(salvaAnagrafica(uid, { codiceFiscale: "RSSMRA80A01H501U", dataNascita: "1980-01-01", luogoNascita: "Napoli" })).rejects.toThrow(/assistenza/);
     expect((await leggiAnagrafica(uid))?.luogoNascita).toBe("Roma");
 
+    // lo staff corregge su richiesta all'assistenza finché il certificato è in attesa di revisione:
+    // profilo e dati fissati sul certificato insieme, evento nel registro con i campi e non i valori;
+    // mai con una data che non coincide col codice fiscale
+    const correzione = (luogoNascita: string, dataNascita = "1980-01-01") =>
+      correggiAnagraficaAttestato({ userId: uid, input: { codiceFiscale: "RSSMRA80A01H501U", dataNascita, luogoNascita }, operatore: "staff@example.test", motivo: "ticket di prova" });
+    await expect(correzione("Roma", "1980-02-01")).rejects.toThrow(/codice fiscale/);
+    expect((await correzione("Napoli")).campi).toEqual(["luogoNascita"]);
+    await expect(correzione("Napoli")).rejects.toThrow(/già questi/);
+    expect((await leggiAnagrafica(uid))?.luogoNascita).toBe("Napoli");
+    const [fissati] = await db.select({ luogo: certificate.luogoNascita }).from(certificate).where(eq(certificate.id, certId));
+    expect(fissati.luogo).toBe("Napoli");
+    const corretti = await db
+      .select({ payload: activityLog.payload })
+      .from(activityLog)
+      .where(and(eq(activityLog.organizationId, orgId), eq(activityLog.verb, "certificate-data-corrected")));
+    expect(corretti.map((r) => r.payload)).toEqual([{ number, campi: ["luogoNascita"], operatore: "staff@example.test", motivo: "ticket di prova" }]);
+
     const requested = await db
       .select({ id: activityLog.id })
       .from(activityLog)
@@ -207,6 +224,7 @@ describe("Certificati — provvisorio, accreditato caricato, verifica", () => {
     uploadedPaths.push(primo.path);
     const emesso = await confermaCaricamentoById(certId, primo.path, uid);
     expect(emesso).toMatchObject({ status: "issued", number, sostituito: false });
+    await expect(correzione("Roma")).rejects.toThrow(/già approvato o emesso/); // emesso: serve la rifirma
     expect(inviate.map((m) => m.to)).toEqual([email]);
     expect(inviate[0].allegati[0].nome).toBe(`Certificato-${number}.pdf`);
     expect(Buffer.from(inviate[0].allegati[0].contenuto)).toEqual(Buffer.from(PDF_ACCREDITATO));
@@ -230,7 +248,7 @@ describe("Certificati — provvisorio, accreditato caricato, verifica", () => {
       .where(and(eq(activityLog.organizationId, orgId), eq(activityLog.verb, "certificate-replaced")));
     expect(replaced.length).toBe(1);
 
-    // catena audit valida (requested, issued, replaced)
+    // catena audit valida (requested, data-corrected, issued, replaced)
     expect((await verifyChain(orgId)).valid).toBe(true);
 
     // revoca → verifica non valida, niente download, niente caricamenti

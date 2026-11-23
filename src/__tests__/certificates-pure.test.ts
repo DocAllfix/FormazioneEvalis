@@ -3,7 +3,7 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import { buildCertificatePdf } from "../features/certificates/pdf";
 import { isPlatformStaffEmail } from "../features/auth/guards";
-import { codiceFiscaleValido, validaAnagrafica } from "../features/certificates/anagrafica";
+import { codiceFiscaleValido, dataCoerenteConCf, validaAnagrafica } from "../features/certificates/anagrafica";
 import {
   destinatarioCommittente, mailProvvisorioUtente, mailProvvisorioCommittente, mailAccreditatoUtente, mailAttestatoEvalisUtente, nomeFileCertificato,
 } from "../features/certificates/notifiche";
@@ -141,6 +141,22 @@ describe("dati per il certificato", () => {
     expect(validaAnagrafica({ ...base, dataNascita: "01/01/1980" }, oggi).ok).toBe(false);
     expect(validaAnagrafica({ ...base, luogoNascita: "R" }, oggi).ok).toBe(false);
     expect(validaAnagrafica({ ...base, codiceFiscale: "" }, oggi).ok).toBe(false);
+  });
+
+  it("la data di nascita deve coincidere con quella del codice fiscale", () => {
+    const oggi = new Date("2026-10-05T12:00:00Z");
+    // agosto scritto al posto di luglio (L = luglio nel codice fiscale)
+    expect(dataCoerenteConCf("RSSMRA80L17H501U", "1980-07-17")).toBe(true);
+    expect(dataCoerenteConCf("RSSMRA80L17H501U", "1980-08-17")).toBe(false);
+    expect(dataCoerenteConCf("RSSMRA80A01H501U", "1980-01-01")).toBe(true);
+    expect(dataCoerenteConCf("RSSMRA80A01H501U", "1980-01-02")).toBe(false); // giorno
+    expect(dataCoerenteConCf("RSSMRA80A01H501U", "1981-01-01")).toBe(false); // anno
+    expect(dataCoerenteConCf("RSSMRA80A01H501U", "1880-01-01")).toBe(true); // il secolo il CF non lo dice
+    expect(dataCoerenteConCf("RSSMRA80A41H501U", "1980-01-01")).toBe(true); // donna: giorno + 40
+    expect(dataCoerenteConCf("RSSMRAULALMH501U", "1980-01-01")).toBe(true); // omocodia: U=8, L=0, M=1
+    const base = { codiceFiscale: "RSSMRA80A01H501U", luogoNascita: "Roma" };
+    const v = validaAnagrafica({ ...base, dataNascita: "1980-02-01" }, oggi);
+    expect(v).toEqual({ ok: false, errore: "La data di nascita non corrisponde al codice fiscale: controlla giorno, mese e anno." });
   });
 
   it("il PDF provvisorio con luogo e data di nascita resta un PDF valido", async () => {

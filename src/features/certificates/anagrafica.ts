@@ -7,6 +7,7 @@
 import { eq, sql } from "drizzle-orm";
 import { anagraficaCertificato, certificate, enrollment } from "@/lib/db/schema";
 import { withTenant, type TenantCtx } from "@/lib/db/tenant";
+import { appendActivity } from "@/features/audit/log";
 
 export type Anagrafica = { codiceFiscale: string; dataNascita: string; luogoNascita: string };
 
@@ -27,6 +28,22 @@ export function codiceFiscaleValido(cf: string): boolean {
   return String.fromCharCode(65 + (somma % 26)) === cf[15];
 }
 
+const OMOCODIA = "LMNPQRSTUV";
+const MESI_CF = "ABCDEHLMPRST";
+const cifra = (c: string) => (c >= "0" && c <= "9" ? c : String(OMOCODIA.indexOf(c)));
+
+/** La data "AAAA-MM-GG" ha anno (ultime due cifre), mese e giorno scritti nel codice fiscale, già
+ *  valido. Il giorno delle donne è aumentato di 40; anche le cifre di omocodia valgono. PURA. */
+export function dataCoerenteConCf(cf: string, data: string): boolean {
+  const [a, m, g] = data.split("-");
+  const giorno = Number(cifra(cf[9]) + cifra(cf[10]));
+  return (
+    cifra(cf[6]) + cifra(cf[7]) === a.slice(2) &&
+    MESI_CF.indexOf(cf[8]) + 1 === Number(m) &&
+    (giorno === Number(g) || giorno - 40 === Number(g))
+  );
+}
+
 /** Controlla e normalizza quanto scritto dall'utente. Funzione PURA. */
 export function validaAnagrafica(
   input: { codiceFiscale?: unknown; dataNascita?: unknown; luogoNascita?: unknown },
@@ -43,6 +60,9 @@ export function validaAnagrafica(
   }
   const anni = oggi.getUTCFullYear() - d.getUTCFullYear() - (oggi < new Date(Date.UTC(oggi.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate())) ? 1 : 0);
   if (+m[1] < 1900 || anni < 14) return { ok: false, errore: "La data di nascita non è valida." };
+  if (!dataCoerenteConCf(cf, data)) {
+    return { ok: false, errore: "La data di nascita non corrisponde al codice fiscale: controlla giorno, mese e anno." };
+  }
 
   const luogo = String(input.luogoNascita ?? "").replace(/\s+/g, " ").trim();
   if (luogo.length < 2 || luogo.length > 80) return { ok: false, errore: "Indica il luogo di nascita (comune e, se all'estero, lo Stato)." };
@@ -113,4 +133,63 @@ export async function salvaAnagrafica(
       .onConflictDoUpdate({ target: anagraficaCertificato.userId, set: { ...v.dati, updatedAt: new Date() } });
   });
   return v.dati;
+}
+
+/**
+ * Correzione dello STAFF, su richiesta del titolare all'assistenza, quando il certificato esiste
+ * già ma non è ancora approvato né emesso (in attesa di revisione): profilo e dati fissati sui
+ * certificati cambiano insieme, con gli stessi controlli del Profilo. Un certificato approvato o
+ * emesso si rifiuta (lì serve la rifirma del PDF). Nel registro, per ogni certificato, l'evento
+ * `certificate-data-corrected` con i CAMPI cambiati, l'operatore e il motivo: i valori no, perché
+ * il registro non si cancella e non deve conservare dati personali.
+ */
+export async function correggiAnagraficaAttestato(params: {
+  userId: string;
+  input: { codiceFiscale?: unknown; dataNascita?: unknown; luogoNascita?: unknown };
+  operatore: string;
+  motivo: string;
+}): Promise<{ prima: Anagrafica | null; dopo: Anagrafica; campi: string[]; certificati: string[] }> {
+  const v = validaAnagrafica(params.input);
+  if (!v.ok) throw new Error(v.errore);
+  const operatore = params.operatore.trim();
+  const motivo = params.motivo.trim();
+  if (!operatore || !motivo) throw new Error("Operatore e motivo sono obbligatori.");
+  return withTenant({ platformAdmin: true }, async (tx) => {
+    await tx.execute(lucchettoAnagrafica(params.userId));
+    const certs = await tx
+      .select({ id: certificate.id, status: certificate.status, number: certificate.number, organizationId: enrollment.organizationId })
+      .from(certificate)
+      .innerJoin(enrollment, eq(enrollment.id, certificate.enrollmentId))
+      .where(eq(enrollment.userId, params.userId));
+    const fermi = certs.filter((c) => c.status !== "ready_for_review");
+    if (fermi.length) {
+      throw new Error(`certificato ${fermi.map((c) => `${c.number} (${c.status})`).join(", ")} già approvato o emesso: i dati non si correggono da qui`);
+    }
+    const [prima] = await tx
+      .select({
+        codiceFiscale: anagraficaCertificato.codiceFiscale,
+        dataNascita: anagraficaCertificato.dataNascita,
+        luogoNascita: anagraficaCertificato.luogoNascita,
+      })
+      .from(anagraficaCertificato)
+      .where(eq(anagraficaCertificato.userId, params.userId))
+      .limit(1);
+    const campi = (Object.keys(v.dati) as (keyof Anagrafica)[]).filter((k) => prima?.[k] !== v.dati[k]);
+    if (campi.length === 0) throw new Error("I dati sono già questi: niente da correggere.");
+    await tx
+      .insert(anagraficaCertificato)
+      .values({ userId: params.userId, ...v.dati })
+      .onConflictDoUpdate({ target: anagraficaCertificato.userId, set: { ...v.dati, updatedAt: new Date() } });
+    for (const c of certs) {
+      await tx.update(certificate).set({ ...v.dati, updatedAt: new Date() }).where(eq(certificate.id, c.id));
+      await appendActivity(tx, {
+        organizationId: c.organizationId,
+        userId: params.userId,
+        verb: "certificate-data-corrected",
+        object: `certificate:${c.id}`,
+        payload: { number: c.number, campi, operatore, motivo },
+      });
+    }
+    return { prima: prima ?? null, dopo: v.dati, campi, certificati: certs.map((c) => c.number ?? c.id) };
+  });
 }
