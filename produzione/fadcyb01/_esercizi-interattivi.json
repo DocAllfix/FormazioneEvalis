@@ -1,0 +1,870 @@
+{
+  "nota": "Attività del committente fadcyb01: domande di controllo, classificazioni, ordinamenti e selezioni come slide «Prova tu» (non bloccanti).",
+  "slide": {
+    "fadcyb01_m01_s011": {
+      "titolo": "Prova tu",
+      "intro": "In un impianto industriale, quale proprietà ha in genere la priorità più alta?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "La disponibilità del sistema, insieme all’integrità dei comandi",
+            "La riservatezza dei dati di processo",
+            "La velocità di installazione degli aggiornamenti",
+            "La compatibilità con i sistemi gestionali"
+          ],
+          "giuste": [
+            "La disponibilità del sistema, insieme all’integrità dei comandi"
+          ],
+          "spiega": "In OT un fermo o un comando alterato possono avere effetti fisici: disponibilità e integrità vengono prima della riservatezza."
+        }
+      ]
+    },
+    "fadcyb01_m01_s021": {
+      "titolo": "Prova tu",
+      "intro": "Nel caso di studio, quale elemento rappresenta il rischio più immediato?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "Il router di teleassistenza nel quadro, che collega l’impianto all’esterno senza controllo",
+            "La presenza di due linee di produzione anziché una",
+            "L’uso di un historian per archiviare i dati",
+            "La presenza di un controllore di sicurezza dedicato"
+          ],
+          "giuste": [
+            "Il router di teleassistenza nel quadro, che collega l’impianto all’esterno senza controllo"
+          ],
+          "spiega": "Un accesso remoto non governato scavalca ogni separazione di rete ed è una delle vie d’ingresso più frequenti."
+        }
+      ]
+    },
+    "fadcyb01_m01_s024": {
+      "titolo": "Prova tu: componenti e livelli",
+      "intro": "Assegna ogni componente al livello del modello di riferimento in cui si colloca.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Sensore di temperatura dell’essiccatoio",
+          "tipo": "scelta",
+          "opzioni": [
+            "Livello 0 – Processo",
+            "Livello 1 – Controllo",
+            "Livello 2 – Supervisione",
+            "Livello 3 – Gestione operativa",
+            "Livello 4 – Enterprise"
+          ],
+          "giuste": [
+            "Livello 0 – Processo"
+          ],
+          "spiega": "Sensore di temperatura dell’essiccatoio: Livello 0 – Processo."
+        },
+        {
+          "h": "Valvola motorizzata di dosaggio",
+          "tipo": "scelta",
+          "opzioni": [
+            "Livello 0 – Processo",
+            "Livello 1 – Controllo",
+            "Livello 2 – Supervisione",
+            "Livello 3 – Gestione operativa",
+            "Livello 4 – Enterprise"
+          ],
+          "giuste": [
+            "Livello 0 – Processo"
+          ],
+          "spiega": "Valvola motorizzata di dosaggio: Livello 0 – Processo."
+        },
+        {
+          "h": "PLC della linea di confezionamento",
+          "tipo": "scelta",
+          "opzioni": [
+            "Livello 0 – Processo",
+            "Livello 1 – Controllo",
+            "Livello 2 – Supervisione",
+            "Livello 3 – Gestione operativa",
+            "Livello 4 – Enterprise"
+          ],
+          "giuste": [
+            "Livello 1 – Controllo"
+          ],
+          "spiega": "PLC della linea di confezionamento: Livello 1 – Controllo."
+        },
+        {
+          "h": "Server SCADA di stabilimento",
+          "tipo": "scelta",
+          "opzioni": [
+            "Livello 0 – Processo",
+            "Livello 1 – Controllo",
+            "Livello 2 – Supervisione",
+            "Livello 3 – Gestione operativa",
+            "Livello 4 – Enterprise"
+          ],
+          "giuste": [
+            "Livello 2 – Supervisione"
+          ],
+          "spiega": "Server SCADA di stabilimento: Livello 2 – Supervisione."
+        },
+        {
+          "h": "Pannello HMI a bordo linea",
+          "tipo": "scelta",
+          "opzioni": [
+            "Livello 0 – Processo",
+            "Livello 1 – Controllo",
+            "Livello 2 – Supervisione",
+            "Livello 3 – Gestione operativa",
+            "Livello 4 – Enterprise"
+          ],
+          "giuste": [
+            "Livello 2 – Supervisione"
+          ],
+          "spiega": "Pannello HMI a bordo linea: Livello 2 – Supervisione."
+        },
+        {
+          "h": "Sistema MES di pianificazione della produzione",
+          "tipo": "scelta",
+          "opzioni": [
+            "Livello 0 – Processo",
+            "Livello 1 – Controllo",
+            "Livello 2 – Supervisione",
+            "Livello 3 – Gestione operativa",
+            "Livello 4 – Enterprise"
+          ],
+          "giuste": [
+            "Livello 3 – Gestione operativa"
+          ],
+          "spiega": "Sistema MES di pianificazione della produzione: Livello 3 – Gestione operativa."
+        },
+        {
+          "h": "ERP aziendale",
+          "tipo": "scelta",
+          "opzioni": [
+            "Livello 0 – Processo",
+            "Livello 1 – Controllo",
+            "Livello 2 – Supervisione",
+            "Livello 3 – Gestione operativa",
+            "Livello 4 – Enterprise"
+          ],
+          "giuste": [
+            "Livello 4 – Enterprise"
+          ],
+          "spiega": "ERP aziendale: Livello 4 – Enterprise."
+        }
+      ]
+    },
+    "fadcyb01_m02_s006": {
+      "titolo": "Prova tu",
+      "intro": "Quale parte della serie è il riferimento per i requisiti da chiedere a chi integra o mantiene l’impianto?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "La parte 2-4",
+            "La parte 4-2",
+            "La parte 1-1",
+            "La parte 3-3"
+          ],
+          "giuste": [
+            "La parte 2-4"
+          ],
+          "spiega": "La 2-4 definisce i requisiti del programma di sicurezza dei fornitori di servizi IACS."
+        }
+      ]
+    },
+    "fadcyb01_m02_s019": {
+      "titolo": "Prova tu",
+      "intro": "Chi è responsabile di decidere quale rischio è tollerabile per l’impianto?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "L’asset owner",
+            "Il fornitore di prodotto",
+            "Il fornitore di servizi di integrazione",
+            "L’ente di normazione"
+          ],
+          "giuste": [
+            "L’asset owner"
+          ],
+          "spiega": "Il rischio è dell’asset owner: fornitori e integratori contribuiscono, ma la decisione e la responsabilità restano a chi esercisce l’impianto."
+        }
+      ]
+    },
+    "fadcyb01_m02_s038": {
+      "titolo": "Prova tu: chi fa che cosa",
+      "intro": "Assegna ogni attività al ruolo che ne è responsabile.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Definisce e gestisce il programma di sicurezza dell’impianto",
+          "tipo": "scelta",
+          "opzioni": [
+            "Asset owner",
+            "Fornitore di servizi",
+            "Fornitore di prodotto"
+          ],
+          "giuste": [
+            "Asset owner"
+          ],
+          "spiega": "Definisce e gestisce il programma di sicurezza dell’impianto: Asset owner."
+        },
+        {
+          "h": "Approva il rischio tollerabile e i livelli di sicurezza obiettivo",
+          "tipo": "scelta",
+          "opzioni": [
+            "Asset owner",
+            "Fornitore di servizi",
+            "Fornitore di prodotto"
+          ],
+          "giuste": [
+            "Asset owner"
+          ],
+          "spiega": "Approva il rischio tollerabile e i livelli di sicurezza obiettivo: Asset owner."
+        },
+        {
+          "h": "Progetta e mette in servizio la soluzione di automazione presso il cliente",
+          "tipo": "scelta",
+          "opzioni": [
+            "Asset owner",
+            "Fornitore di servizi",
+            "Fornitore di prodotto"
+          ],
+          "giuste": [
+            "Fornitore di servizi"
+          ],
+          "spiega": "Progetta e mette in servizio la soluzione di automazione presso il cliente: Fornitore di servizi."
+        },
+        {
+          "h": "Esegue la manutenzione dell’impianto in base a un contratto di servizio",
+          "tipo": "scelta",
+          "opzioni": [
+            "Asset owner",
+            "Fornitore di servizi",
+            "Fornitore di prodotto"
+          ],
+          "giuste": [
+            "Fornitore di servizi"
+          ],
+          "spiega": "Esegue la manutenzione dell’impianto in base a un contratto di servizio: Fornitore di servizi."
+        },
+        {
+          "h": "Sviluppa il PLC secondo un ciclo di vita di sviluppo sicuro",
+          "tipo": "scelta",
+          "opzioni": [
+            "Asset owner",
+            "Fornitore di servizi",
+            "Fornitore di prodotto"
+          ],
+          "giuste": [
+            "Fornitore di prodotto"
+          ],
+          "spiega": "Sviluppa il PLC secondo un ciclo di vita di sviluppo sicuro: Fornitore di prodotto."
+        },
+        {
+          "h": "Dichiara le capacità di sicurezza del componente che vende",
+          "tipo": "scelta",
+          "opzioni": [
+            "Asset owner",
+            "Fornitore di servizi",
+            "Fornitore di prodotto"
+          ],
+          "giuste": [
+            "Fornitore di prodotto"
+          ],
+          "spiega": "Dichiara le capacità di sicurezza del componente che vende: Fornitore di prodotto."
+        }
+      ]
+    },
+    "fadcyb01_m03_s018": {
+      "titolo": "Prova tu",
+      "intro": "Che cos’è un condotto nella IEC 62443?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "Il raggruppamento dei canali di comunicazione tra zone, con requisiti di sicurezza comuni",
+            "Un cavo di rete tra due PLC della stessa linea",
+            "Un insieme di asset con la stessa criticità",
+            "Un livello del modello di riferimento"
+          ],
+          "giuste": [
+            "Il raggruppamento dei canali di comunicazione tra zone, con requisiti di sicurezza comuni"
+          ],
+          "spiega": "Il condotto è l’elemento che collega le zone ed è il punto naturale in cui applicare i controlli sul traffico."
+        }
+      ]
+    },
+    "fadcyb01_m03_s027": {
+      "titolo": "Prova tu: SL-T, SL-C o SL-A",
+      "intro": "Indica a quale tipo di livello di sicurezza si riferisce ogni affermazione.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Livello che l’asset owner richiede per una zona dopo la valutazione del rischio",
+          "tipo": "scelta",
+          "opzioni": [
+            "SL-T (obiettivo)",
+            "SL-C (capacità)",
+            "SL-A (raggiunto)"
+          ],
+          "giuste": [
+            "SL-T (obiettivo)"
+          ],
+          "spiega": "Livello che l’asset owner richiede per una zona dopo la valutazione del rischio: SL-T (obiettivo)."
+        },
+        {
+          "h": "Valore inserito nella specifica dei requisiti di cybersecurity",
+          "tipo": "scelta",
+          "opzioni": [
+            "SL-T (obiettivo)",
+            "SL-C (capacità)",
+            "SL-A (raggiunto)"
+          ],
+          "giuste": [
+            "SL-T (obiettivo)"
+          ],
+          "spiega": "Valore inserito nella specifica dei requisiti di cybersecurity: SL-T (obiettivo)."
+        },
+        {
+          "h": "Livello che un componente può soddisfare se configurato correttamente",
+          "tipo": "scelta",
+          "opzioni": [
+            "SL-T (obiettivo)",
+            "SL-C (capacità)",
+            "SL-A (raggiunto)"
+          ],
+          "giuste": [
+            "SL-C (capacità)"
+          ],
+          "spiega": "Livello che un componente può soddisfare se configurato correttamente: SL-C (capacità)."
+        },
+        {
+          "h": "Valore riportato nella documentazione del fornitore del PLC",
+          "tipo": "scelta",
+          "opzioni": [
+            "SL-T (obiettivo)",
+            "SL-C (capacità)",
+            "SL-A (raggiunto)"
+          ],
+          "giuste": [
+            "SL-C (capacità)"
+          ],
+          "spiega": "Valore riportato nella documentazione del fornitore del PLC: SL-C (capacità)."
+        },
+        {
+          "h": "Livello effettivamente ottenuto dalla zona in esercizio",
+          "tipo": "scelta",
+          "opzioni": [
+            "SL-T (obiettivo)",
+            "SL-C (capacità)",
+            "SL-A (raggiunto)"
+          ],
+          "giuste": [
+            "SL-A (raggiunto)"
+          ],
+          "spiega": "Livello effettivamente ottenuto dalla zona in esercizio: SL-A (raggiunto)."
+        },
+        {
+          "h": "Risultato di una verifica sul campo dopo la messa in servizio",
+          "tipo": "scelta",
+          "opzioni": [
+            "SL-T (obiettivo)",
+            "SL-C (capacità)",
+            "SL-A (raggiunto)"
+          ],
+          "giuste": [
+            "SL-A (raggiunto)"
+          ],
+          "spiega": "Risultato di una verifica sul campo dopo la messa in servizio: SL-A (raggiunto)."
+        }
+      ]
+    },
+    "fadcyb01_m03_s035": {
+      "titolo": "Prova tu",
+      "intro": "Un PLC ha capacità inferiore al livello obiettivo della zona in cui è installato. Che cosa prevede l’approccio della norma?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "Adottare contromisure compensative a livello di sistema",
+            "Abbassare il livello obiettivo fino alla capacità del PLC",
+            "Ignorare la differenza se il PLC è recente",
+            "Dichiarare comunque raggiunto il livello obiettivo"
+          ],
+          "giuste": [
+            "Adottare contromisure compensative a livello di sistema"
+          ],
+          "spiega": "Segmentazione, controllo degli accessi e monitoraggio a livello di zona compensano i limiti del singolo componente."
+        }
+      ]
+    },
+    "fadcyb01_m04_s016": {
+      "titolo": "Prova tu",
+      "intro": "A quale requisito fondamentale appartiene la segmentazione della rete in zone?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "FR 5 – Flusso dati ristretto",
+            "FR 1 – Identificazione e autenticazione",
+            "FR 4 – Riservatezza dei dati",
+            "FR 7 – Disponibilità delle risorse"
+          ],
+          "giuste": [
+            "FR 5 – Flusso dati ristretto"
+          ],
+          "spiega": "FR 5 riguarda il controllo di dove può passare il traffico: zone, confini, isolamento."
+        }
+      ]
+    },
+    "fadcyb01_m04_s036": {
+      "titolo": "Prova tu: misure e requisiti fondamentali",
+      "intro": "Assegna ogni misura al requisito fondamentale a cui contribuisce in modo principale.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Autenticazione a più fattori per l’accesso remoto",
+          "tipo": "scelta",
+          "opzioni": [
+            "FR 1 – Identificazione e autenticazione",
+            "FR 2 – Controllo d’uso",
+            "FR 3 – Integrità del sistema",
+            "FR 4 – Riservatezza dei dati",
+            "FR 5 – Flusso dati ristretto",
+            "FR 6 – Risposta agli eventi",
+            "FR 7 – Disponibilità delle risorse"
+          ],
+          "giuste": [
+            "FR 1 – Identificazione e autenticazione"
+          ],
+          "spiega": "Autenticazione a più fattori per l’accesso remoto: FR 1 – Identificazione e autenticazione."
+        },
+        {
+          "h": "Profili operatore e manutentore con permessi diversi",
+          "tipo": "scelta",
+          "opzioni": [
+            "FR 1 – Identificazione e autenticazione",
+            "FR 2 – Controllo d’uso",
+            "FR 3 – Integrità del sistema",
+            "FR 4 – Riservatezza dei dati",
+            "FR 5 – Flusso dati ristretto",
+            "FR 6 – Risposta agli eventi",
+            "FR 7 – Disponibilità delle risorse"
+          ],
+          "giuste": [
+            "FR 2 – Controllo d’uso"
+          ],
+          "spiega": "Profili operatore e manutentore con permessi diversi: FR 2 – Controllo d’uso."
+        },
+        {
+          "h": "Verifica dell’integrità del firmware prima dell’installazione",
+          "tipo": "scelta",
+          "opzioni": [
+            "FR 1 – Identificazione e autenticazione",
+            "FR 2 – Controllo d’uso",
+            "FR 3 – Integrità del sistema",
+            "FR 4 – Riservatezza dei dati",
+            "FR 5 – Flusso dati ristretto",
+            "FR 6 – Risposta agli eventi",
+            "FR 7 – Disponibilità delle risorse"
+          ],
+          "giuste": [
+            "FR 3 – Integrità del sistema"
+          ],
+          "spiega": "Verifica dell’integrità del firmware prima dell’installazione: FR 3 – Integrità del sistema."
+        },
+        {
+          "h": "Cifratura dei file di ricetta scambiati con l’ERP",
+          "tipo": "scelta",
+          "opzioni": [
+            "FR 1 – Identificazione e autenticazione",
+            "FR 2 – Controllo d’uso",
+            "FR 3 – Integrità del sistema",
+            "FR 4 – Riservatezza dei dati",
+            "FR 5 – Flusso dati ristretto",
+            "FR 6 – Risposta agli eventi",
+            "FR 7 – Disponibilità delle risorse"
+          ],
+          "giuste": [
+            "FR 4 – Riservatezza dei dati"
+          ],
+          "spiega": "Cifratura dei file di ricetta scambiati con l’ERP: FR 4 – Riservatezza dei dati."
+        },
+        {
+          "h": "Firewall tra zona uffici e zona di supervisione",
+          "tipo": "scelta",
+          "opzioni": [
+            "FR 1 – Identificazione e autenticazione",
+            "FR 2 – Controllo d’uso",
+            "FR 3 – Integrità del sistema",
+            "FR 4 – Riservatezza dei dati",
+            "FR 5 – Flusso dati ristretto",
+            "FR 6 – Risposta agli eventi",
+            "FR 7 – Disponibilità delle risorse"
+          ],
+          "giuste": [
+            "FR 5 – Flusso dati ristretto"
+          ],
+          "spiega": "Firewall tra zona uffici e zona di supervisione: FR 5 – Flusso dati ristretto."
+        },
+        {
+          "h": "Raccolta centralizzata dei registri di evento",
+          "tipo": "scelta",
+          "opzioni": [
+            "FR 1 – Identificazione e autenticazione",
+            "FR 2 – Controllo d’uso",
+            "FR 3 – Integrità del sistema",
+            "FR 4 – Riservatezza dei dati",
+            "FR 5 – Flusso dati ristretto",
+            "FR 6 – Risposta agli eventi",
+            "FR 7 – Disponibilità delle risorse"
+          ],
+          "giuste": [
+            "FR 6 – Risposta agli eventi"
+          ],
+          "spiega": "Raccolta centralizzata dei registri di evento: FR 6 – Risposta agli eventi."
+        },
+        {
+          "h": "Backup periodico e gruppo di continuità del server SCADA",
+          "tipo": "scelta",
+          "opzioni": [
+            "FR 1 – Identificazione e autenticazione",
+            "FR 2 – Controllo d’uso",
+            "FR 3 – Integrità del sistema",
+            "FR 4 – Riservatezza dei dati",
+            "FR 5 – Flusso dati ristretto",
+            "FR 6 – Risposta agli eventi",
+            "FR 7 – Disponibilità delle risorse"
+          ],
+          "giuste": [
+            "FR 7 – Disponibilità delle risorse"
+          ],
+          "spiega": "Backup periodico e gruppo di continuità del server SCADA: FR 7 – Disponibilità delle risorse."
+        }
+      ]
+    },
+    "fadcyb01_m04_s044": {
+      "titolo": "Prova tu",
+      "intro": "Quale differenza c’è tra la parte 3-3 e la parte 4-2?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "La 3-3 riguarda il sistema integrato, la 4-2 il singolo componente",
+            "La 3-3 riguarda i processi, la 4-2 le persone",
+            "La 3-3 è un rapporto tecnico, la 4-2 un regolamento",
+            "Nessuna: sono due edizioni dello stesso documento"
+          ],
+          "giuste": [
+            "La 3-3 riguarda il sistema integrato, la 4-2 il singolo componente"
+          ],
+          "spiega": "Stessi sette requisiti fondamentali, due prospettive: sistema (3-3) e componente (4-2)."
+        }
+      ]
+    },
+    "fadcyb01_m05_s013": {
+      "titolo": "Prova tu",
+      "intro": "Come va stimato il rischio nella valutazione iniziale?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "Nel caso peggiore, senza considerare le misure di sicurezza informatica esistenti",
+            "Considerando tutte le misure già installate",
+            "Solo per gli asset di livello enterprise",
+            "Solo dopo aver completato la valutazione dettagliata"
+          ],
+          "giuste": [
+            "Nel caso peggiore, senza considerare le misure di sicurezza informatica esistenti"
+          ],
+          "spiega": "La valutazione iniziale ragiona sul rischio non mitigato: serve a decidere priorità e livelli obiettivo."
+        }
+      ]
+    },
+    "fadcyb01_m05_s034": {
+      "titolo": "Prova tu",
+      "intro": "Chi approva la specifica dei requisiti di cybersecurity?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "I responsabili dell’asset owner",
+            "Il fornitore dei PLC",
+            "L’integratore, in autonomia",
+            "Il produttore dei firewall"
+          ],
+          "giuste": [
+            "I responsabili dell’asset owner"
+          ],
+          "spiega": "L’approvazione è una decisione sul rischio e spetta a chi ne risponde."
+        }
+      ]
+    },
+    "fadcyb01_m05_s036": {
+      "titolo": "Prova tu: ordina i passi della valutazione",
+      "intro": "Metti in ordine i sette passi del processo della parte 3-2, dal primo all’ultimo.",
+      "colonne": 1,
+      "campi": [
+        {
+          "h": "Eseguire la valutazione iniziale del rischio",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "2"
+          ],
+          "spiega": "È il passo 2 di 7."
+        },
+        {
+          "h": "Confrontare il rischio iniziale con quello tollerabile",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "4"
+          ],
+          "spiega": "È il passo 4 di 7."
+        },
+        {
+          "h": "Documentare requisiti, ipotesi e vincoli",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "6"
+          ],
+          "spiega": "È il passo 6 di 7."
+        },
+        {
+          "h": "Identificare il sistema in esame",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "1"
+          ],
+          "spiega": "È il passo 1 di 7."
+        },
+        {
+          "h": "Suddividere il sistema in zone e condotti",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "3"
+          ],
+          "spiega": "È il passo 3 di 7."
+        },
+        {
+          "h": "Eseguire la valutazione dettagliata del rischio",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "5"
+          ],
+          "spiega": "È il passo 5 di 7."
+        },
+        {
+          "h": "Ottenere l’approvazione dell’asset owner",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "7"
+          ],
+          "spiega": "È il passo 7 di 7."
+        }
+      ]
+    },
+    "fadcyb01_m06_s006": {
+      "titolo": "Prova tu",
+      "intro": "Quale elemento del programma di sicurezza comprende inventario e controllo delle modifiche?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "Gestione della configurazione",
+            "Protezione dei dati",
+            "Controllo degli accessi degli utenti",
+            "Gestione di eventi e incidenti"
+          ],
+          "giuste": [
+            "Gestione della configurazione"
+          ],
+          "spiega": "Senza inventario e controllo delle modifiche non si sa che cosa proteggere né se qualcosa è cambiato."
+        }
+      ]
+    },
+    "fadcyb01_m06_s010": {
+      "titolo": "Prova tu: le responsabilità dell’asset owner",
+      "intro": "Seleziona solo le attività di cui è responsabile l’asset owner.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Definire politiche, ruoli e rischio tollerabile",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Gestire account e accessi durante l’esercizio dell’impianto",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Mantenere aggiornato l’inventario degli asset",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Definire i requisiti di sicurezza nei contratti con i fornitori",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Correggere le vulnerabilità nel firmware del PLC",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "Pubblicare i bollettini di sicurezza del prodotto",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "Garantire il ciclo di sviluppo sicuro del componente",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        }
+      ]
+    },
+    "fadcyb01_m06_s022": {
+      "titolo": "Prova tu",
+      "intro": "Che rapporto c’è tra IEC 62443 e obblighi di legge europei?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "È una norma volontaria, utile come riferimento tecnico per dimostrare l’adempimento",
+            "È un regolamento europeo direttamente applicabile",
+            "Sostituisce la direttiva NIS 2",
+            "Si applica solo fuori dall’Unione europea"
+          ],
+          "giuste": [
+            "È una norma volontaria, utile come riferimento tecnico per dimostrare l’adempimento"
+          ],
+          "spiega": "La norma non è una legge, ma offre un linguaggio tecnico riconosciuto per attuare e dimostrare le misure richieste."
+        }
+      ]
+    }
+  }
+}

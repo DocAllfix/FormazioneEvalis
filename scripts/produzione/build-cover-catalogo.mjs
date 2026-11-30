@@ -137,6 +137,20 @@ const ICONE = {
         <rect x="270" y="244" width="16" height="20" rx="3" fill="#FFFFFF"/>
       </g>`,
   },
+  // ingranaggio dell'impianto + scudo: la sicurezza informatica industriale, fondamenti IEC 62443 (FAD-CYB-01)
+  otFondamenti: {
+    centro: [180, 190], scala: 1.6,
+    disegna: () => `
+      ${ingranaggio(150, 156, 112, 10, C.arancio)}
+      ${scudo(270, 252, 76)}`,
+  },
+  // scudo + ingranaggio piccolo: la sicurezza OT tenuta in esercizio e manutenzione (FAD-CYB-02)
+  otEsercizio: {
+    centro: [178, 186], scala: 1.6,
+    disegna: () => `
+      ${scudo(160, 160, 130)}
+      ${ingranaggio(280, 262, 66, 9, C.arancioScuro)}`,
+  },
 };
 
 // griglia 3×3 di piastrelle con le fughe, in tinte alternate: la posa ceramica (piastrellista)
@@ -328,6 +342,8 @@ const CORSI = {
   fad23104: ICONE.odv231,
   fadsa800002: ICONE.lavoroDignitoso,
   fadpdr192: ICONE.conciliazione,
+  fadcyb01: ICONE.otFondamenti,
+  fadcyb02: ICONE.otEsercizio,
 };
 
 const DISCO = { x: 790, y: 478 };

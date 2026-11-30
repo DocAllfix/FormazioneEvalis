@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "fadcyb02_m04_s001",
+  "layout": "apertura",
+  "kicker": "Modulo 4",
+  "titolo": "Le cinque idee del monitoraggio OT",
+  "corsoLabel": "IEC 62443 · Esercizio e manutenzione OT",
+  "eyebrow": "Modulo 4",
+  "sottotitolo": "La prevenzione resta essenziale, ma da sola non basta. In questo modulo passi dalla difesa preventiva alla capacità di vedere deviazioni, segnali deboli e finestre di reazione mentre l’impianto è in funzione.",
+  "agenda": [
+   "Perché monitorare",
+   "Che cosa registrare",
+   "Strumenti di rilevamento",
+   "Eventi sospetti",
+   "Classificazione degli allarmi"
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s002",
+  "layout": "definizione",
+  "kicker": "Fondamento",
+  "titolo": "I registri danno memoria agli eventi",
+  "eyebrow": "",
+  "definizione": "Traccia continua che collega identità, tempo, origine, azione e conseguenza di un fatto osservato.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb02_m04_s003",
+  "layout": "ciclo",
+  "kicker": "Baseline",
+  "titolo": "La normalità rende visibile l’anomalia",
+  "intro": "Un’anomalia esiste solo rispetto a un comportamento atteso. Per evitare rumore o sottovalutazioni, la baseline va costruita su elementi concreti e stabili del contesto OT.",
+  "ciclo": false,
+  "centro": "Baseline utile",
+  "nodi": [
+   {
+    "h": "Asset attesi",
+    "d": "Inventario chiaro di dispositivi e sistemi"
+   },
+   {
+    "h": "Flussi ammessi",
+    "d": "Percorsi autorizzati tra zone e reti"
+   },
+   {
+    "h": "Profili operativi",
+    "d": "Chi accede, quando, da dove, perché"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s004",
+  "layout": "flusso",
+  "kicker": "Operatività",
+  "titolo": "Centralizzare i log e assegnare le decisioni",
+  "intro": "Registri sparsi raccontano frammenti. La raccolta centrale consente confronto, protezione e lettura d’insieme, ma il monitoraggio funziona davvero solo se ruoli, tempi di verifica ed escalation sono già definiti.",
+  "passi": [
+   {
+    "h": "Raccogliere",
+    "d": "Inviare gli eventi da sorgenti diverse"
+   },
+   {
+    "h": "Proteggere",
+    "d": "Usare un punto centrale più stabile e controllato"
+   },
+   {
+    "h": "Correlare",
+    "d": "Leggere sequenze, non episodi isolati"
+   },
+   {
+    "h": "Decidere",
+    "d": "Definire chi verifica, avvisa ed escala"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s005",
+  "layout": "numeri",
+  "kicker": "Sorgenti prioritarie",
+  "titolo": "Le sei aree da registrare",
+  "intro": "Registrare bene non significa raccogliere tutto. Significa scegliere le fonti che aiutano a rispondere a domande concrete su accessi, modifiche, esecuzioni, comunicazioni e deviazioni dalla normalità attesa.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Firewall di confine e interni",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Server SCADA, HMI, workstation",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "PLC e controllori",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Jump host remoto",
+    "d": ""
+   },
+   {
+    "n": "5",
+    "h": "Antimalware e lista applicazioni",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s006",
+  "layout": "tabella",
+  "kicker": "Movimenti",
+  "titolo": "Firewall, rete e jump host in pratica",
+  "cols": [
+   "Fonte",
+   "Che cosa mostra",
+   "Segnale da verificare"
+  ],
+  "righe": [
+   [
+    "Firewall",
+    "Flussi ammessi e negati",
+    "Destinazioni insolite o molti rifiuti"
+   ],
+   [
+    "Dispositivi di rete",
+    "Nuovi apparati e cambi",
+    "Elemento fuori inventario"
+   ],
+   [
+    "Jump host",
+    "Chi, quando, verso dove",
+    "Accesso remoto senza ticket"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s007",
+  "layout": "confronto",
+  "kicker": "Azioni sul processo",
+  "titolo": "Supervisione e controllo: eventi da vedere",
+  "intro": "Se i log di rete mostrano i movimenti, questi sistemi mostrano le azioni. Per questo hanno un peso maggiore: raccontano accessi, cambi, esecuzioni e interventi capaci di incidere direttamente sul processo.",
+  "a": {
+   "h": "SCADA, HMI, workstation",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Accessi riusciti e falliti"
+    },
+    {
+     "d": "Avvio di programmi rilevanti"
+    },
+    {
+     "d": "Modifiche di configurazione"
+    },
+    {
+     "d": "Uso fuori contesto delle postazioni tecniche"
+    }
+   ]
+  },
+  "b": {
+   "h": "PLC e controllori",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Cambi di modalità"
+    },
+    {
+     "d": "Caricamenti di logica"
+    },
+    {
+     "d": "Modifiche di firmware"
+    },
+    {
+     "d": "Eventi da collegare ad attività autorizzate"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m04_s008",
+  "layout": "piramide",
+  "kicker": "Qualità del dato",
+  "titolo": "Tempo, protezione e conservazione dei log",
+  "intro": "Anche con buone fonti e raccolta centrale, il monitoraggio perde valore se gli asset non condividono la stessa ora o se i registri possono essere alterati e sparire troppo presto.",
+  "livelli": [
+   {
+    "h": "Analisi coerente",
+    "d": "Sequenze leggibili e decisioni meno ambigue"
+   },
+   {
+    "h": "Conservazione adeguata",
+    "d": "Storico coerente con rischio e regole interne"
+   },
+   {
+    "h": "Registri protetti",
+    "d": "Integrità, permessi stretti, invio a punto centrale"
+   },
+   {
+    "h": "Tempo comune",
+    "d": "Orologi sincronizzati su tutti gli asset"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s009",
+  "layout": "cards",
+  "kicker": "Strumenti",
+  "titolo": "Correlare eventi per generare allarmi utili",
+  "intro": "Una piattaforma centrale trasforma eventi dispersi in segnali leggibili solo se raccoglie bene, collega fatti vicini nel tempo e produce allarmi realistici. La priorità iniziale, però, non sostituisce il giudizio umano.",
+  "cards": [
+   {
+    "h": "Raccolta centralizzata",
+    "d": "Eventi da fonti diverse nello stesso punto"
+   },
+   {
+    "h": "Regole di correlazione",
+    "d": "Sequenze che danno contesto ai singoli fatti"
+   },
+   {
+    "h": "Allarmi utili",
+    "d": "Sensibilità bilanciata, senza rumore eccessivo"
+   },
+   {
+    "h": "Verifica umana",
+    "d": "L’analista conferma significato e urgenza"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s010",
+  "layout": "ciclo",
+  "kicker": "Rilevamento OT",
+  "titolo": "Osservare senza bloccare il processo",
+  "intro": "In OT la priorità resta la disponibilità del processo. Per questo sonde passive, anomalie e firme sono utili soprattutto quando danno visibilità senza interrompere comandi leciti e senza imporre reazioni automatiche impulsive.",
+  "ciclo": false,
+  "centro": "Rilevamento passivo",
+  "nodi": [
+   {
+    "h": "Sonde passive",
+    "d": "ascoltano senza interferire"
+   },
+   {
+    "h": "Baseline OT",
+    "d": "la ripetitività rende visibili gli scarti"
+   },
+   {
+    "h": "Anomalie",
+    "d": "nuovi interlocutori, comandi, ritmi"
+   },
+   {
+    "h": "Firme",
+    "d": "riconoscono schemi già noti"
+   },
+   {
+    "h": "Prudenza",
+    "d": "prima si valuta con l'esercizio"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s011",
+  "layout": "organigramma",
+  "kicker": "Monitoraggio",
+  "titolo": "Tre pilastri del monitoraggio utile",
+  "intro": "Gli eventi diventano segnali leggibili solo quando raccolta centrale, correlazione e allarmi lavorano insieme. Se manca uno di questi tre elementi, restano frammenti, rumore o archivi ordinati ma poco utili.",
+  "radice": {
+   "h": "Monitoraggio OT",
+   "d": "trasforma eventi dispersi in giudizio operativo"
+  },
+  "rami": [
+   {
+    "h": "Raccolta centrale",
+    "d": "un punto più robusto dei singoli nodi",
+    "voci": [
+     "eventi da sorgenti eterogenee",
+     "copia utile anche se il nodo cade",
+     "privilegi ristretti e protezione"
+    ]
+   },
+   {
+    "h": "Correlazione",
+    "d": "tempo e logica cambiano il significato",
+    "voci": [
+     "eventi abbastanza uniformati",
+     "regole legate al processo reale",
+     "i frammenti diventano scenario"
+    ]
+   },
+   {
+    "h": "Allarmi utili",
+    "d": "selettivi, leggibili, contestualizzati",
+    "voci": [
+     "meno rumore continuo",
+     "attenzione più alta quando serve",
+     "supporto al giudizio umano"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s012",
+  "layout": "split",
+  "kicker": "Rete di impianto",
+  "titolo": "Anomalie e firme si completano",
+  "lead": "Dopo la raccolta centralizzata, la rete di impianto si osserva con strumenti diversi ma complementari. In OT, però, la regola resta una: prima vedere e capire, poi decidere come intervenire.",
+  "punti": [
+   {
+    "h": "Passivo prima",
+    "d": "osserva, segnala, poi si decide"
+   },
+   {
+    "h": "Anomalie",
+    "d": "fanno emergere ciò che esce dal profilo"
+   },
+   {
+    "h": "Baseline",
+    "d": "se è debole, l'allarme perde valore"
+   },
+   {
+    "h": "Firme",
+    "d": "rapide sul noto, limitate sul nuovo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s013",
+  "layout": "ciclo",
+  "kicker": "Lettura degli eventi",
+  "titolo": "Il contesto distingue rumore e segnale",
+  "intro": "Un evento sospetto non è ancora la prova di un attacco riuscito. Diventa davvero significativo quando lo leggi dentro il contesto operativo e verifichi se rompe la normalità attesa dell'impianto.",
+  "ciclo": false,
+  "centro": "Contesto operativo",
+  "nodi": [
+   {
+    "h": "Chi",
+    "d": "ha generato l'evento"
+   },
+   {
+    "h": "Quando",
+    "d": "in quale momento è avvenuto"
+   },
+   {
+    "h": "Da dove",
+    "d": "origine e percorso della connessione"
+   },
+   {
+    "h": "Quale sistema",
+    "d": "asset toccato e ruolo operativo"
+   },
+   {
+    "h": "Quale autorizzazione",
+    "d": "ticket, attività, ragione coerente"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s014",
+  "layout": "split",
+  "kicker": "Autenticazione e sessioni",
+  "titolo": "Gli accessi sospetti si leggono così",
+  "lead": "Accessi e sessioni remote contano perché spesso precedono azioni più incisive. Non basta sapere se le credenziali sono valide: serve capire se l'evento è coerente con calendario, percorso e autorizzazione.",
+  "punti": [
+   {
+    "h": "Fuori orario",
+    "d": "credenziali valide non bastano"
+   },
+   {
+    "h": "Ticket assente",
+    "d": "attività senza copertura autorizzativa"
+   },
+   {
+    "h": "Fallimenti in serie",
+    "d": "da errore a probing"
+   },
+   {
+    "h": "Percorso inatteso",
+    "d": "accesso diretto invece del jump host"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s015",
+  "layout": "evidenza",
+  "kicker": "Sistemi di controllo",
+  "titolo": "Quattro eventi che toccano il processo",
+  "eyebrow": "",
+  "testo": "Quando l'evento riguarda logica, modalità operative o presenza di apparati inattesi, il monitoraggio si avvicina al processo fisico. Qui l'attenzione deve salire rapidamente, anche prima di confermare un incidente.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m04_s016",
+  "layout": "punti",
+  "kicker": "Baseline",
+  "titolo": "La baseline vive negli eventi ordinari",
+  "intro": "Un monitoraggio maturo non vive nell'allarme permanente. Riconosce anche ciò che conferma la normalità, perché proprio questa base impedisce rumore inutile e rende più credibili i segnali davvero fuori contesto.",
+  "punti": [
+   {
+    "h": "Accesso di turno",
+    "d": "HMI prevista, account atteso"
+   },
+   {
+    "h": "Backup pianificato",
+    "d": "calendario e sistema coerenti"
+   },
+   {
+    "h": "Sincronizzazione oraria",
+    "d": "ordine operativo confermato"
+   },
+   {
+    "h": "Firme aggiornate",
+    "d": "attività prevista, fonte attesa"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s017",
+  "layout": "organigramma",
+  "kicker": "Triage operativo",
+  "titolo": "Le tre priorità degli allarmi",
+  "intro": "La priorità non misura la stranezza tecnica in astratto. Serve a decidere urgenza, persone da coinvolgere e intensità della risposta, con un criterio condiviso tra sicurezza, manutenzione e produzione.",
+  "radice": {
+   "h": "Priorità degli allarmi",
+   "d": "chi coinvolgere, entro quando, con quale intensità"
+  },
+  "rami": [
+   {
+    "h": "Alta",
+    "d": "possibile effetto sul processo o presenza non autorizzata",
+    "voci": [
+     "logica cambiata senza autorizzazione",
+     "dispositivo sconosciuto in zona controllo",
+     "sessione non prevista su sistemi critici"
+    ]
+   },
+   {
+    "h": "Media",
+    "d": "attività ostile senza impatto diretto visibile",
+    "voci": [
+     "scansione fermata dal firewall",
+     "accessi falliti ripetuti",
+     "analisi in giornata e ricerca origine"
+    ]
+   },
+   {
+    "h": "Bassa",
+    "d": "controlli efficaci o gestione pianificata",
+    "voci": [
+     "malware bloccato alla scansione",
+     "scadenze di manutenzione",
+     "registrare e pianificare"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s018",
+  "layout": "esercizio",
+  "kicker": "Principio OT",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Perché in impianto si preferisce un rilevamento passivo a un blocco automatico del traffico?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "Perché un blocco automatico può fermare un comando legittimo e causare un fermo",
+     "Perché il rilevamento passivo impedisce ogni attacco",
+     "Perché il blocco automatico non è previsto dai firewall",
+     "Perché i protocolli industriali sono sempre cifrati"
+    ],
+    "giuste": [
+     "Perché un blocco automatico può fermare un comando legittimo e causare un fermo"
+    ],
+    "spiega": "In OT la disponibilità viene prima: si rileva, si valuta con la produzione e poi si interviene."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s019",
+  "layout": "esercizio",
+  "kicker": "Caso Pastificio Matese",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: analizza i registri",
+  "intro": "Questo è un estratto dei registri del Pastificio Matese nelle ultime ore. Seleziona solo gli eventi sospetti da approfondire.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "02:13 – Workstation di ingegneria: accesso riuscito con l’account di manutenzione, fuori orario e senza ticket aperto",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "02:21 – PLC linea 2: caricamento di nuova logica dalla workstation di ingegneria, nessuna modifica autorizzata",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "03:02 – Firewall di zona: 240 connessioni negate dalla rete uffici verso i PLC",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "03:40 – HMI linea 1: 15 tentativi di accesso falliti in due minuti",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "06:00 – HMI linea 2: accesso dell’operatore del turno del mattino",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "09:15 – Server SCADA: backup pianificato completato",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "10:30 – Historian: sincronizzazione oraria riuscita",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "11:00 – Antimalware: aggiornamento pianificato delle firme completato",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s020",
+  "layout": "confronto",
+  "kicker": "Lettura del contesto",
+  "titolo": "Quattro eventi ordinari contro quattro segnali notturni",
+  "intro": "Questi quattro eventi diurni non sono sospetti in sé. Letti accanto ai quattro segnali notturni mostrano il contrasto fra baseline operativa e rottura del contesto, e giustificano l'attivazione della gestione dell'incidente.",
+  "a": {
+   "h": "Parte diurna",
+   "sub": "",
+   "punti": [
+    {
+     "d": "06:00 accesso operatore turno mattino"
+    },
+    {
+     "d": "09:15 backup SCADA pianificato"
+    },
+    {
+     "d": "10:30 sincronizzazione oraria historian"
+    },
+    {
+     "d": "11:00 firme antimalware aggiornate"
+    }
+   ]
+  },
+  "b": {
+   "h": "Parte notturna",
+   "sub": "",
+   "punti": [
+    {
+     "d": "02:13 accesso tecnico fuori orario"
+    },
+    {
+     "d": "02:21 logica PLC caricata"
+    },
+    {
+     "d": "03:02 240 connessioni negate"
+    },
+    {
+     "d": "03:40 15 tentativi falliti HMI"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m04_s021",
+  "layout": "numeri",
+  "kicker": "Classificazione allarmi",
+  "titolo": "Due domande per dare priorità",
+  "intro": "La priorità non misura quanto un evento sembri insolito: collega il segnale alla velocità di risposta. Il criterio stabile parte da due domande che riportano l'attenzione vicino al processo.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Possibile effetto sul processo",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Presenza non autorizzata in controllo",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s022",
+  "layout": "cards",
+  "kicker": "Priorità alta",
+  "titolo": "Quando la priorità alta scatta subito",
+  "intro": "Basta una delle due condizioni chiave: possibile effetto sul processo o presenza non autorizzata nella zona di controllo. In questi casi la gestione dell'incidente parte subito, ma senza perdere tracce e contesto.",
+  "cards": [
+   {
+    "h": "Effetto sul processo",
+    "d": "Basta il potenziale, non il danno"
+   },
+   {
+    "h": "Presenza non autorizzata",
+    "d": "Dentro la zona di controllo"
+   },
+   {
+    "h": "Gestione dell'incidente",
+    "d": "Avvio immediato e guidato"
+   },
+   {
+    "h": "Tracce da preservare",
+    "d": "Registri, tempi, sorgenti coinvolte"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s023",
+  "layout": "cards",
+  "kicker": "Scenari realistici",
+  "titolo": "Quattro casi di priorità alta",
+  "intro": "Negli scenari realistici il criterio diventa stabile: i casi che toccano direttamente il processo o introducono presenze non autorizzate in controllo vanno trattati ad alta priorità.",
+  "cards": [
+   {
+    "h": "Logica PLC modificata",
+    "d": "Effetto fisico potenziale immediato"
+   },
+   {
+    "h": "Dispositivo sconosciuto in controllo",
+    "d": "Presenza non autorizzata sufficiente"
+   },
+   {
+    "h": "Controllore cambia modalità",
+    "d": "Vicino alla perdita di controllo"
+   },
+   {
+    "h": "Remoto fuori orario verso PLC",
+    "d": "Alta se seguito da attività"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s024",
+  "layout": "flusso",
+  "kicker": "Priorità media",
+  "titolo": "Quando il controllo regge ma il segnale pesa",
+  "intro": "La priorità media copre eventi bloccati o senza impatto diretto visibile. Non chiedono escalation immediata, ma un'analisi rapida della sorgente, del contesto e di eventuali segnali collegati.",
+  "passi": [
+   {
+    "h": "Il controllo ha retto",
+    "d": "Tentativo bloccato, nessun effetto visibile"
+   },
+   {
+    "h": "Il segnale resta serio",
+    "d": "Scansioni o accessi falliti fuori contesto"
+   },
+   {
+    "h": "Analisi in giornata",
+    "d": "Origine, ricorrenza, asset toccati, correlazioni"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s025",
+  "layout": "confronto",
+  "kicker": "Priorità bassa",
+  "titolo": "Bassa priorità non vuol dire irrilevante",
+  "intro": "Gli eventi bassi vanno registrati e trattati, ma senza attivare l'incidente. Il punto è distinguere fra controllo efficace o manutenzione ordinaria e segnali che richiedono urgenza.",
+  "a": {
+   "h": "Rientra in bassa",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Malware bloccato alla postazione di scansione"
+    },
+    {
+     "d": "Certificato historian in scadenza 60 giorni"
+    },
+    {
+     "d": "Registrazione e trattamento pianificato"
+    }
+   ]
+  },
+  "b": {
+   "h": "Attenzione a",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Non è rumore da ignorare"
+    },
+    {
+     "d": "Ripetizioni sullo stesso asset"
+    },
+    {
+     "d": "Combinazioni con altri segnali"
+    },
+    {
+     "d": "Possibile riclassificazione successiva"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m04_s026",
+  "layout": "flusso",
+  "kicker": "Governance del criterio",
+  "titolo": "Tre passaggi per fissare il criterio",
+  "intro": "Il criterio funziona solo se diventa regola condivisa: va scritto con soglie esplicite, discusso con la produzione e corretto dopo gli eventi reali che mostrano limiti o ambiguità.",
+  "passi": [
+   {
+    "h": "Scrivere",
+    "d": "Soglie chiare per alta, media, bassa"
+   },
+   {
+    "h": "Condividere",
+    "d": "Linguaggio comune con la produzione"
+   },
+   {
+    "h": "Rivedere",
+    "d": "Dopo ogni incidente, tarare le soglie"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s027",
+  "layout": "cards",
+  "kicker": "Esercizio guidato",
+  "titolo": "Due allarmi, stessa priorità alta",
+  "intro": "L'esercizio applica il criterio su due segnali tipici. Entrambi richiedono priorità alta, ma per ragioni diverse: effetto diretto sul processo oppure presenza non autorizzata nella zona di controllo.",
+  "cards": [
+   {
+    "h": "Logica PLC non autorizzata",
+    "d": "Può cambiare subito il processo"
+   },
+   {
+    "h": "Dispositivo sconosciuto in controllo",
+    "d": "Presenza non autorizzata già critica"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s028",
+  "layout": "tabella",
+  "kicker": "Esercizio guidato",
+  "titolo": "Due allarmi da classificare come medi",
+  "cols": [
+   "Caso",
+   "Perché media",
+   "Azione immediata"
+  ],
+  "righe": [
+   [
+    "Scansione porte dalla rete uffici, bloccata dal firewall",
+    "Tentativo visibile e incoerente con i flussi ammessi",
+    "Analisi in giornata; cercare origine e segnali correlati"
+   ],
+   [
+    "HMI: 15 accessi falliti in 2 minuti",
+    "Nessun accesso riuscito, ma raffica da approfondire",
+    "Verificare orario, sorgente e contesto operativo"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s029",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: assegna la priorità agli allarmi",
+  "intro": "Assegna a ogni allarme la priorità secondo il criterio studiato.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Modifica non autorizzata della logica di un PLC di processo",
+    "tipo": "scelta",
+    "opzioni": [
+     "Alta",
+     "Media",
+     "Bassa"
+    ],
+    "giuste": [
+     "Alta"
+    ],
+    "spiega": "Modifica non autorizzata della logica di un PLC di processo: Alta."
+   },
+   {
+    "h": "Dispositivo sconosciuto comparso nella zona di controllo linea",
+    "tipo": "scelta",
+    "opzioni": [
+     "Alta",
+     "Media",
+     "Bassa"
+    ],
+    "giuste": [
+     "Alta"
+    ],
+    "spiega": "Dispositivo sconosciuto comparso nella zona di controllo linea: Alta."
+   },
+   {
+    "h": "Scansione di porte dalla rete uffici, bloccata dal firewall di zona",
+    "tipo": "scelta",
+    "opzioni": [
+     "Alta",
+     "Media",
+     "Bassa"
+    ],
+    "giuste": [
+     "Media"
+    ],
+    "spiega": "Scansione di porte dalla rete uffici, bloccata dal firewall di zona: Media."
+   },
+   {
+    "h": "Ripetuti accessi falliti a una HMI, senza alcun accesso riuscito",
+    "tipo": "scelta",
+    "opzioni": [
+     "Alta",
+     "Media",
+     "Bassa"
+    ],
+    "giuste": [
+     "Media"
+    ],
+    "spiega": "Ripetuti accessi falliti a una HMI, senza alcun accesso riuscito: Media."
+   },
+   {
+    "h": "Malware rilevato e bloccato su una chiavetta alla postazione di scansione, prima dell’ingresso in impianto",
+    "tipo": "scelta",
+    "opzioni": [
+     "Alta",
+     "Media",
+     "Bassa"
+    ],
+    "giuste": [
+     "Bassa"
+    ],
+    "spiega": "Malware rilevato e bloccato su una chiavetta alla postazione di scansione, prima dell’ingresso in impianto: Bassa."
+   },
+   {
+    "h": "Certificato del server historian in scadenza tra 60 giorni",
+    "tipo": "scelta",
+    "opzioni": [
+     "Alta",
+     "Media",
+     "Bassa"
+    ],
+    "giuste": [
+     "Bassa"
+    ],
+    "spiega": "Certificato del server historian in scadenza tra 60 giorni: Bassa."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s030",
+  "layout": "ciclo",
+  "kicker": "Sintesi",
+  "titolo": "Le quattro basi del monitoraggio maturo",
+  "intro": "Il monitoraggio diventa davvero utile quando trasforma registri e segnali in decisioni coerenti. La sequenza mentale parte dalla baseline, passa dalla priorità e si completa con prudenza OT e criterio condiviso.",
+  "ciclo": false,
+  "centro": "Decisione operativa",
+  "nodi": [
+   {
+    "h": "Baseline",
+    "d": "Normale o rottura della normalità d'impianto"
+   },
+   {
+    "h": "Priorità",
+    "d": "Alta, media o bassa secondo effetto e contesto"
+   },
+   {
+    "h": "Prudenza OT",
+    "d": "Vedere e valutare prima del blocco impulsivo"
+   },
+   {
+    "h": "Regola comune",
+    "d": "Criterio scritto, condiviso e rivisto dopo gli eventi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s031",
+  "layout": "tabella",
+  "kicker": "Contesto",
+  "titolo": "Quando lo stesso evento cambia priorità",
+  "cols": [
+   "Evento",
+   "Contesto ordinario",
+   "Quando cambia lettura"
+  ],
+  "righe": [
+   [
+    "Accesso remoto",
+    "Da jump host previsto, finestra autorizzata, ticket aperto",
+    "Di notte, senza ticket, verso workstation di ingegneria"
+   ],
+   [
+    "Connessioni negate dal firewall",
+    "Negazione isolata o errore transitorio",
+    "Raffica verso PLC da zona non autorizzata"
+   ],
+   [
+    "Nuovo dispositivo",
+    "In rete amministrativa può non essere critico",
+    "In zona di controllo pesa molto di più"
+   ],
+   [
+    "Aggiornamento firme antimalware",
+    "Evento pianificato e atteso",
+    "Sorgente inattesa o momento non previsto"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s032",
+  "layout": "timeline",
+  "kicker": "Scenario guidato",
+  "titolo": "Dal sospetto all'alta priorità",
+  "intro": "Qui non conta il singolo allarme isolato, ma la sequenza coerente dei segnali. Il quadro sale rapidamente perché un accesso fuori contesto arriva fino al cuore tecnico del processo.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Poco dopo mezzanotte",
+    "d": "Sessione dal jump host verso workstation di ingegneria, fuori finestra approvata"
+   },
+   {
+    "t": "02",
+    "h": "Pochi minuti dopo",
+    "d": "Sulla workstation parte il software di programmazione dei controllori"
+   },
+   {
+    "t": "03",
+    "h": "Terzo segnale",
+    "d": "Il PLC di linea registra un caricamento di logica"
+   },
+   {
+    "t": "04",
+    "h": "Classificazione corretta",
+    "d": "Alta priorità: attivare subito gestione incidente e verifiche di linea"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s033",
+  "layout": "confronto",
+  "kicker": "Scenario guidato",
+  "titolo": "Eventi medi separati, quadro da leggere insieme",
+  "intro": "Due allarmi medi non diventano automaticamente alta priorità. Ma quando sono ravvicinati e coerenti, il presidio maturo alza l'attenzione sul caso complessivo e accelera l'analisi.",
+  "a": {
+   "h": "Singoli allarmi",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Connessioni negate dal firewall verso i PLC"
+    },
+    {
+     "d": "Serie di accessi falliti alla HMI"
+    },
+    {
+     "d": "Nessun accesso riuscito"
+    },
+    {
+     "d": "Nessun caricamento logica o cambio modalità"
+    }
+   ]
+  },
+  "b": {
+   "h": "Lettura del quadro",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Classificazione dei singoli eventi: media"
+    },
+    {
+     "d": "Coincidenza temporale da approfondire subito"
+    },
+    {
+     "d": "Cercare origine, sistemi coinvolti e correlazioni"
+    },
+    {
+     "d": "Resta media finché manca un segno diretto sul processo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m04_s034",
+  "layout": "organigramma",
+  "kicker": "Gestione operativa",
+  "titolo": "Come si governa bene la fascia bassa",
+  "intro": "La priorità bassa funziona solo se porta a una chiusura disciplinata. Non richiede la macchina dell'incidente, ma richiede registrazione, responsabilità, pianificazione e rivalutazione quando il contesto cambia.",
+  "radice": {
+   "h": "Priorità bassa",
+   "d": "Tempo giusto, non disattenzione"
+  },
+  "rami": [
+   {
+    "h": "Registrare",
+    "d": "Conservare fatto, provenienza e contesto",
+    "voci": [
+     "Chiavetta bloccata prima dell'impianto",
+     "Chi ha portato il supporto",
+     "Dati utili per procedure e consapevolezza"
+    ]
+   },
+   {
+    "h": "Assegnare",
+    "d": "Trasformare il tema in attività tracciata",
+    "voci": [
+     "Certificato historian da rinnovare",
+     "Responsabile definito",
+     "Scadenza monitorata fino a chiusura"
+    ]
+   },
+   {
+    "h": "Migliorare",
+    "d": "Usare gli eventi bassi per correggere organizzazione",
+    "voci": [
+     "Procedure deboli",
+     "Fornitori fuori regola",
+     "Disciplina operativa da rinforzare"
+    ]
+   },
+   {
+    "h": "Rivalutare",
+    "d": "La ripetizione crea un contesto nuovo",
+    "voci": [
+     "Supporti contaminati ripetuti",
+     "Stesso fornitore coinvolto",
+     "Approfondimento più ampio necessario"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s035",
+  "layout": "numeri",
+  "kicker": "Errori da evitare",
+  "titolo": "I cinque errori tipici di classificazione",
+  "intro": "Questi errori sono frequenti proprio perché sembrano ragionevoli. Riconoscerli prima aiuta a non confondere il nome tecnico dell'evento con la sua urgenza reale.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Classificare per abitudine lessicale",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Aspettare la certezza assoluta",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Dimenticare il processo",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Considerare chiuso ciò che è solo bloccato",
+    "d": ""
+   },
+   {
+    "n": "5",
+    "h": "Essere incoerenti tra turni e ruoli",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m04_s036",
+  "layout": "chiusura",
+  "kicker": "Ripasso finale",
+  "titolo": "Quattro idee da portare al checkpoint",
+  "modNum": "04",
+  "punti": [
+   {
+    "h": "Il contesto decide il significato",
+    "d": "Chi, quando, da dove, su quale asset e con quale autorizzazione"
+   },
+   {
+    "h": "La priorità segue tre soglie chiare",
+    "d": "Alta per processo o presenza non autorizzata; media per tentativi anomali; bassa per controllo efficace o manutenzione"
+   },
+   {
+    "h": "In OT la prudenza è attiva",
+    "d": "Rilevare, correlare e decidere prima di bloccare automaticamente"
+   },
+   {
+    "h": "Il criterio deve essere comune",
+    "d": "Scritto, condiviso con produzione e rivisto dopo gli eventi reali"
+   }
+  ],
+  "prossimo": {
+   "modulo": "05",
+   "titolo": "Gestione degli incidenti, backup e ripristino"
+  }
+ }
+]

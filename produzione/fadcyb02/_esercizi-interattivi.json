@@ -1,0 +1,1324 @@
+{
+  "nota": "Attività del committente fadcyb02: domande di controllo, classificazioni, ordinamenti e selezioni come slide «Prova tu» (non bloccanti).",
+  "slide": {
+    "fadcyb02_m01_s016": {
+      "titolo": "Prova tu: assegna gli asset alle zone",
+      "intro": "Stai aggiornando l’inventario del Pastificio Matese. Assegna ogni asset alla zona corretta.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "ERP aziendale",
+          "tipo": "scelta",
+          "opzioni": [
+            "Zona enterprise (uffici)",
+            "DMZ industriale",
+            "Zona di supervisione",
+            "Zona di controllo linea",
+            "Zona safety"
+          ],
+          "giuste": [
+            "Zona enterprise (uffici)"
+          ],
+          "spiega": "ERP aziendale: Zona enterprise (uffici)."
+        },
+        {
+          "h": "Jump host per l’accesso remoto dei fornitori",
+          "tipo": "scelta",
+          "opzioni": [
+            "Zona enterprise (uffici)",
+            "DMZ industriale",
+            "Zona di supervisione",
+            "Zona di controllo linea",
+            "Zona safety"
+          ],
+          "giuste": [
+            "DMZ industriale"
+          ],
+          "spiega": "Jump host per l’accesso remoto dei fornitori: DMZ industriale."
+        },
+        {
+          "h": "Server di replica dell’historian",
+          "tipo": "scelta",
+          "opzioni": [
+            "Zona enterprise (uffici)",
+            "DMZ industriale",
+            "Zona di supervisione",
+            "Zona di controllo linea",
+            "Zona safety"
+          ],
+          "giuste": [
+            "DMZ industriale"
+          ],
+          "spiega": "Server di replica dell’historian: DMZ industriale."
+        },
+        {
+          "h": "Server SCADA",
+          "tipo": "scelta",
+          "opzioni": [
+            "Zona enterprise (uffici)",
+            "DMZ industriale",
+            "Zona di supervisione",
+            "Zona di controllo linea",
+            "Zona safety"
+          ],
+          "giuste": [
+            "Zona di supervisione"
+          ],
+          "spiega": "Server SCADA: Zona di supervisione."
+        },
+        {
+          "h": "Workstation di ingegneria",
+          "tipo": "scelta",
+          "opzioni": [
+            "Zona enterprise (uffici)",
+            "DMZ industriale",
+            "Zona di supervisione",
+            "Zona di controllo linea",
+            "Zona safety"
+          ],
+          "giuste": [
+            "Zona di supervisione"
+          ],
+          "spiega": "Workstation di ingegneria: Zona di supervisione."
+        },
+        {
+          "h": "PLC della linea 1",
+          "tipo": "scelta",
+          "opzioni": [
+            "Zona enterprise (uffici)",
+            "DMZ industriale",
+            "Zona di supervisione",
+            "Zona di controllo linea",
+            "Zona safety"
+          ],
+          "giuste": [
+            "Zona di controllo linea"
+          ],
+          "spiega": "PLC della linea 1: Zona di controllo linea."
+        },
+        {
+          "h": "Azionamenti e I/O remoti della linea 2",
+          "tipo": "scelta",
+          "opzioni": [
+            "Zona enterprise (uffici)",
+            "DMZ industriale",
+            "Zona di supervisione",
+            "Zona di controllo linea",
+            "Zona safety"
+          ],
+          "giuste": [
+            "Zona di controllo linea"
+          ],
+          "spiega": "Azionamenti e I/O remoti della linea 2: Zona di controllo linea."
+        },
+        {
+          "h": "Controllore di sicurezza dell’essiccatoio",
+          "tipo": "scelta",
+          "opzioni": [
+            "Zona enterprise (uffici)",
+            "DMZ industriale",
+            "Zona di supervisione",
+            "Zona di controllo linea",
+            "Zona safety"
+          ],
+          "giuste": [
+            "Zona safety"
+          ],
+          "spiega": "Controllore di sicurezza dell’essiccatoio: Zona safety."
+        }
+      ]
+    },
+    "fadcyb02_m01_s018": {
+      "titolo": "Prova tu",
+      "intro": "Perché in un impianto si preferisce la rilevazione passiva per costruire l’inventario?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "Perché le scansioni attive possono disturbare o bloccare i dispositivi più datati",
+            "Perché è l’unico metodo ammesso dalla norma",
+            "Perché non richiede alcun accesso alla rete",
+            "Perché rileva anche gli asset spenti"
+          ],
+          "giuste": [
+            "Perché le scansioni attive possono disturbare o bloccare i dispositivi più datati"
+          ],
+          "spiega": "La rilevazione passiva osserva il traffico senza interrogare i dispositivi: è meno completa, ma non interferisce con il processo."
+        }
+      ]
+    },
+    "fadcyb02_m01_s020": {
+      "titolo": "Prova tu: costruisci l’inventario",
+      "intro": "Metti in ordine le attività per costruire e mantenere l’inventario degli asset.",
+      "colonne": 1,
+      "campi": [
+        {
+          "h": "Raccogliere i dati da documenti, sopralluogo e rilevazione passiva",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "2"
+          ],
+          "spiega": "È il passo 2 di 6."
+        },
+        {
+          "h": "Assegnare responsabile e criticità a ogni asset",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "4"
+          ],
+          "spiega": "È il passo 4 di 6."
+        },
+        {
+          "h": "Mantenere aggiornato l’inventario con la gestione delle modifiche",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "6"
+          ],
+          "spiega": "È il passo 6 di 6."
+        },
+        {
+          "h": "Definire il perimetro e i dati da raccogliere",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "1"
+          ],
+          "spiega": "È il passo 1 di 6."
+        },
+        {
+          "h": "Verificare e riconciliare le differenze",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "3"
+          ],
+          "spiega": "È il passo 3 di 6."
+        },
+        {
+          "h": "Approvare la baseline",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "5"
+          ],
+          "spiega": "È il passo 5 di 6."
+        }
+      ]
+    },
+    "fadcyb02_m02_s031": {
+      "titolo": "Prova tu",
+      "intro": "Su una HMI con sistema operativo fuori supporto viene pubblicata una vulnerabilità grave, senza patch. Qual è la decisione corretta?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "Adottare misure compensative e aumentare il monitoraggio, pianificando la sostituzione",
+            "Ignorare la vulnerabilità perché non esiste una patch",
+            "Spegnere subito la HMI senza consultare la produzione",
+            "Installare una patch destinata a un altro sistema operativo"
+          ],
+          "giuste": [
+            "Adottare misure compensative e aumentare il monitoraggio, pianificando la sostituzione"
+          ],
+          "spiega": "Quando la patch non esiste si riduce il rischio a livello di sistema e si pianifica l’uscita dall’obsolescenza."
+        }
+      ]
+    },
+    "fadcyb02_m02_s034": {
+      "titolo": "Prova tu: decidi che cosa fare",
+      "intro": "Hai ricevuto sei segnalazioni. Per ciascuna scegli la decisione corretta.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Vulnerabilità critica, con attacchi in corso, sul jump host esposto verso l’esterno; patch disponibile e validata",
+          "tipo": "scelta",
+          "opzioni": [
+            "Applicare nella prima finestra utile, dopo test",
+            "Pianificare alla prossima fermata programmata",
+            "Misura compensativa e monitoraggio",
+            "Non applicabile: documentare"
+          ],
+          "giuste": [
+            "Applicare nella prima finestra utile, dopo test"
+          ],
+          "spiega": "Vulnerabilità critica, con attacchi in corso, sul jump host esposto verso l’esterno; patch disponibile e validata: Applicare nella prima finestra utile, dopo test."
+        },
+        {
+          "h": "Aggiornamento di sicurezza per la workstation di ingegneria, validato dal fornitore, installabile senza fermo impianto",
+          "tipo": "scelta",
+          "opzioni": [
+            "Applicare nella prima finestra utile, dopo test",
+            "Pianificare alla prossima fermata programmata",
+            "Misura compensativa e monitoraggio",
+            "Non applicabile: documentare"
+          ],
+          "giuste": [
+            "Applicare nella prima finestra utile, dopo test"
+          ],
+          "spiega": "Aggiornamento di sicurezza per la workstation di ingegneria, validato dal fornitore, installabile senza fermo impianto: Applicare nella prima finestra utile, dopo test."
+        },
+        {
+          "h": "Vulnerabilità media sul firmware del PLC di linea, raggiungibile solo dalla sua zona; l’aggiornamento richiede il fermo linea",
+          "tipo": "scelta",
+          "opzioni": [
+            "Applicare nella prima finestra utile, dopo test",
+            "Pianificare alla prossima fermata programmata",
+            "Misura compensativa e monitoraggio",
+            "Non applicabile: documentare"
+          ],
+          "giuste": [
+            "Pianificare alla prossima fermata programmata"
+          ],
+          "spiega": "Vulnerabilità media sul firmware del PLC di linea, raggiungibile solo dalla sua zona; l’aggiornamento richiede il fermo linea: Pianificare alla prossima fermata programmata."
+        },
+        {
+          "h": "Vulnerabilità grave su una HMI con sistema operativo fuori supporto: nessuna patch disponibile",
+          "tipo": "scelta",
+          "opzioni": [
+            "Applicare nella prima finestra utile, dopo test",
+            "Pianificare alla prossima fermata programmata",
+            "Misura compensativa e monitoraggio",
+            "Non applicabile: documentare"
+          ],
+          "giuste": [
+            "Misura compensativa e monitoraggio"
+          ],
+          "spiega": "Vulnerabilità grave su una HMI con sistema operativo fuori supporto: nessuna patch disponibile: Misura compensativa e monitoraggio."
+        },
+        {
+          "h": "Vulnerabilità critica sul server SCADA: il fornitore non ha ancora validato la patch per la versione in uso",
+          "tipo": "scelta",
+          "opzioni": [
+            "Applicare nella prima finestra utile, dopo test",
+            "Pianificare alla prossima fermata programmata",
+            "Misura compensativa e monitoraggio",
+            "Non applicabile: documentare"
+          ],
+          "giuste": [
+            "Misura compensativa e monitoraggio"
+          ],
+          "spiega": "Vulnerabilità critica sul server SCADA: il fornitore non ha ancora validato la patch per la versione in uso: Misura compensativa e monitoraggio."
+        },
+        {
+          "h": "Bollettino relativo a un modulo software che non è installato su nessun asset dell’inventario",
+          "tipo": "scelta",
+          "opzioni": [
+            "Applicare nella prima finestra utile, dopo test",
+            "Pianificare alla prossima fermata programmata",
+            "Misura compensativa e monitoraggio",
+            "Non applicabile: documentare"
+          ],
+          "giuste": [
+            "Non applicabile: documentare"
+          ],
+          "spiega": "Bollettino relativo a un modulo software che non è installato su nessun asset dell’inventario: Non applicabile: documentare."
+        }
+      ]
+    },
+    "fadcyb02_m02_s035": {
+      "titolo": "Prova tu: ordina il processo di patch",
+      "intro": "Metti in ordine i passi del processo di gestione di una patch.",
+      "colonne": 1,
+      "campi": [
+        {
+          "h": "Verificare l’applicabilità sull’inventario",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "2"
+          ],
+          "spiega": "È il passo 2 di 7."
+        },
+        {
+          "h": "Provare la patch in ambiente di test",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "4"
+          ],
+          "spiega": "È il passo 4 di 7."
+        },
+        {
+          "h": "Installare e verificare il funzionamento",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "6"
+          ],
+          "spiega": "È il passo 6 di 7."
+        },
+        {
+          "h": "Ricevere il bollettino di sicurezza",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "1"
+          ],
+          "spiega": "È il passo 1 di 7."
+        },
+        {
+          "h": "Valutare rischio e priorità",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "3"
+          ],
+          "spiega": "È il passo 3 di 7."
+        },
+        {
+          "h": "Eseguire il backup e pianificare la finestra",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "5"
+          ],
+          "spiega": "È il passo 5 di 7."
+        },
+        {
+          "h": "Aggiornare inventario e registrazioni",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "giuste": [
+            "7"
+          ],
+          "spiega": "È il passo 7 di 7."
+        }
+      ]
+    },
+    "fadcyb02_m03_s004": {
+      "titolo": "Prova tu: scegli le misure di hardening",
+      "intro": "Stai preparando la nuova HMI della linea 2. Seleziona solo le misure corrette.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Disabilitare servizi e porte non necessari",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Sostituire le credenziali predefinite",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Bloccare le porte USB non utilizzate",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Creare account nominativi con il minimo privilegio",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Consentire l’esecuzione dei soli programmi autorizzati",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Creare un unico account amministratore condiviso per velocizzare gli interventi",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "Collegare la HMI alla rete uffici per scaricare gli aggiornamenti",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "Lasciare sempre attivo l’accesso remoto del fornitore",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "Disattivare i registri di evento per risparmiare spazio",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        }
+      ]
+    },
+    "fadcyb02_m03_s019": {
+      "titolo": "Prova tu",
+      "intro": "Il costruttore della linea chiede di lasciare sempre attivo il proprio accesso remoto «per intervenire più in fretta». Che cosa si risponde?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "L’accesso si attiva su richiesta approvata, per l’asset e il tempo necessari, e si chiude a fine intervento",
+            "Va bene, purché la password sia lunga",
+            "Va bene, purché il collegamento avvenga di notte",
+            "L’accesso remoto è vietato in ogni caso"
+          ],
+          "giuste": [
+            "L’accesso si attiva su richiesta approvata, per l’asset e il tempo necessari, e si chiude a fine intervento"
+          ],
+          "spiega": "L’accesso remoto non si vieta: si governa, con attivazione su richiesta, limiti di tempo e di perimetro."
+        }
+      ]
+    },
+    "fadcyb02_m03_s020": {
+      "titolo": "Prova tu: valuta gli accessi remoti",
+      "intro": "Per ogni situazione indica se è conforme alla procedura di accesso remoto.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Il tecnico del fornitore si collega con VPN e autenticazione a più fattori, passando dal jump host in DMZ",
+          "tipo": "scelta",
+          "opzioni": [
+            "Conforme alla procedura",
+            "Non conforme"
+          ],
+          "giuste": [
+            "Conforme alla procedura"
+          ],
+          "spiega": "Il tecnico del fornitore si collega con VPN e autenticazione a più fattori, passando dal jump host in DMZ: Conforme alla procedura."
+        },
+        {
+          "h": "L’accesso è richiesto con ticket ed è limitato al solo asset oggetto di intervento",
+          "tipo": "scelta",
+          "opzioni": [
+            "Conforme alla procedura",
+            "Non conforme"
+          ],
+          "giuste": [
+            "Conforme alla procedura"
+          ],
+          "spiega": "L’accesso è richiesto con ticket ed è limitato al solo asset oggetto di intervento: Conforme alla procedura."
+        },
+        {
+          "h": "La sessione è registrata, supervisionata da personale interno e chiusa a fine intervento",
+          "tipo": "scelta",
+          "opzioni": [
+            "Conforme alla procedura",
+            "Non conforme"
+          ],
+          "giuste": [
+            "Conforme alla procedura"
+          ],
+          "spiega": "La sessione è registrata, supervisionata da personale interno e chiusa a fine intervento: Conforme alla procedura."
+        },
+        {
+          "h": "Un modem 4G è installato dal manutentore direttamente nel quadro del PLC",
+          "tipo": "scelta",
+          "opzioni": [
+            "Conforme alla procedura",
+            "Non conforme"
+          ],
+          "giuste": [
+            "Non conforme"
+          ],
+          "spiega": "Un modem 4G è installato dal manutentore direttamente nel quadro del PLC: Non conforme."
+        },
+        {
+          "h": "Un programma di desktop remoto gratuito resta attivo sulla HMI",
+          "tipo": "scelta",
+          "opzioni": [
+            "Conforme alla procedura",
+            "Non conforme"
+          ],
+          "giuste": [
+            "Non conforme"
+          ],
+          "spiega": "Un programma di desktop remoto gratuito resta attivo sulla HMI: Non conforme."
+        },
+        {
+          "h": "L’account del fornitore è condiviso tra tutti i suoi tecnici",
+          "tipo": "scelta",
+          "opzioni": [
+            "Conforme alla procedura",
+            "Non conforme"
+          ],
+          "giuste": [
+            "Non conforme"
+          ],
+          "spiega": "L’account del fornitore è condiviso tra tutti i suoi tecnici: Non conforme."
+        }
+      ]
+    },
+    "fadcyb02_m04_s018": {
+      "titolo": "Prova tu",
+      "intro": "Perché in impianto si preferisce un rilevamento passivo a un blocco automatico del traffico?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "Perché un blocco automatico può fermare un comando legittimo e causare un fermo",
+            "Perché il rilevamento passivo impedisce ogni attacco",
+            "Perché il blocco automatico non è previsto dai firewall",
+            "Perché i protocolli industriali sono sempre cifrati"
+          ],
+          "giuste": [
+            "Perché un blocco automatico può fermare un comando legittimo e causare un fermo"
+          ],
+          "spiega": "In OT la disponibilità viene prima: si rileva, si valuta con la produzione e poi si interviene."
+        }
+      ]
+    },
+    "fadcyb02_m04_s019": {
+      "titolo": "Prova tu: analizza i registri",
+      "intro": "Questo è un estratto dei registri del Pastificio Matese nelle ultime ore. Seleziona solo gli eventi sospetti da approfondire.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "02:13 – Workstation di ingegneria: accesso riuscito con l’account di manutenzione, fuori orario e senza ticket aperto",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "02:21 – PLC linea 2: caricamento di nuova logica dalla workstation di ingegneria, nessuna modifica autorizzata",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "03:02 – Firewall di zona: 240 connessioni negate dalla rete uffici verso i PLC",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "03:40 – HMI linea 1: 15 tentativi di accesso falliti in due minuti",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "06:00 – HMI linea 2: accesso dell’operatore del turno del mattino",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "09:15 – Server SCADA: backup pianificato completato",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "10:30 – Historian: sincronizzazione oraria riuscita",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "11:00 – Antimalware: aggiornamento pianificato delle firme completato",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        }
+      ]
+    },
+    "fadcyb02_m04_s029": {
+      "titolo": "Prova tu: assegna la priorità agli allarmi",
+      "intro": "Assegna a ogni allarme la priorità secondo il criterio studiato.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Modifica non autorizzata della logica di un PLC di processo",
+          "tipo": "scelta",
+          "opzioni": [
+            "Alta",
+            "Media",
+            "Bassa"
+          ],
+          "giuste": [
+            "Alta"
+          ],
+          "spiega": "Modifica non autorizzata della logica di un PLC di processo: Alta."
+        },
+        {
+          "h": "Dispositivo sconosciuto comparso nella zona di controllo linea",
+          "tipo": "scelta",
+          "opzioni": [
+            "Alta",
+            "Media",
+            "Bassa"
+          ],
+          "giuste": [
+            "Alta"
+          ],
+          "spiega": "Dispositivo sconosciuto comparso nella zona di controllo linea: Alta."
+        },
+        {
+          "h": "Scansione di porte dalla rete uffici, bloccata dal firewall di zona",
+          "tipo": "scelta",
+          "opzioni": [
+            "Alta",
+            "Media",
+            "Bassa"
+          ],
+          "giuste": [
+            "Media"
+          ],
+          "spiega": "Scansione di porte dalla rete uffici, bloccata dal firewall di zona: Media."
+        },
+        {
+          "h": "Ripetuti accessi falliti a una HMI, senza alcun accesso riuscito",
+          "tipo": "scelta",
+          "opzioni": [
+            "Alta",
+            "Media",
+            "Bassa"
+          ],
+          "giuste": [
+            "Media"
+          ],
+          "spiega": "Ripetuti accessi falliti a una HMI, senza alcun accesso riuscito: Media."
+        },
+        {
+          "h": "Malware rilevato e bloccato su una chiavetta alla postazione di scansione, prima dell’ingresso in impianto",
+          "tipo": "scelta",
+          "opzioni": [
+            "Alta",
+            "Media",
+            "Bassa"
+          ],
+          "giuste": [
+            "Bassa"
+          ],
+          "spiega": "Malware rilevato e bloccato su una chiavetta alla postazione di scansione, prima dell’ingresso in impianto: Bassa."
+        },
+        {
+          "h": "Certificato del server historian in scadenza tra 60 giorni",
+          "tipo": "scelta",
+          "opzioni": [
+            "Alta",
+            "Media",
+            "Bassa"
+          ],
+          "giuste": [
+            "Bassa"
+          ],
+          "spiega": "Certificato del server historian in scadenza tra 60 giorni: Bassa."
+        }
+      ]
+    },
+    "fadcyb02_m05_s008": {
+      "titolo": "Prova tu",
+      "intro": "Sono le 03:50. Sulla HMI della linea 1 compare una richiesta di riscatto. La linea è in marcia e i PLC funzionano regolarmente. Qual è la prima azione corretta?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "Isolare la zona colpita al condotto e, con la produzione, portare la linea in stato sicuro secondo le procedure di esercizio",
+            "Togliere subito alimentazione a tutti i PLC dello stabilimento",
+            "Reinstallare immediatamente la HMI per riprendere la produzione",
+            "Pagare il riscatto per recuperare la HMI il prima possibile"
+          ],
+          "giuste": [
+            "Isolare la zona colpita al condotto e, con la produzione, portare la linea in stato sicuro secondo le procedure di esercizio"
+          ],
+          "spiega": "Contenere senza creare pericoli, mantenere il controllo locale, preservare le evidenze: poi si passa a eliminazione e ripristino."
+        }
+      ]
+    },
+    "fadcyb02_m05_s029": {
+      "titolo": "Prova tu: ordina le fasi della risposta",
+      "intro": "Metti in ordine le fasi della risposta a un incidente.",
+      "colonne": 1,
+      "campi": [
+        {
+          "h": "Valutare e classificare l’incidente",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "2"
+          ],
+          "spiega": "È il passo 2 di 6."
+        },
+        {
+          "h": "Eliminare la causa, dopo aver acquisito le evidenze",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "4"
+          ],
+          "spiega": "È il passo 4 di 6."
+        },
+        {
+          "h": "Analizzare l’accaduto e aggiornare le procedure",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "6"
+          ],
+          "spiega": "È il passo 6 di 6."
+        },
+        {
+          "h": "Rilevare e registrare l’evento",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "1"
+          ],
+          "spiega": "È il passo 1 di 6."
+        },
+        {
+          "h": "Contenere, isolando zona o asset coinvolti",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "3"
+          ],
+          "spiega": "È il passo 3 di 6."
+        },
+        {
+          "h": "Ripristinare da backup verificati e riavviare in modo controllato",
+          "tipo": "scelta",
+          "opzioni": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "giuste": [
+            "5"
+          ],
+          "spiega": "È il passo 5 di 6."
+        }
+      ]
+    },
+    "fadcyb02_m05_s030": {
+      "titolo": "Prova tu: verifica il piano di backup",
+      "intro": "Stai rivedendo il piano di backup del Pastificio Matese. Seleziona solo le pratiche corrette.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Copia dei progetti dei PLC dopo ogni modifica alle logiche",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Una copia scollegata dalla rete o non modificabile",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Una copia conservata fuori sede",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Prova di ripristino periodica, con esito registrato",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Copie salvate solo sul server SCADA che si vuole proteggere",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "Sistema di backup accessibile con le credenziali di amministrazione di uso quotidiano",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "Ripristino mai provato, perché le copie risultano completate",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        }
+      ]
+    },
+    "fadcyb02_m06_s009": {
+      "titolo": "Prova tu: classifica le richieste di modifica",
+      "intro": "Assegna ogni richiesta al tipo di modifica corretto.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Sostituzione di una HMI guasta con ricambio identico e configurazione da backup, secondo procedura approvata",
+          "tipo": "scelta",
+          "opzioni": [
+            "Standard (pre-approvata)",
+            "Normale (valutazione e approvazione)",
+            "Emergenza (approvazione accelerata, revisione successiva)"
+          ],
+          "giuste": [
+            "Standard (pre-approvata)"
+          ],
+          "spiega": "Sostituzione di una HMI guasta con ricambio identico e configurazione da backup, secondo procedura approvata: Standard (pre-approvata)."
+        },
+        {
+          "h": "Aggiornamento settimanale delle firme antimalware secondo procedura",
+          "tipo": "scelta",
+          "opzioni": [
+            "Standard (pre-approvata)",
+            "Normale (valutazione e approvazione)",
+            "Emergenza (approvazione accelerata, revisione successiva)"
+          ],
+          "giuste": [
+            "Standard (pre-approvata)"
+          ],
+          "spiega": "Aggiornamento settimanale delle firme antimalware secondo procedura: Standard (pre-approvata)."
+        },
+        {
+          "h": "Nuova regola del firewall per collegare il MES a una linea",
+          "tipo": "scelta",
+          "opzioni": [
+            "Standard (pre-approvata)",
+            "Normale (valutazione e approvazione)",
+            "Emergenza (approvazione accelerata, revisione successiva)"
+          ],
+          "giuste": [
+            "Normale (valutazione e approvazione)"
+          ],
+          "spiega": "Nuova regola del firewall per collegare il MES a una linea: Normale (valutazione e approvazione)."
+        },
+        {
+          "h": "Aggiornamento del firmware dei PLC di linea a una nuova versione",
+          "tipo": "scelta",
+          "opzioni": [
+            "Standard (pre-approvata)",
+            "Normale (valutazione e approvazione)",
+            "Emergenza (approvazione accelerata, revisione successiva)"
+          ],
+          "giuste": [
+            "Normale (valutazione e approvazione)"
+          ],
+          "spiega": "Aggiornamento del firmware dei PLC di linea a una nuova versione: Normale (valutazione e approvazione)."
+        },
+        {
+          "h": "Regola di blocco da applicare subito durante un attacco in corso",
+          "tipo": "scelta",
+          "opzioni": [
+            "Standard (pre-approvata)",
+            "Normale (valutazione e approvazione)",
+            "Emergenza (approvazione accelerata, revisione successiva)"
+          ],
+          "giuste": [
+            "Emergenza (approvazione accelerata, revisione successiva)"
+          ],
+          "spiega": "Regola di blocco da applicare subito durante un attacco in corso: Emergenza (approvazione accelerata, revisione successiva)."
+        },
+        {
+          "h": "Disattivazione immediata dell’account di un fornitore risultato compromesso",
+          "tipo": "scelta",
+          "opzioni": [
+            "Standard (pre-approvata)",
+            "Normale (valutazione e approvazione)",
+            "Emergenza (approvazione accelerata, revisione successiva)"
+          ],
+          "giuste": [
+            "Emergenza (approvazione accelerata, revisione successiva)"
+          ],
+          "spiega": "Disattivazione immediata dell’account di un fornitore risultato compromesso: Emergenza (approvazione accelerata, revisione successiva)."
+        }
+      ]
+    },
+    "fadcyb02_m06_s013": {
+      "titolo": "Prova tu: verifica periodica",
+      "intro": "Stai conducendo la verifica periodica al Pastificio Matese. Seleziona solo le situazioni da registrare come non conformità.",
+      "colonne": 2,
+      "campi": [
+        {
+          "h": "Account di un ex dipendente ancora attivo sul server SCADA",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Regola del firewall «temporanea», che consente tutto il traffico tra due zone, mai rimossa",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Due switch installati sei mesi fa non presenti in inventario",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Ultima prova di ripristino eseguita tre anni fa, a fronte di una frequenza annuale stabilita",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "Sì"
+          ],
+          "spiega": "Sì."
+        },
+        {
+          "h": "Registro delle modifiche aggiornato, con le relative approvazioni",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "Credenziali predefinite sostituite su tutti i PLC",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        },
+        {
+          "h": "Sessioni remote dei fornitori registrate e archiviate",
+          "tipo": "scelta",
+          "opzioni": [
+            "Sì",
+            "No"
+          ],
+          "giuste": [
+            "No"
+          ],
+          "spiega": "No."
+        }
+      ]
+    },
+    "fadcyb02_m06_s036": {
+      "titolo": "Prova tu",
+      "intro": "Durante un attacco in corso serve subito una regola di blocco sul firewall di zona. Come si gestisce?",
+      "campi": [
+        {
+          "h": "La tua risposta",
+          "tipo": "scelta",
+          "opzioni": [
+            "Come modifica di emergenza: approvazione accelerata e revisione successiva",
+            "Come modifica standard, senza alcuna registrazione",
+            "Si attende la prossima riunione di approvazione",
+            "Si applica senza informare nessuno"
+          ],
+          "giuste": [
+            "Come modifica di emergenza: approvazione accelerata e revisione successiva"
+          ],
+          "spiega": "L’emergenza abbrevia il processo ma non lo cancella: la modifica va registrata e rivista a posteriori."
+        }
+      ]
+    }
+  }
+}

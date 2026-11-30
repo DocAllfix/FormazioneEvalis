@@ -11,7 +11,7 @@ import re, sys
 from pathlib import Path
 
 # durata dell'unità → (minuti di contenuto, slide): +1,5% sui minuti legali, ~4,5 min a slide
-BUDGET = {"1 ora": (61, 14), "2 ore": (122, 27), "2 ore e 30": (152, 34), "3 ore": (183, 41), "4 ore": (244, 54)}
+BUDGET = {"1 ora": (61, 14), "2 ore": (122, 27), "2 ore e 30": (152, 34), "3 ore": (183, 41), "4 ore": (244, 54), "3 ore e 20": (203, 45), "2 ore e 40": (163, 36)}
 
 corso = sys.argv[1]
 pesi_parole = "--pesi-parole" in sys.argv

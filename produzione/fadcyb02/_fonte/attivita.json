@@ -1,0 +1,420 @@
+[
+  {
+    "modulo": "m01",
+    "dopoSlide": 6,
+    "tipo": "cls",
+    "titolo": "Esercitazione pratica: assegna gli asset alle zone",
+    "consegna": "Stai aggiornando l’inventario del Pastificio Matese. Assegna ogni asset alla zona corretta.",
+    "categorie": [
+      "Zona enterprise (uffici)",
+      "DMZ industriale",
+      "Zona di supervisione",
+      "Zona di controllo linea",
+      "Zona safety"
+    ],
+    "voci": [
+      [
+        "ERP aziendale",
+        0
+      ],
+      [
+        "Jump host per l’accesso remoto dei fornitori",
+        1
+      ],
+      [
+        "Server di replica dell’historian",
+        1
+      ],
+      [
+        "Server SCADA",
+        2
+      ],
+      [
+        "Workstation di ingegneria",
+        2
+      ],
+      [
+        "PLC della linea 1",
+        3
+      ],
+      [
+        "Azionamenti e I/O remoti della linea 2",
+        3
+      ],
+      [
+        "Controllore di sicurezza dell’essiccatoio",
+        4
+      ]
+    ],
+    "commento": "Ogni asset ha una zona: l’inventario ora è coerente con lo schema di rete."
+  },
+  {
+    "modulo": "m01",
+    "dopoSlide": 6,
+    "tipo": "ord",
+    "titolo": "Esercitazione pratica: costruisci l’inventario",
+    "consegna": "Metti in ordine le attività per costruire e mantenere l’inventario degli asset.",
+    "voci": [
+      "Definire il perimetro e i dati da raccogliere",
+      "Raccogliere i dati da documenti, sopralluogo e rilevazione passiva",
+      "Verificare e riconciliare le differenze",
+      "Assegnare responsabile e criticità a ogni asset",
+      "Approvare la baseline",
+      "Mantenere aggiornato l’inventario con la gestione delle modifiche"
+    ],
+    "commento": "Un inventario approvato e mantenuto è la base di tutte le attività dei moduli successivi."
+  },
+  {
+    "modulo": "m02",
+    "dopoSlide": 5,
+    "tipo": "cls",
+    "titolo": "Esercitazione pratica: decidi che cosa fare",
+    "consegna": "Hai ricevuto sei segnalazioni. Per ciascuna scegli la decisione corretta.",
+    "categorie": [
+      "Applicare nella prima finestra utile, dopo test",
+      "Pianificare alla prossima fermata programmata",
+      "Misura compensativa e monitoraggio",
+      "Non applicabile: documentare"
+    ],
+    "voci": [
+      [
+        "Vulnerabilità critica, con attacchi in corso, sul jump host esposto verso l’esterno; patch disponibile e validata",
+        0
+      ],
+      [
+        "Aggiornamento di sicurezza per la workstation di ingegneria, validato dal fornitore, installabile senza fermo impianto",
+        0
+      ],
+      [
+        "Vulnerabilità media sul firmware del PLC di linea, raggiungibile solo dalla sua zona; l’aggiornamento richiede il fermo linea",
+        1
+      ],
+      [
+        "Vulnerabilità grave su una HMI con sistema operativo fuori supporto: nessuna patch disponibile",
+        2
+      ],
+      [
+        "Vulnerabilità critica sul server SCADA: il fornitore non ha ancora validato la patch per la versione in uso",
+        2
+      ],
+      [
+        "Bollettino relativo a un modulo software che non è installato su nessun asset dell’inventario",
+        3
+      ]
+    ],
+    "commento": "Hai applicato i criteri: esposizione, sfruttamento, disponibilità e validazione della patch, necessità di fermo."
+  },
+  {
+    "modulo": "m02",
+    "dopoSlide": 5,
+    "tipo": "ord",
+    "titolo": "Esercitazione pratica: ordina il processo di patch",
+    "consegna": "Metti in ordine i passi del processo di gestione di una patch.",
+    "voci": [
+      "Ricevere il bollettino di sicurezza",
+      "Verificare l’applicabilità sull’inventario",
+      "Valutare rischio e priorità",
+      "Provare la patch in ambiente di test",
+      "Eseguire il backup e pianificare la finestra",
+      "Installare e verificare il funzionamento",
+      "Aggiornare inventario e registrazioni"
+    ],
+    "commento": "La sequenza garantisce che nessuna patch arrivi in impianto senza valutazione, prova e piano di ritorno."
+  },
+  {
+    "modulo": "m03",
+    "dopoSlide": 5,
+    "tipo": "pick",
+    "titolo": "Esercitazione pratica: scegli le misure di hardening",
+    "consegna": "Stai preparando la nuova HMI della linea 2. Seleziona solo le misure corrette.",
+    "voci": [
+      [
+        "Disabilitare servizi e porte non necessari",
+        true
+      ],
+      [
+        "Sostituire le credenziali predefinite",
+        true
+      ],
+      [
+        "Bloccare le porte USB non utilizzate",
+        true
+      ],
+      [
+        "Creare account nominativi con il minimo privilegio",
+        true
+      ],
+      [
+        "Consentire l’esecuzione dei soli programmi autorizzati",
+        true
+      ],
+      [
+        "Creare un unico account amministratore condiviso per velocizzare gli interventi",
+        false
+      ],
+      [
+        "Collegare la HMI alla rete uffici per scaricare gli aggiornamenti",
+        false
+      ],
+      [
+        "Lasciare sempre attivo l’accesso remoto del fornitore",
+        false
+      ],
+      [
+        "Disattivare i registri di evento per risparmiare spazio",
+        false
+      ]
+    ],
+    "commento": "La HMI entra in esercizio con la sola superficie necessaria: registra questa configurazione nella baseline."
+  },
+  {
+    "modulo": "m03",
+    "dopoSlide": 5,
+    "tipo": "cls",
+    "titolo": "Esercitazione pratica: valuta gli accessi remoti",
+    "consegna": "Per ogni situazione indica se è conforme alla procedura di accesso remoto.",
+    "categorie": [
+      "Conforme alla procedura",
+      "Non conforme"
+    ],
+    "voci": [
+      [
+        "Il tecnico del fornitore si collega con VPN e autenticazione a più fattori, passando dal jump host in DMZ",
+        0
+      ],
+      [
+        "L’accesso è richiesto con ticket ed è limitato al solo asset oggetto di intervento",
+        0
+      ],
+      [
+        "La sessione è registrata, supervisionata da personale interno e chiusa a fine intervento",
+        0
+      ],
+      [
+        "Un modem 4G è installato dal manutentore direttamente nel quadro del PLC",
+        1
+      ],
+      [
+        "Un programma di desktop remoto gratuito resta attivo sulla HMI",
+        1
+      ],
+      [
+        "L’account del fornitore è condiviso tra tutti i suoi tecnici",
+        1
+      ]
+    ],
+    "commento": "Hai distinto l’accesso governato dalle scorciatoie che scavalcano zone e condotti."
+  },
+  {
+    "modulo": "m04",
+    "dopoSlide": 5,
+    "tipo": "pick",
+    "titolo": "Esercitazione pratica: analizza i registri",
+    "consegna": "Questo è un estratto dei registri del Pastificio Matese nelle ultime ore. Seleziona solo gli eventi sospetti da approfondire.",
+    "voci": [
+      [
+        "02:13 – Workstation di ingegneria: accesso riuscito con l’account di manutenzione, fuori orario e senza ticket aperto",
+        true
+      ],
+      [
+        "02:21 – PLC linea 2: caricamento di nuova logica dalla workstation di ingegneria, nessuna modifica autorizzata",
+        true
+      ],
+      [
+        "03:02 – Firewall di zona: 240 connessioni negate dalla rete uffici verso i PLC",
+        true
+      ],
+      [
+        "03:40 – HMI linea 1: 15 tentativi di accesso falliti in due minuti",
+        true
+      ],
+      [
+        "06:00 – HMI linea 2: accesso dell’operatore del turno del mattino",
+        false
+      ],
+      [
+        "09:15 – Server SCADA: backup pianificato completato",
+        false
+      ],
+      [
+        "10:30 – Historian: sincronizzazione oraria riuscita",
+        false
+      ],
+      [
+        "11:00 – Antimalware: aggiornamento pianificato delle firme completato",
+        false
+      ]
+    ],
+    "commento": "I quattro eventi notturni, letti insieme, raccontano una possibile intrusione: è il momento di attivare la gestione dell’incidente."
+  },
+  {
+    "modulo": "m04",
+    "dopoSlide": 5,
+    "tipo": "cls",
+    "titolo": "Esercitazione pratica: assegna la priorità agli allarmi",
+    "consegna": "Assegna a ogni allarme la priorità secondo il criterio studiato.",
+    "categorie": [
+      "Alta",
+      "Media",
+      "Bassa"
+    ],
+    "voci": [
+      [
+        "Modifica non autorizzata della logica di un PLC di processo",
+        0
+      ],
+      [
+        "Dispositivo sconosciuto comparso nella zona di controllo linea",
+        0
+      ],
+      [
+        "Scansione di porte dalla rete uffici, bloccata dal firewall di zona",
+        1
+      ],
+      [
+        "Ripetuti accessi falliti a una HMI, senza alcun accesso riuscito",
+        1
+      ],
+      [
+        "Malware rilevato e bloccato su una chiavetta alla postazione di scansione, prima dell’ingresso in impianto",
+        2
+      ],
+      [
+        "Certificato del server historian in scadenza tra 60 giorni",
+        2
+      ]
+    ],
+    "commento": "Hai applicato il criterio: effetto sul processo e presenza in zona di controllo prima di tutto."
+  },
+  {
+    "modulo": "m05",
+    "dopoSlide": 6,
+    "tipo": "ord",
+    "titolo": "Esercitazione pratica: ordina le fasi della risposta",
+    "consegna": "Metti in ordine le fasi della risposta a un incidente.",
+    "voci": [
+      "Rilevare e registrare l’evento",
+      "Valutare e classificare l’incidente",
+      "Contenere, isolando zona o asset coinvolti",
+      "Eliminare la causa, dopo aver acquisito le evidenze",
+      "Ripristinare da backup verificati e riavviare in modo controllato",
+      "Analizzare l’accaduto e aggiornare le procedure"
+    ],
+    "commento": "La sequenza evita gli errori tipici: reinstallare prima di capire, riavviare prima di aver eliminato la causa."
+  },
+  {
+    "modulo": "m05",
+    "dopoSlide": 6,
+    "tipo": "pick",
+    "titolo": "Esercitazione pratica: verifica il piano di backup",
+    "consegna": "Stai rivedendo il piano di backup del Pastificio Matese. Seleziona solo le pratiche corrette.",
+    "voci": [
+      [
+        "Copia dei progetti dei PLC dopo ogni modifica alle logiche",
+        true
+      ],
+      [
+        "Una copia scollegata dalla rete o non modificabile",
+        true
+      ],
+      [
+        "Una copia conservata fuori sede",
+        true
+      ],
+      [
+        "Prova di ripristino periodica, con esito registrato",
+        true
+      ],
+      [
+        "Copie salvate solo sul server SCADA che si vuole proteggere",
+        false
+      ],
+      [
+        "Sistema di backup accessibile con le credenziali di amministrazione di uso quotidiano",
+        false
+      ],
+      [
+        "Ripristino mai provato, perché le copie risultano completate",
+        false
+      ]
+    ],
+    "commento": "Un backup è valido solo se sopravvive all’incidente e se il ripristino è stato provato."
+  },
+  {
+    "modulo": "m06",
+    "dopoSlide": 6,
+    "tipo": "cls",
+    "titolo": "Esercitazione pratica: classifica le richieste di modifica",
+    "consegna": "Assegna ogni richiesta al tipo di modifica corretto.",
+    "categorie": [
+      "Standard (pre-approvata)",
+      "Normale (valutazione e approvazione)",
+      "Emergenza (approvazione accelerata, revisione successiva)"
+    ],
+    "voci": [
+      [
+        "Sostituzione di una HMI guasta con ricambio identico e configurazione da backup, secondo procedura approvata",
+        0
+      ],
+      [
+        "Aggiornamento settimanale delle firme antimalware secondo procedura",
+        0
+      ],
+      [
+        "Nuova regola del firewall per collegare il MES a una linea",
+        1
+      ],
+      [
+        "Aggiornamento del firmware dei PLC di linea a una nuova versione",
+        1
+      ],
+      [
+        "Regola di blocco da applicare subito durante un attacco in corso",
+        2
+      ],
+      [
+        "Disattivazione immediata dell’account di un fornitore risultato compromesso",
+        2
+      ]
+    ],
+    "commento": "Ogni richiesta segue il percorso proporzionato al rischio."
+  },
+  {
+    "modulo": "m06",
+    "dopoSlide": 6,
+    "tipo": "pick",
+    "titolo": "Esercitazione pratica: verifica periodica",
+    "consegna": "Stai conducendo la verifica periodica al Pastificio Matese. Seleziona solo le situazioni da registrare come non conformità.",
+    "voci": [
+      [
+        "Account di un ex dipendente ancora attivo sul server SCADA",
+        true
+      ],
+      [
+        "Regola del firewall «temporanea», che consente tutto il traffico tra due zone, mai rimossa",
+        true
+      ],
+      [
+        "Due switch installati sei mesi fa non presenti in inventario",
+        true
+      ],
+      [
+        "Ultima prova di ripristino eseguita tre anni fa, a fronte di una frequenza annuale stabilita",
+        true
+      ],
+      [
+        "Registro delle modifiche aggiornato, con le relative approvazioni",
+        false
+      ],
+      [
+        "Credenziali predefinite sostituite su tutti i PLC",
+        false
+      ],
+      [
+        "Sessioni remote dei fornitori registrate e archiviate",
+        false
+      ]
+    ],
+    "commento": "Quattro non conformità, ciascuna da chiudere con azione correttiva, responsabile e scadenza."
+  }
+]

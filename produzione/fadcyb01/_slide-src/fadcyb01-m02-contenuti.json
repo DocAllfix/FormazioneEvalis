@@ -1,0 +1,1283 @@
+[
+ {
+  "id": "fadcyb01_m02_s001",
+  "layout": "apertura",
+  "kicker": "Modulo 2",
+  "titolo": "La mappa iniziale della serie IEC 62443",
+  "corsoLabel": "IEC 62443 · Fondamenti",
+  "eyebrow": "Modulo 2",
+  "sottotitolo": "In questo modulo costruiamo la bussola necessaria per leggere la serie: origine, natura orizzontale, copertura del ciclo di vita, ruoli coinvolti e logica interna dei documenti.",
+  "agenda": [
+   "Origine e doppia denominazione",
+   "Norma orizzontale",
+   "Ciclo di vita completo",
+   "Attori e responsabilità",
+   "Struttura della serie"
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s002",
+  "layout": "cards",
+  "kicker": "Perimetro di applicazione",
+  "titolo": "I cinque contesti della norma orizzontale",
+  "intro": "La serie usa la stessa grammatica di sicurezza in ambienti industriali diversi, adattando le scelte a processi, rischi operativi, vincoli di disponibilità e superfici di attacco specifiche.",
+  "cards": [
+   {
+    "h": "Manifatturiero",
+    "d": "continuità produttiva e reti di linea"
+   },
+   {
+    "h": "Energia",
+    "d": "vincoli severi di disponibilità"
+   },
+   {
+    "h": "Acqua",
+    "d": "servizio pubblico e trattamento"
+   },
+   {
+    "h": "Trasporti",
+    "d": "automazione distribuita e collegamenti"
+   },
+   {
+    "h": "Edifici",
+    "d": "superfici di attacco differenti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s003",
+  "layout": "timeline",
+  "kicker": "Approccio di fondo",
+  "titolo": "Le cinque fasi del ciclo di vita",
+  "intro": "La sicurezza industriale non inizia in esercizio: nasce nelle scelte di progetto, passa dall'integrazione, governa l'operatività quotidiana e arriva fino alla rimozione finale di dati e collegamenti.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Progettazione",
+    "d": "architettura, accessi, segmentazione iniziale"
+   },
+   {
+    "t": "02",
+    "h": "Integrazione",
+    "d": "prodotti diversi, configurazioni, dipendenze"
+   },
+   {
+    "t": "03",
+    "h": "Esercizio",
+    "d": "utenti, modifiche, backup, monitoraggio"
+   },
+   {
+    "t": "04",
+    "h": "Manutenzione",
+    "d": "privilegi, procedure, supporto remoto"
+   },
+   {
+    "t": "05",
+    "h": "Dismissione",
+    "d": "rimozione di dati e credenziali"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s004",
+  "layout": "organigramma",
+  "kicker": "Ruoli nell'impianto",
+  "titolo": "Tre attori, responsabilità distinte",
+  "intro": "La serie mette ordine dove spesso nascono gli incidenti: chiarisce chi decide il rischio, chi realizza e mantiene il sistema, chi sviluppa i prodotti e ne dichiara capacità e limiti.",
+  "radice": {
+   "h": "Sicurezza dell'impianto",
+   "d": "coordinare decisioni, servizi e capacità tecniche"
+  },
+  "rami": [
+   {
+    "h": "Asset owner",
+    "d": "definisce priorità e rischio accettabile",
+    "voci": [
+     "programma complessivo",
+     "criteri operativi",
+     "decisioni finali"
+    ]
+   },
+   {
+    "h": "Fornitore di servizi",
+    "d": "integra, configura, mette in servizio, mantiene",
+    "voci": [
+     "rete di impianto",
+     "supporto remoto",
+     "attività sul campo"
+    ]
+   },
+   {
+    "h": "Fornitore di prodotto",
+    "d": "sviluppa apparati e software",
+    "voci": [
+     "capacità dichiarate",
+     "limiti noti",
+     "supporto nel tempo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s005",
+  "layout": "ciclo",
+  "kicker": "Architettura concettuale",
+  "titolo": "I tre piani della visione integrata",
+  "intro": "IEC 62443 non si esaurisce né nella governance né nel prodotto: tiene insieme organizzazione, sistema e componente, perché un impianto coerente richiede contemporaneamente regole, architettura e capacità tecniche.",
+  "ciclo": false,
+  "centro": "Coerenza della sicurezza",
+  "nodi": [
+   {
+    "h": "Organizzativo",
+    "d": "ruoli, processi, modifiche, disciplina operativa"
+   },
+   {
+    "h": "Sistema",
+    "d": "architettura, integrazione, interfacce, esposizioni"
+   },
+   {
+    "h": "Componente",
+    "d": "funzioni, hardening, aggiornabilità, supporto"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s006",
+  "layout": "esercizio",
+  "kicker": "Bussola della serie",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Quale parte della serie è il riferimento per i requisiti da chiedere a chi integra o mantiene l’impianto?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "La parte 2-4",
+     "La parte 4-2",
+     "La parte 1-1",
+     "La parte 3-3"
+    ],
+    "giuste": [
+     "La parte 2-4"
+    ],
+    "spiega": "La 2-4 definisce i requisiti del programma di sicurezza dei fornitori di servizi IACS."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s007",
+  "layout": "confronto",
+  "kicker": "Gruppo 1",
+  "titolo": "Lingua comune prima dei requisiti",
+  "intro": "Il gruppo generale riduce il rumore nelle discussioni tecniche: chiarisce termini e modelli, così contratti, progetti e decisioni non partono da definizioni implicite o incoerenti.",
+  "a": {
+   "h": "Senza fondamento comune",
+   "sub": "",
+   "punti": [
+    {
+     "d": "stessa parola, significati diversi"
+    },
+    {
+     "d": "documenti ambigui"
+    },
+    {
+     "d": "riunioni apparentemente allineate"
+    },
+    {
+     "d": "ruoli e oggetti confusi"
+    }
+   ]
+  },
+  "b": {
+   "h": "Con il gruppo uno",
+   "sub": "",
+   "punti": [
+    {
+     "d": "terminologia condivisa"
+    },
+    {
+     "d": "modelli concettuali chiari"
+    },
+    {
+     "d": "distinzione tra sistema e componente"
+    },
+    {
+     "d": "conversazioni tecniche più solide"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m02_s008",
+  "layout": "split",
+  "kicker": "Gruppo 2",
+  "titolo": "Governo operativo della sicurezza",
+  "lead": "Qui il centro non è il dispositivo ma la capacità dell'organizzazione di governare attività ricorrenti, servizi esterni, modifiche e aggiornamenti senza perdere controllo sul rischio operativo.",
+  "punti": [
+   {
+    "h": "Programma dell'asset owner",
+    "d": "responsabilità, criteri, controlli ricorrenti"
+   },
+   {
+    "h": "Fornitori di servizi",
+    "d": "aspettative esplicite e confini chiari"
+   },
+   {
+    "h": "Gestione delle patch",
+    "d": "valutare, testare, autorizzare, eseguire"
+   },
+   {
+    "h": "Eccezioni operative",
+    "d": "approvazioni, finestre, tracciabilità nel tempo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s009",
+  "layout": "confronto",
+  "kicker": "Gruppi 3 e 4",
+  "titolo": "Sistema e componente, piani complementari",
+  "intro": "I due gruppi si completano: uno guarda all'architettura reale e al rischio complessivo, l'altro alla qualità del prodotto e alle capacità tecniche rese disponibili dal fornitore.",
+  "a": {
+   "h": "Gruppo 3 · Sistema",
+   "sub": "",
+   "punti": [
+    {
+     "d": "valutazione del rischio di progetto"
+    },
+    {
+     "d": "requisiti di sicurezza complessivi"
+    },
+    {
+     "d": "dipendenze tra apparati e servizi"
+    },
+    {
+     "d": "architettura, esposizioni, configurazioni"
+    }
+   ]
+  },
+  "b": {
+   "h": "Gruppo 4 · Componente",
+   "sub": "",
+   "punti": [
+    {
+     "d": "ciclo di sviluppo sicuro"
+    },
+    {
+     "d": "requisiti tecnici del prodotto"
+    },
+    {
+     "d": "capacità dichiarate dal fornitore"
+    },
+    {
+     "d": "supporto e mantenimento nel tempo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m02_s010",
+  "layout": "cards",
+  "kicker": "Mappa rapida",
+  "titolo": "Le 8 parti più usate e la domanda chiave",
+  "intro": "Per orientarti tra i numeri della serie, associa ogni parte a una domanda professionale concreta. Questa mappa copre le otto parti che ricorrono più spesso in progetti, offerte, valutazioni e discussioni operative.",
+  "cards": [
+   {
+    "h": "IEC 62443-1-1",
+    "d": "Quali concetti e modelli comuni servono"
+   },
+   {
+    "h": "IEC 62443-2-1",
+    "d": "Come strutturare il programma di sicurezza dell'asset owner"
+   },
+   {
+    "h": "IEC 62443-2-3",
+    "d": "Come gestire le patch in ambienti industriali"
+   },
+   {
+    "h": "IEC 62443-2-4",
+    "d": "Che cosa chiedere ai fornitori di servizi IACS"
+   },
+   {
+    "h": "IEC 62443-3-2",
+    "d": "Come valutare il rischio di progettazione del sistema"
+   },
+   {
+    "h": "IEC 62443-3-3",
+    "d": "Quali requisiti e livelli di sicurezza servono"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s011",
+  "layout": "flusso",
+  "kicker": "Prime due parti",
+  "titolo": "Dalla parte 1-1 al programma 2-1",
+  "intro": "Le prime due parti che incontri più spesso fanno due lavori complementari: prima allineano linguaggio e modelli, poi spostano l'attenzione su come l'asset owner struttura e governa il proprio programma di sicurezza.",
+  "passi": [
+   {
+    "h": "Parte 1-1",
+    "d": "Definizioni e modelli per parlare la stessa lingua"
+   },
+   {
+    "h": "Allineamento",
+    "d": "Direzione, manutenzione, automazione, IT, fornitori"
+   },
+   {
+    "h": "Usi pratici",
+    "d": "Workshop iniziali, glossari interni, capitolati meno ambigui"
+   },
+   {
+    "h": "Parte 2-1",
+    "d": "Programma di sicurezza dell'asset owner"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s012",
+  "layout": "cards",
+  "kicker": "Gruppo due",
+  "titolo": "Patch e service provider: due snodi diversi",
+  "intro": "Queste due parti toccano l'operatività quotidiana: la prima guida la gestione delle patch in impianto, la seconda chiarisce che cosa chiedere a chi integra, mantiene e supporta il sistema nel tempo.",
+  "cards": [
+   {
+    "h": "Parte 2-3",
+    "d": "Guida patch con equilibrio tra sicurezza e continuità"
+   },
+   {
+    "h": "Due errori",
+    "d": "Aggiornare subito tutto oppure non aggiornare mai"
+   },
+   {
+    "h": "Processo chiaro",
+    "d": "Informazioni, rischio, test, autorizzazione, esecuzione"
+   },
+   {
+    "h": "Parte 2-4",
+    "d": "Requisiti per integratori, manutentori e service provider"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s013",
+  "layout": "flusso",
+  "kicker": "Gruppo tre",
+  "titolo": "Dal rischio di progetto ai requisiti di sistema",
+  "intro": "Nel gruppo tre il passaggio chiave è logico: prima capisci il rischio che conta nel tuo contesto, poi traduci quel ragionamento in requisiti di sistema e livelli di sicurezza verificabili.",
+  "passi": [
+   {
+    "h": "Parte 3-2",
+    "d": "Valuta esposizioni, conseguenze e priorità operative"
+   },
+   {
+    "h": "Proporzione",
+    "d": "Distingue misure necessarie, utili, appariscenti"
+   },
+   {
+    "h": "Architettura",
+    "d": "Evita di replicare soluzioni viste altrove"
+   },
+   {
+    "h": "Parte 3-3",
+    "d": "Traduce il rischio in requisiti e livelli"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s014",
+  "layout": "split",
+  "kicker": "Gruppo componente",
+  "titolo": "Le parti 4-1 e 4-2 guardano il prodotto",
+  "lead": "Il gruppo componente guarda il prodotto da due lati complementari: come nasce e viene mantenuto dal produttore, e quali capacità tecniche di sicurezza il componente mette realmente a disposizione.",
+  "punti": [
+   {
+    "h": "Parte 4-1",
+    "d": "Disciplina di sviluppo, modifiche, difetti, supporto"
+   },
+   {
+    "h": "Parte 4-2",
+    "d": "Capacità tecniche reali del componente"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s015",
+  "layout": "numeri",
+  "kicker": "Ruolo chiave",
+  "titolo": "Le 3 responsabilità dell'asset owner",
+  "intro": "L'asset owner è chi possiede o gestisce l'impianto e ne porta il rischio complessivo. Anche quando la responsabilità è distribuita internamente, le decisioni finali non si trasferiscono a fornitori esterni.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Decidere il rischio tollerabile",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Governare programma, ruoli, eccezioni",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Esercire ogni giorno le conseguenze",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s016",
+  "layout": "timeline",
+  "kicker": "Fornitore di servizi",
+  "titolo": "Il controllo continua lungo tutto il rapporto",
+  "intro": "Il fornitore di servizi pesa sulla sicurezza perché configura, modifica, aggiorna e supporta il sistema nel tempo. Proprio per questo vanno chiariti responsabilità, privilegi e controlli lungo tutto il rapporto.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Integrazione",
+    "d": "Configura e mette in servizio la soluzione"
+   },
+   {
+    "t": "02",
+    "h": "Supporto",
+    "d": "Diagnosi, modifiche, aggiornamenti, continuità operativa"
+   },
+   {
+    "t": "03",
+    "h": "Transizione",
+    "d": "Cambiano soggetti, privilegi, finestre operative"
+   },
+   {
+    "t": "04",
+    "h": "Controllo",
+    "d": "Account, accessi remoti, documentazione, evidenze"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s017",
+  "layout": "confronto",
+  "kicker": "Fornitore di prodotto",
+  "titolo": "Due piani del fornitore di prodotto",
+  "intro": "Per leggere bene questo ruolo conviene separare ciò che il produttore fa nel proprio sviluppo da ciò che il componente dichiara di saper offrire. I due piani si sostengono, ma non coincidono.",
+  "a": {
+   "h": "Processo di sviluppo",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Progetta, aggiorna, corregge, mantiene"
+    },
+    {
+     "d": "Maturità e tracciabilità contano"
+    },
+    {
+     "d": "Il supporto continua nel tempo"
+    }
+   ]
+  },
+  "b": {
+   "h": "Capacità dichiarate",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Funzioni e caratteristiche di sicurezza"
+    },
+    {
+     "d": "Limiti e modalità di aggiornamento"
+    },
+    {
+     "d": "Non garantiscono da sole il sistema finale"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m02_s018",
+  "layout": "cards",
+  "kicker": "Ruoli sovrapposti",
+  "titolo": "Quando la stessa azienda cambia cappello",
+  "intro": "Nella realtà molte organizzazioni indossano più cappelli. La chiarezza non serve a creare burocrazia, ma a evitare sovrapposizioni opache quando prodotto, servizi e responsabilità operative convivono nella stessa azienda.",
+  "cards": [
+   {
+    "h": "Costruttore di macchine",
+    "d": "Può essere prodotto e servizio insieme"
+   },
+   {
+    "h": "Momento operativo",
+    "d": "Avviamento, integrazione, teleassistenza cambiano il ruolo"
+   },
+   {
+    "h": "Confini da scrivere",
+    "d": "Chi autorizza, traccia le attività, risponde"
+   },
+   {
+    "h": "Anche all'interno",
+    "d": "Automazione, manutenzione e IT vanno distinti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s019",
+  "layout": "esercizio",
+  "kicker": "Ruoli e responsabilità",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Chi è responsabile di decidere quale rischio è tollerabile per l’impianto?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "L’asset owner",
+     "Il fornitore di prodotto",
+     "Il fornitore di servizi di integrazione",
+     "L’ente di normazione"
+    ],
+    "giuste": [
+     "L’asset owner"
+    ],
+    "spiega": "Il rischio è dell’asset owner: fornitori e integratori contribuiscono, ma la decisione e la responsabilità restano a chi esercisce l’impianto."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s020",
+  "layout": "organigramma",
+  "kicker": "Quadro d’insieme",
+  "titolo": "Tre ruoli, un impianto, contributi distinti",
+  "intro": "Asset owner, fornitore di servizi e fornitore di prodotto guardano lo stesso impianto da tre prospettive diverse. La sicurezza migliora quando contributi e limiti di ciascuno sono dichiarati senza sovrapposizioni.",
+  "radice": {
+   "h": "Stesso impianto",
+   "d": "Tre prospettive complementari, interfacce da chiarire"
+  },
+  "rami": [
+   {
+    "h": "Asset owner",
+    "d": "governa rischio e priorità",
+    "voci": [
+     "rischio dell’impianto",
+     "programma di sicurezza",
+     "autorizzazioni e criteri"
+    ]
+   },
+   {
+    "h": "Fornitore di servizi",
+    "d": "integra e mantiene",
+    "voci": [
+     "integrazione",
+     "messa in servizio",
+     "supporto e manutenzione"
+    ]
+   },
+   {
+    "h": "Fornitore di prodotto",
+    "d": "sviluppa e supporta componenti",
+    "voci": [
+     "sviluppo dei prodotti",
+     "supporto lungo il ciclo di vita",
+     "capacità dichiarate"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s021",
+  "layout": "tabella",
+  "kicker": "Lettura dei documenti",
+  "titolo": "Tre tipi di documento, tre usi",
+  "cols": [
+   "Tipo",
+   "Che cosa offre",
+   "Come leggerlo"
+  ],
+  "righe": [
+   [
+    "Requisiti verificabili",
+    "base prescrittiva",
+    "per conformità e responsabilità"
+   ],
+   [
+    "Indicazioni tecniche",
+    "temi evolutivi o specialistici",
+    "per orientare il lavoro"
+   ],
+   [
+    "Guida e buone pratiche",
+    "esempi e approcci utili",
+    "non come obblighi rigidi"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s022",
+  "layout": "punti",
+  "kicker": "Norma internazionale",
+  "titolo": "Sei norme internazionali con requisiti verificabili",
+  "intro": "Quando serve una base controllabile per discutere conformità, capacità e responsabilità, il corso richiama soprattutto queste sei parti della serie IEC 62443.",
+  "punti": [
+   {
+    "h": "IEC 62443-2-1",
+    "d": "Norma internazionale"
+   },
+   {
+    "h": "IEC 62443-2-4",
+    "d": "Norma internazionale"
+   },
+   {
+    "h": "IEC 62443-3-2",
+    "d": "Norma internazionale"
+   },
+   {
+    "h": "IEC 62443-3-3",
+    "d": "Norma internazionale"
+   },
+   {
+    "h": "IEC 62443-4-1",
+    "d": "Norma internazionale"
+   },
+   {
+    "h": "IEC 62443-4-2",
+    "d": "Norma internazionale"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s023",
+  "layout": "ciclo",
+  "kicker": "Documenti di guida",
+  "titolo": "Specifica tecnica e Rapporto tecnico: guida utile",
+  "intro": "Dopo le norme più prescrittive, Specifica tecnica e Rapporto tecnico offrono orientamento, chiarimenti applicativi e buone pratiche. Sono preziosi, ma vanno letti senza trasformarli automaticamente in obblighi rigidi.",
+  "ciclo": false,
+  "centro": "Funzione di guida",
+  "nodi": [
+   {
+    "h": "Specifica tecnica",
+    "d": "orientamento su temi evolutivi o specialistici"
+   },
+   {
+    "h": "Rapporto tecnico",
+    "d": "guida, esempi e buone pratiche"
+   },
+   {
+    "h": "Gestione delle patch",
+    "d": "equilibrio tra sicurezza, compatibilità e continuità"
+   },
+   {
+    "h": "Lettura corretta",
+    "d": "utile senza forzare ogni indicazione a requisito"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s024",
+  "layout": "evidenza",
+  "kicker": "Metodo di lettura",
+  "titolo": "Normativo, informativo e edizione vigente",
+  "eyebrow": "",
+  "testo": "Anche dentro la stessa parte serve una lettura precisa: i punti normativi sostengono requisiti e verifiche, gli allegati informativi aiutano l’applicazione, l’edizione in vigore stabilizza contratti e audit.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m02_s025",
+  "layout": "piramide",
+  "kicker": "Processi",
+  "titolo": "Quattro livelli per leggere la maturità",
+  "intro": "Nei processi la domanda non è solo se un’attività esiste, ma quanto è disciplinata, ripetibile e migliorabile. I livelli di maturità misurano questa qualità organizzativa, non la robustezza tecnica di sistemi e componenti.",
+  "livelli": [
+   {
+    "h": "ML 4",
+    "d": "processo misurato e migliorato nel tempo"
+   },
+   {
+    "h": "ML 3",
+    "d": "applicazione coerente e dimostrabile"
+   },
+   {
+    "h": "ML 2",
+    "d": "procedure scritte e personale formato"
+   },
+   {
+    "h": "ML 1",
+    "d": "attività presenti, ma non ripetibili"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s026",
+  "layout": "evidenza",
+  "kicker": "Maturità",
+  "titolo": "ML 1: il processo vive nelle persone",
+  "eyebrow": "",
+  "testo": "ML 1 descrive attività reali ma poco strutturate: il lavoro procede grazie a esperienza individuale, memoria informale e iniziativa del momento, con forte dipendenza da poche persone chiave.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m02_s027",
+  "layout": "definizione",
+  "kicker": "Maturità",
+  "titolo": "ML 2: procedure scritte, personale formato",
+  "eyebrow": "",
+  "definizione": "Processo gestito: ruoli, sequenze e criteri minimi sono documentati e insegnati, riducendo l’improvvisazione senza garantire ancora piena uniformità in ogni circostanza.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m02_s028",
+  "layout": "confronto",
+  "kicker": "Maturity level",
+  "titolo": "ML 3: processo definito, dimostrabile, ripetibile",
+  "intro": "Il salto da ML 2 a ML 3 non è avere più documenti, ma poter mostrare un processo usato con coerenza, indipendente da persone, team e situazioni ordinarie.",
+  "a": {
+   "h": "ML 2",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Procedure scritte"
+    },
+    {
+     "d": "Personale formato"
+    },
+    {
+     "d": "Base organizzata presente"
+    },
+    {
+     "d": "Coerenza ancora non dimostrata"
+    }
+   ]
+  },
+  "b": {
+   "h": "ML 3",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Evidenze credibili d'uso"
+    },
+    {
+     "d": "Applicazione coerente tra tecnici"
+    },
+    {
+     "d": "Deviazioni gestite in controllo"
+    },
+    {
+     "d": "Risultati meno dipendenti dal caso"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m02_s029",
+  "layout": "flusso",
+  "kicker": "Maturity level",
+  "titolo": "ML 4: processo misurato e migliorato",
+  "intro": "A ML 4 il processo non viene solo seguito: viene osservato, interpretato e corretto nel tempo, così la sicurezza resta efficace anche quando contesto, persone e tecnologie cambiano.",
+  "passi": [
+   {
+    "h": "Rendere visibile",
+    "d": "Controlli, riesami, osservazione del processo"
+   },
+   {
+    "h": "Leggere le debolezze",
+    "d": "Deviazioni ricorrenti, ritardi, eccezioni"
+   },
+   {
+    "h": "Intervenire",
+    "d": "Correggere, semplificare, rafforzare"
+   },
+   {
+    "h": "Aggiornare nel tempo",
+    "d": "Procedure e formazione evolvono"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s030",
+  "layout": "cards",
+  "kicker": "Certificazioni",
+  "titolo": "Quattro oggetti, quattro attestazioni diverse",
+  "intro": "Nella IEC 62443 non esiste un timbro unico: valutazioni e certificazioni possono riguardare oggetti diversi, e cambiano significato in base a ciò che è stato realmente esaminato.",
+  "cards": [
+   {
+    "h": "IEC 62443-4-1",
+    "d": "Processo di sviluppo del prodotto"
+   },
+   {
+    "h": "IEC 62443-4-2",
+    "d": "Componente e requisiti tecnici"
+   },
+   {
+    "h": "IEC 62443-3-3",
+    "d": "Sistema e requisiti di sistema"
+   },
+   {
+    "h": "IEC 62443-2-4",
+    "d": "Processo del fornitore di servizi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s031",
+  "layout": "evidenza",
+  "kicker": "IEC 62443-4-1",
+  "titolo": "IEC 62443-4-1 guarda il produttore",
+  "eyebrow": "",
+  "testo": "La valutazione non guarda il singolo dispositivo in campo, ma il modo in cui il fornitore progetta, modifica, mantiene e supporta i prodotti nel tempo.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m02_s032",
+  "layout": "confronto",
+  "kicker": "IEC 62443-4-2",
+  "titolo": "IEC 62443-4-2 attesta il componente",
+  "intro": "Qui il fuoco si sposta dal processo del produttore al prodotto stesso: una lettura utile per scegliere meglio, ma pericolosa se trasformata in garanzia dell'intero sistema.",
+  "a": {
+   "h": "Attesta",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Capacità tecniche del componente"
+    },
+    {
+     "d": "Requisiti nel perimetro definito"
+    },
+    {
+     "d": "Base utile per scegliere e integrare"
+    }
+   ]
+  },
+  "b": {
+   "h": "Non attesta",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Sicurezza dell'intero sistema"
+    },
+    {
+     "d": "Configurazione corretta sul campo"
+    },
+    {
+     "d": "Governo di accessi e operatività"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m02_s033",
+  "layout": "split",
+  "kicker": "IEC 62443-3-3",
+  "titolo": "IEC 62443-3-3 valuta il sistema",
+  "lead": "Quando l'oggetto è il sistema, non conta il singolo mattone ma l'insieme integrato. Per questo perimetro e contesto operativo diventano parte centrale della lettura.",
+  "punti": [
+   {
+    "h": "Insieme integrato",
+    "d": "Architettura, configurazione, collegamenti, gestione"
+   },
+   {
+    "h": "Perimetro reale",
+    "d": "Non coincide sempre con l'intero impianto"
+   },
+   {
+    "h": "Coerenza col sito",
+    "d": "Il rischio operativo richiede adattamento"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s034",
+  "layout": "confronto",
+  "kicker": "IEC 62443-2-4",
+  "titolo": "Rapidità non basta nel servizio OT",
+  "intro": "Nella manutenzione e nel supporto OT, tempi e costo contano; ma la differenza vera emerge da processi, responsabilità, formazione e tracciabilità del fornitore.",
+  "a": {
+   "h": "Se guardi solo rapidità",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Tempo di intervento"
+    },
+    {
+     "d": "Costo del contratto"
+    },
+    {
+     "d": "Disponibilità fuori orario"
+    }
+   ]
+  },
+  "b": {
+   "h": "Se valuti il processo",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Accessi e modifiche governati"
+    },
+    {
+     "d": "Procedure chiare e personale formato"
+    },
+    {
+     "d": "Tracciabilità e continuità operativa"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m02_s035",
+  "layout": "numeri",
+  "kicker": "Metodo di lettura",
+  "titolo": "Le quattro domande sul certificato",
+  "intro": "Per leggere un certificato senza sopravvalutarlo, servono quattro controlli sempre uguali: identificano oggetto, aggiornamento normativo, grado richiamato e confine reale dell'attestazione.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Parte richiamata",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Edizione di riferimento",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Livello dichiarato",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Perimetro coperto",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s036",
+  "layout": "evidenza",
+  "kicker": "Messaggio chiave",
+  "titolo": "Il certificato non basta all'impianto",
+  "eyebrow": "",
+  "testo": "Un componente valutato migliora il punto di partenza, ma la sicurezza di impianto dipende da come quel componente viene inserito, regolato e gestito ogni giorno.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m02_s037",
+  "layout": "cards",
+  "kicker": "Esercizio guidato",
+  "titolo": "Quattro attività, due ruoli chiave",
+  "intro": "Nella prima metà dell’esercizio, il confine è netto: governo del rischio e del programma in capo all’asset owner; realizzazione e manutenzione sul sito in capo al fornitore di servizi.",
+  "cards": [
+   {
+    "h": "Programma di sicurezza dell’impianto",
+    "d": "Lo definisce e lo gestisce l’asset owner"
+   },
+   {
+    "h": "Rischio tollerabile e livelli obiettivo",
+    "d": "L’approvazione finale resta interna al sito"
+   },
+   {
+    "h": "Progettazione e messa in servizio",
+    "d": "Compito del fornitore di servizi presso il cliente"
+   },
+   {
+    "h": "Manutenzione su contratto di servizio",
+    "d": "Responsabilità del fornitore di servizi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s038",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: chi fa che cosa",
+  "intro": "Assegna ogni attività al ruolo che ne è responsabile.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Definisce e gestisce il programma di sicurezza dell’impianto",
+    "tipo": "scelta",
+    "opzioni": [
+     "Asset owner",
+     "Fornitore di servizi",
+     "Fornitore di prodotto"
+    ],
+    "giuste": [
+     "Asset owner"
+    ],
+    "spiega": "Definisce e gestisce il programma di sicurezza dell’impianto: Asset owner."
+   },
+   {
+    "h": "Approva il rischio tollerabile e i livelli di sicurezza obiettivo",
+    "tipo": "scelta",
+    "opzioni": [
+     "Asset owner",
+     "Fornitore di servizi",
+     "Fornitore di prodotto"
+    ],
+    "giuste": [
+     "Asset owner"
+    ],
+    "spiega": "Approva il rischio tollerabile e i livelli di sicurezza obiettivo: Asset owner."
+   },
+   {
+    "h": "Progetta e mette in servizio la soluzione di automazione presso il cliente",
+    "tipo": "scelta",
+    "opzioni": [
+     "Asset owner",
+     "Fornitore di servizi",
+     "Fornitore di prodotto"
+    ],
+    "giuste": [
+     "Fornitore di servizi"
+    ],
+    "spiega": "Progetta e mette in servizio la soluzione di automazione presso il cliente: Fornitore di servizi."
+   },
+   {
+    "h": "Esegue la manutenzione dell’impianto in base a un contratto di servizio",
+    "tipo": "scelta",
+    "opzioni": [
+     "Asset owner",
+     "Fornitore di servizi",
+     "Fornitore di prodotto"
+    ],
+    "giuste": [
+     "Fornitore di servizi"
+    ],
+    "spiega": "Esegue la manutenzione dell’impianto in base a un contratto di servizio: Fornitore di servizi."
+   },
+   {
+    "h": "Sviluppa il PLC secondo un ciclo di vita di sviluppo sicuro",
+    "tipo": "scelta",
+    "opzioni": [
+     "Asset owner",
+     "Fornitore di servizi",
+     "Fornitore di prodotto"
+    ],
+    "giuste": [
+     "Fornitore di prodotto"
+    ],
+    "spiega": "Sviluppa il PLC secondo un ciclo di vita di sviluppo sicuro: Fornitore di prodotto."
+   },
+   {
+    "h": "Dichiara le capacità di sicurezza del componente che vende",
+    "tipo": "scelta",
+    "opzioni": [
+     "Asset owner",
+     "Fornitore di servizi",
+     "Fornitore di prodotto"
+    ],
+    "giuste": [
+     "Fornitore di prodotto"
+    ],
+    "spiega": "Dichiara le capacità di sicurezza del componente che vende: Fornitore di prodotto."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s039",
+  "layout": "ciclo",
+  "kicker": "Sintesi operativa",
+  "titolo": "Attestazioni lette nel perimetro corretto",
+  "intro": "Il certificato non è né prova totale né semplice marketing: vale come evidenza utile quando lo colleghi all’oggetto osservato, al ruolo prevalente e al perimetro dichiarato.",
+  "ciclo": false,
+  "centro": "Attestazione",
+  "nodi": [
+   {
+    "h": "IEC 62443-4-1",
+    "d": "Processo di sviluppo del produttore"
+   },
+   {
+    "h": "IEC 62443-4-2",
+    "d": "Componente"
+   },
+   {
+    "h": "IEC 62443-3-3",
+    "d": "Sistema nel suo perimetro"
+   },
+   {
+    "h": "IEC 62443-2-4",
+    "d": "Processo del fornitore di servizi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s040",
+  "layout": "organigramma",
+  "kicker": "Caso di studio",
+  "titolo": "Pastificio Matese, ruoli nello scenario",
+  "intro": "Nel caso sono presenti tutti i ruoli principali della serie: l’asset owner interno, due fornitori di servizi distinti e i fornitori di prodotto che dichiarano capacità e supportano i componenti.",
+  "radice": {
+   "h": "Pastificio Matese",
+   "d": "Scenario con ruoli da separare"
+  },
+  "rami": [
+   {
+    "h": "Asset owner",
+    "d": "Responsabilità unitaria su rischio ed esercizio",
+    "voci": [
+     "Direzione di stabilimento",
+     "Manutenzione",
+     "Funzione IT"
+    ]
+   },
+   {
+    "h": "Service provider: integrazione",
+    "d": "Società che realizza SCADA e rete di impianto",
+    "voci": []
+   },
+   {
+    "h": "Service provider: teleassistenza",
+    "d": "Costruttore delle linee quando supporta da remoto",
+    "voci": []
+   },
+   {
+    "h": "Fornitori di prodotto",
+    "d": "PLC, HMI, switch e software SCADA",
+    "voci": []
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s041",
+  "layout": "confronto",
+  "kicker": "Asset owner",
+  "titolo": "Senza regia, il rischio si disperde",
+  "intro": "Direzione, manutenzione e funzione IT guardano priorità diverse. Il ruolo di asset owner serve proprio a tenere insieme queste spinte e a decidere che cosa è accettabile per l’impianto.",
+  "a": {
+   "h": "Ruolo lasciato implicito",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Decisioni spinte dall’urgenza"
+    },
+    {
+     "d": "Teleassistenza accettata per comodità"
+    },
+    {
+     "d": "Controlli e produzione in conflitto"
+    },
+    {
+     "d": "Rischio subito, non governato"
+    }
+   ]
+  },
+  "b": {
+   "h": "Ruolo reso esplicito",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Valutazione sul sito nel suo complesso"
+    },
+    {
+     "d": "Condizioni, autorizzazioni e tracciabilità"
+    },
+    {
+     "d": "Scelte condivise tra funzioni interne"
+    },
+    {
+     "d": "Rischio tollerabile deciso dall’organizzazione"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m02_s042",
+  "layout": "flusso",
+  "kicker": "Fornitori di servizi",
+  "titolo": "Integrazione e teleassistenza sotto regole",
+  "intro": "Nel pastificio entrambi i soggetti erogano un servizio. Per questo non basta chiedere rapidità: servono accessi governati, attività tracciate e requisiti contrattuali coerenti con la parte 2-4.",
+  "passi": [
+   {
+    "h": "Distinguere le funzioni",
+    "d": "Integratore SCADA e rete, costruttore in teleassistenza"
+   },
+   {
+    "h": "Governare gli accessi",
+    "d": "Chi autorizza, quando si attivano, con quali credenziali"
+   },
+   {
+    "h": "Rendere visibili le attività",
+    "d": "Tracciare interventi, modifiche urgenti e ripristini"
+   },
+   {
+    "h": "Portare i requisiti nei contratti",
+    "d": "Usare IEC 62443-2-4 verso chi integra o mantiene"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s043",
+  "layout": "piramide",
+  "kicker": "Fornitori di prodotto",
+  "titolo": "Dal componente all’esercizio del sito",
+  "intro": "Nel caso del pastificio, il valore del prodotto resta reale ma non basta da solo: capacità dichiarate, integrazione concreta ed esercizio governato devono restare piani distinti.",
+  "livelli": [
+   {
+    "h": "Asset owner",
+    "d": "Decide privilegi, accessi ammessi e regole operative"
+   },
+   {
+    "h": "Integratore",
+    "d": "Configura il componente nella rete e nella supervisione"
+   },
+   {
+    "h": "Produttore",
+    "d": "Sviluppa il prodotto e ne dichiara capacità e limiti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s044",
+  "layout": "timeline",
+  "kicker": "Primo assetto operativo",
+  "titolo": "Due mosse per governare il caso",
+  "intro": "Il Pastificio Matese passa dalla fotografia dei ruoli a un assetto iniziale: crea un coordinamento interno stabile e rende contrattuali le aspettative verso chi integra e mantiene.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Nomina il responsabile OT",
+    "d": "Punto di coordinamento dentro l’asset owner"
+   },
+   {
+    "t": "02",
+    "h": "Allinea direzione, manutenzione e IT",
+    "d": "Continuità, urgenze e controlli letti insieme"
+   },
+   {
+    "t": "03",
+    "h": "Inserisce i requisiti 2-4",
+    "d": "Contratti con integratore e costruttore più chiari"
+   },
+   {
+    "t": "04",
+    "h": "Trasforma domande in processo",
+    "d": "Accessi, deroghe, modifiche e teleassistenza governati"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m02_s045",
+  "layout": "chiusura",
+  "kicker": "Prima del checkpoint",
+  "titolo": "Quattro concetti da portare via",
+  "modNum": "02",
+  "punti": [
+   {
+    "h": "Struttura della serie",
+    "d": "Quattro gruppi, ciclo di vita completo, attori diversi"
+   },
+   {
+    "h": "Ruoli distinti per perimetro",
+    "d": "Asset owner, servizi e prodotto non si confondono"
+   },
+   {
+    "h": "Documenti letti con disciplina",
+    "d": "Conta il tipo di parte, l’edizione e ciò che è normativo"
+   },
+   {
+    "h": "Maturità non significa sicurezza",
+    "d": "ML uno-quattro descrivono processi, non livelli di sicurezza"
+   }
+  ],
+  "prossimo": {
+   "modulo": "03",
+   "titolo": "Concetti fondamentali: difesa in profondità, zone, condotti, livelli di sicurezza"
+  }
+ }
+]

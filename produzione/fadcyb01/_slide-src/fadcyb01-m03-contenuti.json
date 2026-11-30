@@ -1,0 +1,1325 @@
+[
+ {
+  "id": "fadcyb01_m03_s001",
+  "layout": "apertura",
+  "kicker": "Modulo 03",
+  "titolo": "Difesa in profondità, zone e condotti",
+  "corsoLabel": "IEC 62443 · Fondamenti",
+  "eyebrow": "Modulo 03",
+  "sottotitolo": "Questo modulo introduce il lessico operativo della IEC 62443: dalla logica delle barriere multiple ai raggruppamenti di asset e ai collegamenti da controllare, fino alle basi dei livelli di sicurezza.",
+  "agenda": [
+   "Difesa in profondità",
+   "Strati coerenti",
+   "Zone",
+   "Condotti",
+   "Livelli di sicurezza"
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s002",
+  "layout": "cards",
+  "kicker": "Difesa in profondità",
+  "titolo": "Sei strati della protezione industriale",
+  "intro": "La difesa in profondità è un modo di progettare la protezione: sovrappone strati diversi che rallentano l'attaccante, aumentano la rilevazione e restano coerenti con il processo reale.",
+  "cards": [
+   {
+    "h": "Regole organizzative",
+    "d": "Politiche, procedure, ruoli, approvazioni"
+   },
+   {
+    "h": "Sicurezza fisica",
+    "d": "Accessi a sale, quadri, locali tecnici"
+   },
+   {
+    "h": "Segmentazione di rete",
+    "d": "Separare ambienti, limitare propagazione"
+   },
+   {
+    "h": "Host e dispositivi",
+    "d": "Configurazioni sicure, servizi ridotti, aggiornamenti"
+   },
+   {
+    "h": "Controllo accessi",
+    "d": "Stabilire chi può fare cosa"
+   },
+   {
+    "h": "Monitoraggio e risposta",
+    "d": "Vedere anomalie e reagire in tempo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s003",
+  "layout": "confronto",
+  "kicker": "Difesa in profondità",
+  "titolo": "Indipendenza degli strati, non somma apparente",
+  "intro": "Più misure non bastano se condividono la stessa fragilità. La domanda utile è sempre questa: quale singolo errore potrebbe far saltare insieme più difese.",
+  "a": {
+   "h": "Strati solo apparenti",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Una password apre più accessi"
+    },
+    {
+     "d": "Un solo apparato regge più controlli"
+    },
+    {
+     "d": "Stessa postazione gestisce l'intero blocco"
+    },
+    {
+     "d": "Procedura esiste, verifica assente"
+    }
+   ]
+  },
+  "b": {
+   "h": "Strati davvero indipendenti",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Account operativi separati dagli amministrativi"
+    },
+    {
+     "d": "Punto controllato per accessi remoti"
+    },
+    {
+     "d": "Monitoraggio visibile anche fuori dal cambio regole"
+    },
+    {
+     "d": "Percorsi limitati verso i PLC"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m03_s004",
+  "layout": "definizione",
+  "kicker": "Zone",
+  "titolo": "La zona come unità di protezione",
+  "eyebrow": "",
+  "definizione": "Insieme di asset fisici o logici che richiedono una protezione coerente, perché condividono esigenze di sicurezza, conseguenze di incidente e modalità di gestione comparabili.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m03_s005",
+  "layout": "numeri",
+  "kicker": "Zone",
+  "titolo": "Quattro criteri per costruire le zone",
+  "intro": "Le zone non nascono da scatole disegnate a caso. Vanno costruite bilanciando fattori diversi, così da rendere più chiari rischio, controlli e responsabilità operative.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Funzione operativa condivisa",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Criticità e conseguenze dell'incidente",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Posizione fisica o logica",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Accessi, ruoli e strumenti",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s006",
+  "layout": "evidenza",
+  "kicker": "Zone",
+  "titolo": "Confini chiari, responsabilità governabili",
+  "eyebrow": "",
+  "testo": "Una zona diventa utile quando puoi dire cosa contiene, come si attraversa e chi decide su accessi, eccezioni e cambiamenti. Senza confine e referente, resta solo un'idea architetturale.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m03_s007",
+  "layout": "tabella",
+  "kicker": "Zone",
+  "titolo": "Sottozone utili, separazioni solo apparenti",
+  "cols": [
+   "Scelta",
+   "Quando aiuta",
+   "Segnale d'allarme"
+  ],
+  "righe": [
+   [
+    "Sottozona",
+    "Serve più precisione senza perdere leggibilità",
+    "Differenze reali appiattite in un unico gruppo"
+   ],
+   [
+    "Zona separata",
+    "Funzione, accessi o impatti sono distinti",
+    "Non sai dire perché i gruppi sono diversi"
+   ],
+   [
+    "Classificazione teorica",
+    "Confini, flussi e responsabilità sono verificabili",
+    "Comunicazioni libere e account condivisi"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s008",
+  "layout": "confronto",
+  "kicker": "Condotti",
+  "titolo": "Collegamento fisico o condotto governato",
+  "intro": "Il condotto non coincide con un singolo cavo o con una porta. È il punto in cui i flussi fra zone diventano una scelta esplicita, limitata, tracciabile e coerente.",
+  "a": {
+   "h": "Guardi solo il collegamento",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Cavo, porta o link isolato"
+    },
+    {
+     "d": "Regole sparse e implicite"
+    },
+    {
+     "d": "Visibilità ampia fra aree"
+    },
+    {
+     "d": "Separazione dichiarata, non governata"
+    }
+   ]
+  },
+  "b": {
+   "h": "Governi il condotto",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Canali con stesse esigenze di sicurezza"
+    },
+    {
+     "d": "Sorgenti, destinazioni e protocolli definiti"
+    },
+    {
+     "d": "Direzione, orari e controlli espliciti"
+    },
+    {
+     "d": "Meno superficie di esposizione"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m03_s009",
+  "layout": "numeri",
+  "kicker": "Condotti",
+  "titolo": "Quattro regole per governare un condotto",
+  "intro": "Dopo avere definito il condotto, va precisato come opera. Le stesse regole valgono anche per accessi temporanei, portatili di manutenzione e collegamenti remoti che attraversano i confini di sicurezza.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Sorgenti e destinazioni necessarie",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Protocolli e servizi ammessi",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Direzione del flusso",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Tempo, finalità e controllo",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s010",
+  "layout": "evidenza",
+  "kicker": "Segnali da campo",
+  "titolo": "I passaggi opachi rivelano il rischio reale",
+  "eyebrow": "",
+  "testo": "Nelle architetture industriali il collegamento assente dalla mappa merita attenzione immediata: spesso nasce da eccezioni operative legittime, ma se resta opaco diventa difficile da controllare, monitorare e perfino ricordare.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m03_s011",
+  "layout": "definizione",
+  "kicker": "Concetto operativo",
+  "titolo": "Il condotto governa i flussi tra zone",
+  "eyebrow": "",
+  "definizione": "Raggruppamento dei canali di comunicazione fra due o più zone, accomunati da controlli coerenti. È il punto logico in cui la connettività diventa selettiva, tracciabile, temporanea o permanente secondo necessità operative.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m03_s012",
+  "layout": "organigramma",
+  "kicker": "Caso Pastificio Matese",
+  "titolo": "Le cinque zone del Pastificio Matese",
+  "intro": "Lo stabilimento diventa leggibile quando viene suddiviso per funzione, criticità, accesso e conseguenze di un incidente. La segmentazione proposta separa esigenze diverse senza perdere la visione dell'insieme.",
+  "radice": {
+   "h": "Pastificio Matese",
+   "d": "Architettura letta come insieme di zone"
+  },
+  "rami": [
+   {
+    "h": "Uffici",
+    "d": "Ambiente business più esposto",
+    "voci": [
+     "ERP",
+     "Posta elettronica",
+     "PC d'ufficio"
+    ]
+   },
+   {
+    "h": "DMZ industriale",
+    "d": "Cuscinetto controllato tra mondi diversi",
+    "voci": [
+     "Replica historian",
+     "Jump host"
+    ]
+   },
+   {
+    "h": "Supervisione",
+    "d": "Nodo sensibile di coordinamento",
+    "voci": [
+     "SCADA",
+     "MES",
+     "Ingegneria"
+    ]
+   },
+   {
+    "h": "Zone di linea",
+    "d": "Contatto diretto col processo fisico",
+    "voci": [
+     "PLC",
+     "HMI",
+     "Azionamenti"
+    ]
+   },
+   {
+    "h": "Safety essiccatoio",
+    "d": "Funzione separata, profilo più delicato",
+    "voci": [
+     "Controllore di sicurezza"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s013",
+  "layout": "tabella",
+  "kicker": "Confine uffici-industriale",
+  "titolo": "DMZ industriale: accesso utile, fiducia limitata",
+  "cols": [
+   "Esigenza",
+   "Scorciatoia debole",
+   "Scelta governata"
+  ],
+  "righe": [
+   [
+    "Consultare dati di produzione",
+    "Accesso largo alla supervisione",
+    "Replica historian in DMZ industriale"
+   ],
+   [
+    "Supporto tecnico esterno",
+    "Ingresso da uffici verso SCADA o ingegneria",
+    "Jump host in DMZ con approvazione"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s014",
+  "layout": "cards",
+  "kicker": "Zona di supervisione",
+  "titolo": "La supervisione concentra visibilità e potere",
+  "intro": "SCADA, MES e risorse di ingegneria condividono una relazione stretta con il processo, ma proprio per questo vanno trattati come un'area distinta, non come un'estensione indistinta delle reti di linea.",
+  "cards": [
+   {
+    "h": "SCADA",
+    "d": "Stato del processo, comandi, configurazioni"
+   },
+   {
+    "h": "MES",
+    "d": "Schedulazione, tracciabilità, avanzamento produttivo"
+   },
+   {
+    "h": "Ingegneria",
+    "d": "Aggiorna o modifica sistemi molto sensibili"
+   },
+   {
+    "h": "Regola chiave",
+    "d": "Ricevere dati non implica accessi indistinti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s015",
+  "layout": "flusso",
+  "kicker": "Zone di linea",
+  "titolo": "Segmentare per linea riduce l'impatto",
+  "intro": "Dove i comandi incidono subito sul processo fisico, la separazione per linee o celle coerenti migliora sia la protezione sia la governabilità: meno comunicazioni inutili, effetti più contenuti, controlli più aderenti.",
+  "passi": [
+   {
+    "h": "Zone dedicate",
+    "d": "Linee con funzione e responsabilità proprie"
+   },
+   {
+    "h": "Comunicazioni minime",
+    "d": "Solo flussi necessari a esercizio e diagnostica"
+   },
+   {
+    "h": "Contenimento degli effetti",
+    "d": "Errori e guasti restano più circoscritti"
+   },
+   {
+    "h": "Controlli aderenti",
+    "d": "Firmware, manutenzione e criticità per singola linea"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s016",
+  "layout": "confronto",
+  "kicker": "Funzioni con conseguenze diverse",
+  "titolo": "Processo ordinario e safety non coincidono",
+  "intro": "Nel caso dell'essiccatoio, il controllore di sicurezza richiede un perimetro dedicato. La separazione non serve a isolare ciecamente, ma a imporre più rigore su accessi, scritture e percorsi di manutenzione.",
+  "a": {
+   "h": "Controllo di processo",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Regola la produzione"
+    },
+    {
+     "d": "Accessi operativi più frequenti"
+    },
+    {
+     "d": "Percorsi coerenti con esercizio e linea"
+    }
+   ]
+  },
+  "b": {
+   "h": "Safety essiccatoio",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Interviene oltre limiti accettabili"
+    },
+    {
+     "d": "Conseguenze più sensibili"
+    },
+    {
+     "d": "Comunicazioni solo giustificate e strette"
+    },
+    {
+     "d": "Configurazione non raggiungibile come un PLC qualsiasi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m03_s017",
+  "layout": "ciclo",
+  "kicker": "Teleassistenza",
+  "titolo": "Dal passaggio diretto al condotto progettato",
+  "intro": "Spostare la teleassistenza dal router nel quadro a un jump host nella DMZ industriale cambia il modello di rischio: l'accesso remoto non è più scorciatoia permanente, ma percorso esplicito e controllabile.",
+  "ciclo": false,
+  "centro": "Teleassistenza controllata",
+  "nodi": [
+   {
+    "h": "Ingresso unico",
+    "d": "Jump host nella DMZ industriale"
+   },
+   {
+    "h": "Attivazione su richiesta",
+    "d": "Aperto solo quando serve l'intervento"
+   },
+   {
+    "h": "Limitazioni esplicite",
+    "d": "Sistemi raggiungibili e durata definite"
+   },
+   {
+    "h": "Tracciabilità e chiusura",
+    "d": "Registrazione e disattivazione a fine attività"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s018",
+  "layout": "esercizio",
+  "kicker": "Verifica rapida",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Che cos’è un condotto nella IEC 62443?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "Il raggruppamento dei canali di comunicazione tra zone, con requisiti di sicurezza comuni",
+     "Un cavo di rete tra due PLC della stessa linea",
+     "Un insieme di asset con la stessa criticità",
+     "Un livello del modello di riferimento"
+    ],
+    "giuste": [
+     "Il raggruppamento dei canali di comunicazione tra zone, con requisiti di sicurezza comuni"
+    ],
+    "spiega": "Il condotto è l’elemento che collega le zone ed è il punto naturale in cui applicare i controlli sul traffico."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s019",
+  "layout": "evidenza",
+  "kicker": "Concetto chiave",
+  "titolo": "Il livello di sicurezza misura la resistenza",
+  "eyebrow": "",
+  "testo": "Il livello di sicurezza serve a progettare difese coerenti con la minaccia reale: definisce contro quale profilo di attaccante una zona o un condotto devono offrire resistenza adeguata.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m03_s020",
+  "layout": "numeri",
+  "kicker": "Scala operativa",
+  "titolo": "Quattro profili di attaccante sulla scala",
+  "intro": "Per leggere i livelli in pratica, conviene associare ogni gradino a un diverso profilo di attaccante: si passa dagli errori accidentali fino ad avversari intenzionali, competenti e molto motivati.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Violazioni casuali o accidentali",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Attacchi intenzionali con mezzi semplici",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Attacchi mirati con competenze industriali",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Avversario sofisticato, esteso, altamente motivato",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s021",
+  "layout": "confronto",
+  "kicker": "Primi due livelli",
+  "titolo": "SL 1 e SL 2 a confronto",
+  "intro": "I primi due gradini sono cruciali perché distinguono tra incidenti dovuti a errore e attacchi intenzionali ma ancora semplici. Cambiano il tipo di misure che conviene privilegiare.",
+  "a": {
+   "h": "SL 1",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Errori, usi impropri, configurazioni maldestre"
+    },
+    {
+     "d": "Nessuna abilità offensiva rilevante"
+    },
+    {
+     "d": "Contano procedure, ruoli, permessi minimi"
+    },
+    {
+     "d": "Obiettivo: resistere agli incidenti evitabili"
+    }
+   ]
+  },
+  "b": {
+   "h": "SL 2",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Intenzionalità presente, mezzi semplici"
+    },
+    {
+     "d": "Competenze generiche, motivazione limitata"
+    },
+    {
+     "d": "Sfrutta password deboli e aperture banali"
+    },
+    {
+     "d": "Serve superare la logica minima"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m03_s022",
+  "layout": "split",
+  "kicker": "Livelli avanzati",
+  "titolo": "SL 3 e SL 4 oltre gli attacchi semplici",
+  "lead": "Con SL 3 e SL 4 la minaccia cambia qualità: entra in gioco un avversario che conosce il contesto industriale, pianifica meglio e può investire risorse e tempo sull'obiettivo.",
+  "punti": [
+   {
+    "h": "SL 3",
+    "d": "Mezzi sofisticati, risorse moderate, competenze industriali"
+   },
+   {
+    "h": "Effetto progettuale",
+    "d": "Percorsi stretti, accessi remoti governati, rilevazione anomalie"
+   },
+   {
+    "h": "SL 4",
+    "d": "Risorse estese, alta motivazione, forte perseveranza"
+   },
+   {
+    "h": "Uso corretto",
+    "d": "Solo dove rischio e funzioni lo giustificano"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s023",
+  "layout": "flusso",
+  "kicker": "Criterio di scelta",
+  "titolo": "Dal rischio al livello corretto",
+  "intro": "Il livello non si assegna per comodità né per immagine aziendale. Nasce dalla valutazione del rischio, combinando raggiungibilità, plausibilità della minaccia e conseguenze sul processo.",
+  "passi": [
+   {
+    "h": "Esposizione",
+    "d": "Raggiungibilità, punti di accesso, percorsi permissivi"
+   },
+   {
+    "h": "Minaccia plausibile",
+    "d": "Quale profilo ha senso considerare"
+   },
+   {
+    "h": "Conseguenze",
+    "d": "Impatto su processo e funzioni essenziali"
+   },
+   {
+    "h": "Assegnazione",
+    "d": "Livello coerente, senza prestigio o eccessi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s024",
+  "layout": "ciclo",
+  "kicker": "Tripla distinzione",
+  "titolo": "Tre modi di leggere il livello",
+  "intro": "Nella pratica non basta dire semplicemente SL. Occorre distinguere tra obiettivo richiesto, capacità dichiarata dei componenti e livello effettivamente raggiunto dal sistema una volta realizzato.",
+  "ciclo": false,
+  "centro": "SL",
+  "nodi": [
+   {
+    "h": "SL T",
+    "d": "Livello obiettivo definito dal rischio"
+   },
+   {
+    "h": "SL C",
+    "d": "Capacità dichiarata di componenti e sistemi"
+   },
+   {
+    "h": "SL A",
+    "d": "Livello realmente raggiunto in esercizio"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s025",
+  "layout": "definizione",
+  "kicker": "Livello obiettivo",
+  "titolo": "SL T orienta progetto e scelte",
+  "eyebrow": "",
+  "definizione": "Livello obiettivo richiesto per una zona o un condotto. Si definisce in specifica, prima delle scelte tecniche, e guida architettura, accessi, componenti ed eventuali eccezioni.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m03_s026",
+  "layout": "cards",
+  "kicker": "Capacità dichiarata",
+  "titolo": "SL C misura capacità, non risultato",
+  "intro": "SL C dice che cosa un componente o una soluzione possono soddisfare se usati correttamente. Non descrive ancora la sicurezza dell'impianto reale né garantisce da sola il risultato finale.",
+  "cards": [
+   {
+    "h": "Che cosa dice",
+    "d": "Potenziale del componente usato correttamente"
+   },
+   {
+    "h": "Errore tipico",
+    "d": "Estendere la capacità all'intera zona"
+   },
+   {
+    "h": "Perché non basta",
+    "d": "Architettura, configurazioni e condotti possono indebolire"
+   },
+   {
+    "h": "Se c'è un gap",
+    "d": "Servono contromisure compensative di sistema"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s027",
+  "layout": "esercizio",
+  "kicker": "Livello raggiunto",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: SL-T, SL-C o SL-A",
+  "intro": "Indica a quale tipo di livello di sicurezza si riferisce ogni affermazione.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Livello che l’asset owner richiede per una zona dopo la valutazione del rischio",
+    "tipo": "scelta",
+    "opzioni": [
+     "SL-T (obiettivo)",
+     "SL-C (capacità)",
+     "SL-A (raggiunto)"
+    ],
+    "giuste": [
+     "SL-T (obiettivo)"
+    ],
+    "spiega": "Livello che l’asset owner richiede per una zona dopo la valutazione del rischio: SL-T (obiettivo)."
+   },
+   {
+    "h": "Valore inserito nella specifica dei requisiti di cybersecurity",
+    "tipo": "scelta",
+    "opzioni": [
+     "SL-T (obiettivo)",
+     "SL-C (capacità)",
+     "SL-A (raggiunto)"
+    ],
+    "giuste": [
+     "SL-T (obiettivo)"
+    ],
+    "spiega": "Valore inserito nella specifica dei requisiti di cybersecurity: SL-T (obiettivo)."
+   },
+   {
+    "h": "Livello che un componente può soddisfare se configurato correttamente",
+    "tipo": "scelta",
+    "opzioni": [
+     "SL-T (obiettivo)",
+     "SL-C (capacità)",
+     "SL-A (raggiunto)"
+    ],
+    "giuste": [
+     "SL-C (capacità)"
+    ],
+    "spiega": "Livello che un componente può soddisfare se configurato correttamente: SL-C (capacità)."
+   },
+   {
+    "h": "Valore riportato nella documentazione del fornitore del PLC",
+    "tipo": "scelta",
+    "opzioni": [
+     "SL-T (obiettivo)",
+     "SL-C (capacità)",
+     "SL-A (raggiunto)"
+    ],
+    "giuste": [
+     "SL-C (capacità)"
+    ],
+    "spiega": "Valore riportato nella documentazione del fornitore del PLC: SL-C (capacità)."
+   },
+   {
+    "h": "Livello effettivamente ottenuto dalla zona in esercizio",
+    "tipo": "scelta",
+    "opzioni": [
+     "SL-T (obiettivo)",
+     "SL-C (capacità)",
+     "SL-A (raggiunto)"
+    ],
+    "giuste": [
+     "SL-A (raggiunto)"
+    ],
+    "spiega": "Livello effettivamente ottenuto dalla zona in esercizio: SL-A (raggiunto)."
+   },
+   {
+    "h": "Risultato di una verifica sul campo dopo la messa in servizio",
+    "tipo": "scelta",
+    "opzioni": [
+     "SL-T (obiettivo)",
+     "SL-C (capacità)",
+     "SL-A (raggiunto)"
+    ],
+    "giuste": [
+     "SL-A (raggiunto)"
+    ],
+    "spiega": "Risultato di una verifica sul campo dopo la messa in servizio: SL-A (raggiunto)."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s028",
+  "layout": "confronto",
+  "kicker": "Livelli di sicurezza",
+  "titolo": "Vettore, non numero unico di sicurezza",
+  "intro": "In una zona industriale la protezione non si legge bene con un solo valore: serve un profilo sui requisiti fondamentali, capace di mostrare dove contano davvero integrità, disponibilità e altri bisogni specifici.",
+  "a": {
+   "h": "Numero unico",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Appiattisce esigenze diverse"
+    },
+    {
+     "d": "Spinge a misure uniformi"
+    },
+    {
+     "d": "Nasconde le priorità del processo"
+    },
+    {
+     "d": "Può sbilanciare gli investimenti"
+    }
+   ]
+  },
+  "b": {
+   "h": "Vettore sui sette requisiti",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Distingue le dimensioni della sicurezza"
+    },
+    {
+     "d": "Rende visibili i pesi relativi"
+    },
+    {
+     "d": "Guida misure aderenti alla zona"
+    },
+    {
+     "d": "Descrive meglio la realtà industriale"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m03_s029",
+  "layout": "tabella",
+  "kicker": "Esempio pratico",
+  "titolo": "I sette valori del vettore di linea",
+  "cols": [
+   "Requisito",
+   "Valore",
+   "Lettura pratica"
+  ],
+  "righe": [
+   [
+    "Identificazione e autenticazione",
+    "2",
+    "Accessi controllati, non estremi"
+   ],
+   [
+    "Controllo d'uso",
+    "2",
+    "Permessi coerenti con il ruolo"
+   ],
+   [
+    "Integrità",
+    "3",
+    "Proteggere comandi, logiche, parametri"
+   ],
+   [
+    "Riservatezza",
+    "1",
+    "Peso minore nella zona"
+   ],
+   [
+    "Flusso dati ristretto",
+    "2",
+    "Comunicazioni solo dove servono"
+   ],
+   [
+    "Risposta agli eventi",
+    "1",
+    "Priorità non principale qui"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s030",
+  "layout": "evidenza",
+  "kicker": "Uso del vettore",
+  "titolo": "Il vettore orienta budget e controlli",
+  "eyebrow": "",
+  "testo": "Il beneficio più concreto è pratico: invece di alzare tutto o lasciare tutto a un livello medio indistinto, il vettore aiuta a concentrare risorse e misure dove rischio e processo le rendono davvero necessarie.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m03_s031",
+  "layout": "cards",
+  "kicker": "Lettura delle priorità",
+  "titolo": "Il vettore rende visibili le priorità",
+  "intro": "Usato bene, il vettore diventa una mappa decisionale: evita etichette vaghe, mostra dove serve robustezza reale e aiuta a confrontarsi con produzione, automazione e ruoli più vicini al mondo uffici.",
+  "cards": [
+   {
+    "h": "Niente etichette generiche",
+    "d": "\"Alto\" o \"medio\" spiegano troppo poco"
+   },
+   {
+    "h": "Priorità legate al processo",
+    "d": "Integrità e disponibilità possono guidare più della riservatezza"
+   },
+   {
+    "h": "Dialogo più chiaro tra ruoli",
+    "d": "Ogni funzione vede il motivo delle scelte"
+   },
+   {
+    "h": "Stop al sovradimensionamento per imitazione",
+    "d": "Conta la zona reale, non la moda tecnica"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s032",
+  "layout": "organigramma",
+  "kicker": "Principi di progettazione",
+  "titolo": "Minimo privilegio su utenti, sistemi e accessi",
+  "intro": "Il minimo privilegio non riguarda solo le persone: coinvolge account tecnici, servizi, HMI e collegamenti temporanei. La qualità dell'architettura emerge nella capacità di concedere solo ciò che serve davvero, per il tempo necessario.",
+  "radice": {
+   "h": "Solo permessi necessari",
+   "d": "Niente diritti larghi per comodità o fretta"
+  },
+  "rami": [
+   {
+    "h": "Utenti umani",
+    "d": "Accesso proporzionato al compito",
+    "voci": [
+     "Ruoli distinti",
+     "Nessun accesso generico"
+    ]
+   },
+   {
+    "h": "Account tecnici",
+    "d": "Potere limitato alla funzione",
+    "voci": [
+     "No scrittura se basta leggere",
+     "Permessi coerenti con l'intervento"
+    ]
+   },
+   {
+    "h": "Servizi e postazioni",
+    "d": "Ogni componente fa solo il necessario",
+    "voci": [
+     "HMI senza admin diffuso",
+     "Servizi con diritti minimi"
+    ]
+   },
+   {
+    "h": "Accessi temporanei",
+    "d": "Eccezioni controllate e tracciabili",
+    "voci": [
+     "Jump host",
+     "Tempo limitato",
+     "Sistemi autorizzati soltanto"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s033",
+  "layout": "numeri",
+  "kicker": "Vincoli del processo",
+  "titolo": "Tre verifiche sulle funzioni essenziali",
+  "intro": "In ambiente industriale una misura vale davvero solo se aumenta la protezione senza ostacolare ciò che deve restare possibile. Il test corretto non è solo informatico: deve tenere insieme processo, sicurezza operativa e tempi reali.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Protegge senza rallentare azioni critiche",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Non ostacola arresto di emergenza e funzioni di safety",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Si valuta con rete, automazione e processo insieme",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s034",
+  "layout": "ciclo",
+  "kicker": "Difesa in profondità",
+  "titolo": "Le contromisure compensative agiscono a livello di sistema",
+  "intro": "Quando il singolo componente non arriva da solo al requisito richiesto, il sistema può compensare con misure coerenti. Non è una scorciatoia: è progettazione architetturale verificabile, costruita per ridurre davvero l'esposizione residua.",
+  "ciclo": false,
+  "centro": "Componente con limite",
+  "nodi": [
+   {
+    "h": "Segmentazione",
+    "d": "Zona più separata e confini chiari"
+   },
+   {
+    "h": "Accessi controllati",
+    "d": "Chi può raggiungerlo, e come"
+   },
+   {
+    "h": "Flussi ristretti",
+    "d": "Solo comunicazioni necessarie"
+   },
+   {
+    "h": "Monitoraggio",
+    "d": "Osservare attività e punti delicati"
+   },
+   {
+    "h": "Disciplina operativa",
+    "d": "Procedure, ruoli, finestre di intervento"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s035",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Un PLC ha capacità inferiore al livello obiettivo della zona in cui è installato. Che cosa prevede l’approccio della norma?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "Adottare contromisure compensative a livello di sistema",
+     "Abbassare il livello obiettivo fino alla capacità del PLC",
+     "Ignorare la differenza se il PLC è recente",
+     "Dichiarare comunque raggiunto il livello obiettivo"
+    ],
+    "giuste": [
+     "Adottare contromisure compensative a livello di sistema"
+    ],
+    "spiega": "Segmentazione, controllo degli accessi e monitoraggio a livello di zona compensano i limiti del singolo componente."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s036",
+  "layout": "flusso",
+  "kicker": "Ciclo di vita",
+  "titolo": "Il livello raggiunto si degrada nel tempo",
+  "intro": "La sicurezza non resta ferma dopo progetto e messa in servizio. Eccezioni, cambiamenti, privilegi comodi e collegamenti temporanei possono erodere lentamente il livello raggiunto, anche quando sulla carta l'architettura sembra ancora corretta.",
+  "passi": [
+   {
+    "h": "Progetto coerente",
+    "d": "Zone, condotti e accessi definiti correttamente"
+   },
+   {
+    "h": "Eccezioni operative",
+    "d": "Aperture temporanee, regole allargate, nuovi software"
+   },
+   {
+    "h": "Accumulo silenzioso",
+    "d": "Permessi e percorsi restano oltre il necessario"
+   },
+   {
+    "h": "Mantenimento del livello",
+    "d": "Riesami periodici su connessioni, account e cambiamenti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s037",
+  "layout": "confronto",
+  "kicker": "Cambiamento",
+  "titolo": "Eccezione autorizzata o normalizzata",
+  "intro": "Le modifiche piccole e frequenti possono cambiare l'architettura più dei grandi progetti. La differenza decisiva è capire se restano eccezioni governate o diventano abitudini che erodono zone, condotti e responsabilità.",
+  "a": {
+   "h": "Eccezione autorizzata",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Bisogno specifico e motivato"
+    },
+    {
+     "d": "Contesto e perimetro chiari"
+    },
+    {
+     "d": "Durata definita"
+    },
+    {
+     "d": "Riesame previsto"
+    }
+   ]
+  },
+  "b": {
+   "h": "Eccezione normalizzata",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Uso abituale non discusso"
+    },
+    {
+     "d": "Confini e ruoli sfumati"
+    },
+    {
+     "d": "Passaggi meno governati"
+    },
+    {
+     "d": "Sicurezza erosa nel tempo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m03_s038",
+  "layout": "tabella",
+  "kicker": "Verifica concettuale",
+  "titolo": "I cinque equivoci più pericolosi",
+  "cols": [
+   "Equivoco",
+   "Correzione"
+  ],
+  "righe": [
+   [
+    "Più strumenti = più sicurezza",
+    "Servono strati indipendenti"
+   ],
+   [
+    "Zona = rete o reparto",
+    "Contano esigenze di sicurezza simili"
+   ],
+   [
+    "Condotto = cavo o connessione",
+    "È passaggio governato tra zone"
+   ],
+   [
+    "Componente forte = zona forte",
+    "Obiettivo, capacità e risultato differiscono"
+   ],
+   [
+    "Livello = numero unico",
+    "È un vettore di priorità"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s039",
+  "layout": "cards",
+  "kicker": "Ripasso guidato",
+  "titolo": "Le sette domande operative",
+  "intro": "Se questi concetti sono davvero diventati pratici, dovrebbero emergere come domande spontanee davanti a un impianto, una modifica o un accesso remoto.",
+  "cards": [
+   {
+    "h": "Barriera residua",
+    "d": "Se una protezione cede, quale resta"
+   },
+   {
+    "h": "Zone sensate",
+    "d": "Asset uniti per requisiti, non comodità"
+   },
+   {
+    "h": "Condotti reali",
+    "d": "Passaggi descritti o collegamenti di fatto"
+   },
+   {
+    "h": "Privilegi stretti",
+    "d": "Permessi limitati al compito"
+   },
+   {
+    "h": "Funzioni essenziali",
+    "d": "Protezione senza intralcio al processo"
+   },
+   {
+    "h": "Compensazioni",
+    "d": "Il sistema copre componenti limitati"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s040",
+  "layout": "split",
+  "kicker": "Visione integrata",
+  "titolo": "Una sola logica architetturale",
+  "lead": "Difesa in profondità, zone, condotti, livelli e principi di base funzionano bene solo come sistema coerente. Il punto non è ricordare definizioni, ma leggere insieme progetto, realtà e mantenimento.",
+  "punti": [
+   {
+    "h": "Strati e confini",
+    "d": "Zone leggibili, condotti governati"
+   },
+   {
+    "h": "Livello e priorità",
+    "d": "Attaccante, conseguenze, vettore"
+   },
+   {
+    "h": "Progetto e realtà",
+    "d": "Obiettivo, capacità, risultato distinti"
+   },
+   {
+    "h": "Tenuta nel tempo",
+    "d": "Privilegi stretti, eccezioni sotto controllo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s041",
+  "layout": "confronto",
+  "kicker": "Griglia di lettura",
+  "titolo": "Accesso diretto o soluzione governata",
+  "intro": "Davanti a un bisogno operativo legittimo, la scelta corretta non è tra bloccare o concedere. È tra scorciatoia tecnica e decisione architetturale consapevole.",
+  "a": {
+   "h": "Scorciatoia",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Accesso uffici verso supervisione"
+    },
+    {
+     "d": "Più sistemi del necessario"
+    },
+    {
+     "d": "Nessuna zona intermedia"
+    },
+    {
+     "d": "Uso che si allarga nel tempo"
+    }
+   ]
+  },
+  "b": {
+   "h": "Soluzione governata",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Utenti e dati realmente necessari"
+    },
+    {
+     "d": "Nessuna interferenza col processo"
+    },
+    {
+     "d": "Replica in zona intermedia"
+    },
+    {
+     "d": "Riesame dell'uso nel tempo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m03_s042",
+  "layout": "timeline",
+  "kicker": "Scenario critico",
+  "titolo": "Emergenza remota: la sequenza corretta",
+  "intro": "L'urgenza non sospende i principi. Una buona architettura prevede un percorso rapido ma controllato, senza accessi totali, credenziali condivise o scorciatoie lasciate aperte.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Richiesta urgente",
+    "d": "Accesso diretto e account tecnico condiviso"
+   },
+   {
+    "t": "02",
+    "h": "Rischi immediati",
+    "d": "Saltano privilegio, condotto e separazione"
+   },
+   {
+    "t": "03",
+    "h": "Risposta corretta",
+    "d": "Jump host, autorizzazione, durata, tracciabilità"
+   },
+   {
+    "t": "04",
+    "h": "Lezione operativa",
+    "d": "Emergenza gestita senza violare l'architettura"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s043",
+  "layout": "piramide",
+  "kicker": "Deriva operativa",
+  "titolo": "La piramide della normalizzazione",
+  "intro": "Una scorciatoia diventa pericolosa quando smette di apparire temporanea. Sale di livello da eccezione utile a nuovo modo di lavorare, spesso senza una decisione architetturale esplicita.",
+  "livelli": [
+   {
+    "h": "Cultura operativa alterata",
+    "d": "La scorciatoia sembra normale"
+   },
+   {
+    "h": "Nuovo condotto implicito",
+    "d": "Percorso più diretto, meno governato"
+   },
+   {
+    "h": "Eccezione ripetuta",
+    "d": "Origine e limiti non più ricordati"
+   },
+   {
+    "h": "Comodità iniziale",
+    "d": "Una scelta nata per accelerare"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s044",
+  "layout": "punti",
+  "kicker": "Checkpoint",
+  "titolo": "Le otto distinzioni decisive",
+  "intro": "Prima della verifica finale conta soprattutto non confondere i concetti vicini. Le risposte sbagliate più credibili nascono proprio da definizioni corrette messe nel posto sbagliato.",
+  "punti": [
+   {
+    "h": "Zona",
+    "d": "Asset con requisiti di sicurezza coerenti"
+   },
+   {
+    "h": "Condotto",
+    "d": "Canali governati tra zone"
+   },
+   {
+    "h": "Difesa in profondità",
+    "d": "Strati diversi, non accumulo casuale"
+   },
+   {
+    "h": "Livello di sicurezza",
+    "d": "Resistenza a un profilo d'attacco"
+   },
+   {
+    "h": "Origine del livello",
+    "d": "Deriva dalla valutazione del rischio"
+   },
+   {
+    "h": "Tre livelli",
+    "d": "SL-T obiettivo, SL-C capacità, SL-A risultato"
+   },
+   {
+    "h": "Pezzo forte non basta",
+    "d": "Conta il sistema reale in esercizio"
+   },
+   {
+    "h": "Gap di capacità",
+    "d": "Servono contromisure compensative"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m03_s045",
+  "layout": "chiusura",
+  "kicker": "Sintesi finale",
+  "titolo": "Quattro idee da portare via",
+  "modNum": "03",
+  "punti": [
+   {
+    "h": "Leggere l'impianto",
+    "d": "Zone, condotti, privilegi, funzioni essenziali"
+   },
+   {
+    "h": "Distinguere i livelli",
+    "d": "Obiettivo, capacità e risultato non coincidono"
+   },
+   {
+    "h": "Compensare con l'architettura",
+    "d": "Segmentazione e restrizioni coprono i limiti"
+   },
+   {
+    "h": "Custodire nel tempo",
+    "d": "Eccezioni chiuse, accessi rivisti, deriva fermata"
+   }
+  ],
+  "prossimo": {
+   "modulo": "04",
+   "titolo": "Requisiti fondamentali e requisiti tecnici"
+  }
+ }
+]

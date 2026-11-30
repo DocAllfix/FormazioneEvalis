@@ -1,0 +1,1270 @@
+[
+ {
+  "id": "fadcyb01_m06_s001",
+  "layout": "apertura",
+  "kicker": "Modulo 06",
+  "titolo": "Il programma che mantiene sicuro l'impianto",
+  "corsoLabel": "IEC 62443 · Fondamenti",
+  "eyebrow": "Modulo 06",
+  "sottotitolo": "La sicurezza OT non regge da sola: serve un governo quotidiano che renda esplicite responsabilità, decisioni, controlli e verifiche mentre la produzione continua.",
+  "agenda": [
+   "Misure e governo",
+   "Deviazioni cumulative",
+   "Programma di sicurezza",
+   "Responsabilità esplicite",
+   "Specificità OT"
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s002",
+  "layout": "flusso",
+  "kicker": "Erosione silenziosa",
+  "titolo": "Come la sicurezza si erode nel tempo",
+  "intro": "In OT il rischio cresce spesso senza rumore: ogni urgenza lascia un'eccezione, ogni eccezione non governata diventa debito di sicurezza.",
+  "passi": [
+   {
+    "h": "Buona base iniziale",
+    "d": "Architettura solida, controllo apparente"
+   },
+   {
+    "h": "Urgenza operativa",
+    "d": "Accessi e sostituzioni fuori standard"
+   },
+   {
+    "h": "Eccezione che resta",
+    "d": "Baseline, account, aperture non chiuse"
+   },
+   {
+    "h": "Debito accumulato",
+    "d": "Meno tracciabilità, più fragilità"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s003",
+  "layout": "evidenza",
+  "kicker": "Perimetro",
+  "titolo": "Il programma copre impianto, regole e fornitori",
+  "eyebrow": "",
+  "testo": "Il perimetro del programma dell'asset owner va oltre gli apparati: unisce misure tecniche, decisioni organizzative e attività svolte da soggetti esterni sul tuo ambiente operativo.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m06_s004",
+  "layout": "confronto",
+  "kicker": "Integrazione",
+  "titolo": "Cornice comune, regole OT dedicate",
+  "intro": "Il programma può integrarsi con ISO IEC 27001, ma senza appiattire i vincoli industriali: la logica è comune, la traduzione operativa no.",
+  "a": {
+   "h": "Cornice comune",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Responsabilità e ruoli definiti"
+    },
+    {
+     "d": "Valutazione del rischio"
+    },
+    {
+     "d": "Gestione di controlli ed eccezioni"
+    },
+    {
+     "d": "Verifica e miglioramento continuo"
+    }
+   ]
+  },
+  "b": {
+   "h": "Specificità OT",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Finestre e test diversi"
+    },
+    {
+     "d": "Accessi manutentivi dedicati"
+    },
+    {
+     "d": "Backup di configurazione"
+    },
+    {
+     "d": "Modifiche su PLC e HMI"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m06_s005",
+  "layout": "cards",
+  "kicker": "Struttura 2024",
+  "titolo": "Gli otto elementi del programma",
+  "intro": "L'edizione 2024 rende il programma più gestibile: otto elementi distinguono le aree da governare e impediscono di ridurre la sicurezza a sola tecnologia o sola procedura.",
+  "cards": [
+   {
+    "h": "1. Misure organizzative",
+    "d": "Politiche, ruoli, formazione, fornitori, rischio"
+   },
+   {
+    "h": "2. Configurazione",
+    "d": "Inventario, baseline, controllo modifiche"
+   },
+   {
+    "h": "3. Reti e comunicazioni",
+    "d": "Segmentazione, remoto, wireless"
+   },
+   {
+    "h": "4. Componenti",
+    "d": "Hardening, malware, patch"
+   },
+   {
+    "h": "5. Dati",
+    "d": "Ricette, logiche, registrazioni"
+   },
+   {
+    "h": "6. Accessi utenti",
+    "d": "Account, autenticazione, autorizzazioni"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s006",
+  "layout": "esercizio",
+  "kicker": "Fondamenta",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Quale elemento del programma di sicurezza comprende inventario e controllo delle modifiche?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "Gestione della configurazione",
+     "Protezione dei dati",
+     "Controllo degli accessi degli utenti",
+     "Gestione di eventi e incidenti"
+    ],
+    "giuste": [
+     "Gestione della configurazione"
+    ],
+    "spiega": "Senza inventario e controllo delle modifiche non si sa che cosa proteggere né se qualcosa è cambiato."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s007",
+  "layout": "cards",
+  "kicker": "Protezione concreta",
+  "titolo": "Tre aree dove la protezione diventa visibile",
+  "intro": "Rete, componenti e dati sono il punto in cui le scelte di sicurezza incidono ogni giorno su comandi, configurazioni, assistenza remota e qualità operativa.",
+  "cards": [
+   {
+    "h": "Reti e comunicazioni",
+    "d": "Segmentare, limitare, governare il remoto"
+   },
+   {
+    "h": "Componenti",
+    "d": "Hardening, malware, patch con criterio"
+   },
+   {
+    "h": "Dati",
+    "d": "Proteggere ricette, parametri, storici"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s008",
+  "layout": "ciclo",
+  "kicker": "Momenti critici",
+  "titolo": "Accessi, incidenti e continuità si tengono insieme",
+  "intro": "Nei momenti critici contano tre capacità collegate: limitare chi entra, vedere presto i segnali utili e ripristinare davvero entro tempi compatibili con il processo.",
+  "ciclo": false,
+  "centro": "Tenuta operativa",
+  "nodi": [
+   {
+    "h": "Accessi utenti",
+    "d": "Approvare, rivedere, revocare"
+   },
+   {
+    "h": "Eventi e incidenti",
+    "d": "Rilevare, registrare, rispondere"
+   },
+   {
+    "h": "Integrità e disponibilità",
+    "d": "Backup provati, ripristino reale"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s009",
+  "layout": "organigramma",
+  "kicker": "Responsabilità",
+  "titolo": "Tre responsabilità distinte sull'impianto",
+  "intro": "La collaborazione è necessaria, ma non annulla i confini: asset owner, fornitore di servizi e fornitore di prodotto operano sullo stesso impianto con compiti diversi.",
+  "radice": {
+   "h": "Sicurezza dell'impianto in esercizio",
+   "d": "Collaborazione senza confusione"
+  },
+  "rami": [
+   {
+    "h": "Asset owner",
+    "d": "Governa politiche, ruoli e rischio tollerabile",
+    "voci": [
+     "Inventario e accessi in esercizio",
+     "Regole operative e priorità"
+    ]
+   },
+   {
+    "h": "Fornitore di servizi",
+    "d": "Esegue attività tecniche concordate",
+    "voci": [
+     "Integrazione e configurazione sicura",
+     "Supporto, manutenzione, remoto"
+    ]
+   },
+   {
+    "h": "Fornitore di prodotto",
+    "d": "Corregge il difetto di prodotto",
+    "voci": [
+     "Vulnerabilità e bollettini",
+     "Aggiornamenti e ciclo sicuro"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s010",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: le responsabilità dell’asset owner",
+  "intro": "Seleziona solo le attività di cui è responsabile l’asset owner.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Definire politiche, ruoli e rischio tollerabile",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Gestire account e accessi durante l’esercizio dell’impianto",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Mantenere aggiornato l’inventario degli asset",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Definire i requisiti di sicurezza nei contratti con i fornitori",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Correggere le vulnerabilità nel firmware del PLC",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "Pubblicare i bollettini di sicurezza del prodotto",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "Garantire il ciclo di sviluppo sicuro del componente",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s011",
+  "layout": "evidenza",
+  "kicker": "Confine decisionale",
+  "titolo": "Politiche, ruoli e rischio li decide l'asset owner",
+  "eyebrow": "",
+  "testo": "La competenza tecnica del fornitore può orientare le scelte, ma non sostituisce l'autorità di chi vive fermate, qualità, sicurezza fisica, consegne e continuità produttiva ogni giorno.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m06_s012",
+  "layout": "split",
+  "kicker": "Governo dell'esercizio",
+  "titolo": "Inventario e accessi restano sotto governo interno",
+  "lead": "Sembrano attività amministrative, ma sostengono autorizzazioni, cambi, reazione agli imprevisti e continuità operativa. Il supporto esterno è utile; la proprietà sostanziale resta interna.",
+  "punti": [
+   {
+    "h": "Inventario vivo",
+    "d": "Presenza, dipendenze, impatto e variazioni del sito"
+   },
+   {
+    "h": "Accessi governati",
+    "d": "Chi entra, per quanto, con quali privilegi e tracce"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s013",
+  "layout": "flusso",
+  "kicker": "Integrazione sicura",
+  "titolo": "Tre ruoli nell'integrazione sicura",
+  "intro": "Qui la responsabilità si distribuisce con chiarezza: chi definisce le condizioni, chi le realizza nell'impianto e chi rende disponibile l'uso corretto del componente.",
+  "passi": [
+   {
+    "h": "Asset owner",
+    "d": "Definisce requisiti, vincoli e risultati attesi"
+   },
+   {
+    "h": "Fornitore di servizi",
+    "d": "Integra, configura e testa secondo i requisiti ricevuti"
+   },
+   {
+    "h": "Fornitore di prodotto",
+    "d": "Fornisce guide, limiti e prerequisiti d'uso sicuro"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s014",
+  "layout": "cards",
+  "kicker": "Confine più netto",
+  "titolo": "Tre responsabilità del fornitore di prodotto",
+  "intro": "Quando il problema nasce dentro il componente, la responsabilità principale non sta nell'impianto. Asset owner e servizi valutano, pianificano e applicano; il fornitore di prodotto deve intervenire a monte.",
+  "cards": [
+   {
+    "h": "Correzione vulnerabilità",
+    "d": "Il difetto nel componente si corregge a monte"
+   },
+   {
+    "h": "Bollettini di sicurezza",
+    "d": "Origine, qualità e tempestività delle informazioni"
+   },
+   {
+    "h": "Sviluppo sicuro",
+    "d": "Progetto, verifica, correzione e aggiornamento nel tempo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s015",
+  "layout": "confronto",
+  "kicker": "Due prospettive complementari",
+  "titolo": "Parte due quattro e parte quattro uno",
+  "intro": "Le due parti non competono tra loro. Una valuta la sicurezza del servizio che entra in impianto; l'altra la sicurezza del prodotto che viene sviluppato e mantenuto nel tempo.",
+  "a": {
+   "h": "Parte 2-4",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Fornitori di servizi"
+    },
+    {
+     "d": "Integrazione, manutenzione, supporto remoto"
+    },
+    {
+     "d": "Processi e comportamenti sul tuo impianto"
+    }
+   ]
+  },
+  "b": {
+   "h": "Parte 4-1",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Fornitori di prodotto"
+    },
+    {
+     "d": "Sviluppo sicuro del componente"
+    },
+    {
+     "d": "Correzioni e aggiornamenti lungo il ciclo di vita"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m06_s016",
+  "layout": "numeri",
+  "kicker": "Fornitori di servizi",
+  "titolo": "Tre aree che qualificano il servizio",
+  "intro": "La qualità del servizio nasce prima dell'intervento sul campo: nelle persone impiegate, nella comprensione dell'architettura e nel modo di trattare le reti senza fili.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Personale preparato e tracciabile",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Architettura compresa prima di intervenire",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Wireless utile, mai lasciato senza governo",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s017",
+  "layout": "tabella",
+  "kicker": "Segnali di maturità",
+  "titolo": "Quattro pratiche del fornitore affidabile",
+  "cols": [
+   "Area",
+   "Segnale di maturità"
+  ],
+  "righe": [
+   [
+    "Configurazione",
+    "Versioni e modifiche sempre ricostruibili"
+   ],
+   [
+    "Accesso remoto",
+    "Autorizzato, temporaneo, tracciato, poi chiuso"
+   ],
+   [
+    "Eventi",
+    "Anomalie registrate e comunicate"
+   ],
+   [
+    "Account",
+    "Credenziali dedicate, uso controllato, niente opacità"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s018",
+  "layout": "piramide",
+  "kicker": "Operatività quotidiana",
+  "titolo": "Tre discipline operative del fornitore",
+  "intro": "La serietà del servizio si vede quando l'urgenza aumenta: prevenire vettori realistici, aggiornare con cautela e conservare ciò che serve per tornare rapidamente in funzione.",
+  "livelli": [
+   {
+    "h": "Ripristino pronto",
+    "d": "Copie valide, consegnate e riutilizzabili"
+   },
+   {
+    "h": "Patch controllate",
+    "d": "Compatibilità, finestra, verifica e piano di ritorno"
+   },
+   {
+    "h": "Malware contenuto",
+    "d": "Strumenti, file e supporti usati con prudenza"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s019",
+  "layout": "evidenza",
+  "kicker": "Parte 4-1",
+  "titolo": "Quattro basi dello sviluppo sicuro del prodotto",
+  "eyebrow": "",
+  "testo": "Le prime quattro pratiche costruiscono la base del prodotto sicuro. Anche per chi sta lato impianto, servono a leggere la maturità del fornitore e a porre domande migliori quando valuta componenti e soluzioni.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m06_s020",
+  "layout": "ciclo",
+  "kicker": "Parte 4-1",
+  "titolo": "Altre quattro pratiche per la maturità nel tempo",
+  "intro": "Le pratiche successive mostrano come la sicurezza venga controllata, mantenuta e resa utilizzabile dopo la realizzazione. È nel tempo che molti prodotti rivelano la loro vera maturità.",
+  "ciclo": false,
+  "centro": "Sicurezza del prodotto nel tempo",
+  "nodi": [
+   {
+    "h": "Verifica e validazione",
+    "d": "Evidenze credibili, non fiducia implicita"
+   },
+   {
+    "h": "Gestione dei problemi",
+    "d": "Ricevere, analizzare, valutare, rispondere, comunicare"
+   },
+   {
+    "h": "Aggiornamenti di sicurezza",
+    "d": "Correzioni gestibili nel contesto operativo del cliente"
+   },
+   {
+    "h": "Linee guida per l'utilizzatore",
+    "d": "Indicazioni che rendono la sicurezza praticabile"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s021",
+  "layout": "confronto",
+  "kicker": "Collegamento tra le parti",
+  "titolo": "Servizio sicuro e prodotto affidabile si completano",
+  "intro": "La tenuta reale nasce dall'allineamento di due piani: il servizio reso sull'impianto e la qualità del prodotto lungo il suo ciclo di vita. Se uno dei due manca, l'affidabilità complessiva si abbassa.",
+  "a": {
+   "h": "Parte 2-4 · servizio sull'impianto",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Personale impiegato e contesto cliente"
+    },
+    {
+     "d": "Architettura, configurazione e accessi"
+    },
+    {
+     "d": "Eventi, account e protezione malware"
+    },
+    {
+     "d": "Patch, backup e ripristino"
+    }
+   ]
+  },
+  "b": {
+   "h": "Parte 4-1 · prodotto nel ciclo di vita",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Governance della sicurezza e requisiti"
+    },
+    {
+     "d": "Progettazione e implementazione sicure"
+    },
+    {
+     "d": "Verifica e gestione dei problemi"
+    },
+    {
+     "d": "Aggiornamenti e guida all'utilizzo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m06_s022",
+  "layout": "esercizio",
+  "kicker": "Quadro europeo",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Che rapporto c’è tra IEC 62443 e obblighi di legge europei?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "È una norma volontaria, utile come riferimento tecnico per dimostrare l’adempimento",
+     "È un regolamento europeo direttamente applicabile",
+     "Sostituisce la direttiva NIS 2",
+     "Si applica solo fuori dall’Unione europea"
+    ],
+    "giuste": [
+     "È una norma volontaria, utile come riferimento tecnico per dimostrare l’adempimento"
+    ],
+    "spiega": "La norma non è una legge, ma offre un linguaggio tecnico riconosciuto per attuare e dimostrare le misure richieste."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s023",
+  "layout": "organigramma",
+  "kicker": "Direttiva NIS 2",
+  "titolo": "Gestione del rischio e notifica richiedono base operativa",
+  "intro": "La Direttiva NIS 2 richiama due idee chiave, gestione del rischio e notifica degli incidenti. Sul piano pratico, entrambe si reggono su capacità organizzative già viste nel programma di sicurezza dell'asset owner.",
+  "radice": {
+   "h": "NIS 2",
+   "d": "Per soggetti essenziali e importanti"
+  },
+  "rami": [
+   {
+    "h": "Gestione del rischio",
+    "d": "Capacità organizzativa continuativa",
+    "voci": [
+     "Inventario e criticità",
+     "Dipendenze da fornitori",
+     "Misure adottate",
+     "Scostamenti gestiti"
+    ]
+   },
+   {
+    "h": "Notifica degli incidenti",
+    "d": "Tempestiva, sensata, affidabile",
+    "voci": [
+     "Riconoscere l'incidente",
+     "Distinguerlo dall'inconveniente",
+     "Raccogliere informazioni utili",
+     "Coordinare le funzioni coinvolte"
+    ]
+   },
+   {
+    "h": "Base operativa",
+    "d": "Senza processi, la notifica resta fragile",
+    "voci": [
+     "Rilevazione",
+     "Registrazione",
+     "Risposta",
+     "Escalation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s024",
+  "layout": "cards",
+  "kicker": "Regolamento UE 2024/2847",
+  "titolo": "Fabbricante, sicurezza del prodotto e vulnerabilità",
+  "intro": "Il regolamento sulla ciberresilienza sposta il focus sul fabbricante di prodotti con elementi digitali. In ambiente industriale, questo si intreccia direttamente con le pratiche di sicurezza del prodotto viste nella parte 4-1.",
+  "cards": [
+   {
+    "h": "Ambito",
+    "d": "Prodotti con elementi digitali destinati al mercato"
+   },
+   {
+    "h": "Focus regolatorio",
+    "d": "Requisiti di sicurezza del prodotto e vulnerabilità"
+   },
+   {
+    "h": "Responsabilità del fabbricante",
+    "d": "Non basta vendere un prodotto che funziona"
+   },
+   {
+    "h": "Limite lato impianto",
+    "d": "Segmentazione e hardening non compensano tutto"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s025",
+  "layout": "tabella",
+  "kicker": "Regolamento macchine",
+  "titolo": "Proteggere il comando significa proteggere la macchina",
+  "cols": [
+   "Tema",
+   "Che cosa osservare",
+   "Perché conta"
+  ],
+  "righe": [
+   [
+    "Alterazioni del comando",
+    "Parametri, logiche, comportamenti modificati",
+    "Possono cambiare l'esito della macchina"
+   ],
+   [
+    "Contesto industriale",
+    "Software, reti, interfacce, aggiornamenti",
+    "Il comando dipende da componenti digitali"
+   ],
+   [
+    "Misure utili",
+    "Accessi, modifiche, configurazioni, connessioni",
+    "Preservano l'integrità operativa"
+   ],
+   [
+    "Effetti possibili",
+    "Sicurezza, qualità, continuità, affidabilità",
+    "Il rischio non è solo informatico"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s026",
+  "layout": "numeri",
+  "kicker": "Uso in azienda",
+  "titolo": "Tre passi per usare il quadro europeo",
+  "intro": "Per evitare scorciatoie e confusione, serve un metodo semplice. Prima chiarisci il ruolo, poi colleghi gli obblighi al contesto aziendale, infine usi i riferimenti tecnici per renderli misurabili e verificabili.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Chiarisci a chi si rivolge ciascun atto",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Collega gli obblighi al tuo ruolo concreto",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Usa IEC 62443 per tradurli in misure",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s027",
+  "layout": "flusso",
+  "kicker": "Metodo professionale",
+  "titolo": "Verificare le fonti prima delle decisioni operative",
+  "intro": "Scadenze, atti attuativi, interpretazioni operative e riferimenti di supporto possono cambiare. Per questo, prima di trasformare un'indicazione in progetto, contratto o procedura, va sempre verificato lo stato aggiornato delle fonti ufficiali.",
+  "passi": [
+   {
+    "h": "Controlla lo stato attuale",
+    "d": "Fonti ufficiali prima di ogni progetto reale"
+   },
+   {
+    "h": "Valida i dettagli applicativi",
+    "d": "Scadenze, chiarimenti, collegamenti normativi, supporti"
+   },
+   {
+    "h": "Aggiorna gli strumenti interni",
+    "d": "Checklist, capitolati, procedure, presentazioni"
+   },
+   {
+    "h": "Distingui i livelli",
+    "d": "Principi stabili separati dai dettagli variabili"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s028",
+  "layout": "confronto",
+  "kicker": "Confronto normativo",
+  "titolo": "Due fuochi diversi della sicurezza",
+  "intro": "Le due norme non sono alternative: una governa la sicurezza come capacità organizzativa generale, l’altra entra nel merito dei sistemi di automazione e controllo con un linguaggio più vicino all’impianto.",
+  "a": {
+   "h": "ISO/IEC 27001",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Sistema di gestione della sicurezza delle informazioni"
+    },
+    {
+     "d": "Responsabilità, rischio, controlli, miglioramento"
+    },
+    {
+     "d": "Capacità organizzativa complessiva"
+    },
+    {
+     "d": "Cornice ampia, non dettaglio d’impianto"
+    }
+   ]
+  },
+  "b": {
+   "h": "IEC 62443",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Sicurezza di automazione e controllo"
+    },
+    {
+     "d": "Impianti, componenti, reti industriali"
+    },
+    {
+     "d": "Ruoli tra asset owner, servizi, prodotto"
+    },
+    {
+     "d": "Requisiti tecnici per l’ambiente operativo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m06_s029",
+  "layout": "split",
+  "kicker": "Differenze pratiche",
+  "titolo": "Ambito e contenuto tecnico cambiano l’uso",
+  "lead": "Per capire perché molte organizzazioni adottano entrambe le norme, basta guardare due piani concreti: il perimetro tipico di applicazione e la profondità tecnica delle domande che consentono di porre.",
+  "punti": [
+   {
+    "h": "Ambito tipico",
+    "d": "27001 guarda l’impresa; 62443 entra in impianti e componenti"
+   },
+   {
+    "h": "Contenuto tecnico",
+    "d": "27001 governa controlli generali; 62443 affronta requisiti industriali specifici"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s030",
+  "layout": "ciclo",
+  "kicker": "Complementarità",
+  "titolo": "Le due norme funzionano meglio insieme",
+  "intro": "Il modello combinato evita sia l’OT fuori governance sia l’OT trattato come semplice estensione dell’IT. Il risultato è un ponte stabile tra regia aziendale e realtà operativa della produzione.",
+  "ciclo": false,
+  "centro": "Sicurezza coerente tra governance aziendale e impianto",
+  "nodi": [
+   {
+    "h": "Governance generale",
+    "d": "Responsabilità, rischio, controlli, miglioramento"
+   },
+   {
+    "h": "Traduzione OT",
+    "d": "Asset, baseline, segmentazione, backup, ripristino"
+   },
+   {
+    "h": "Ponte IT-OT",
+    "d": "Linguaggio comune, ruoli più chiari"
+   },
+   {
+    "h": "Meno sprechi e vuoti",
+    "d": "Niente duplicazioni, meno zone scoperte"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s031",
+  "layout": "piramide",
+  "kicker": "Integrazione operativa",
+  "titolo": "Una regia, due livelli coordinati",
+  "intro": "L’equilibrio efficace non crea due sistemi separati: mantiene una direzione unica di governo e traduce principi comuni in regole attuative adatte ai vincoli reali dell’impianto.",
+  "livelli": [
+   {
+    "h": "Direzione unica",
+    "d": "Principi comuni, responsabilità generali, metodo di rischio"
+   },
+   {
+    "h": "Adattamento operativo",
+    "d": "Fermi, disponibilità, processo, integratori, manutentori"
+   },
+   {
+    "h": "Contenuti OT concreti",
+    "d": "Inventario, baseline, accessi remoti, vulnerabilità, ripristino"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s032",
+  "layout": "confronto",
+  "kicker": "Rischio",
+  "titolo": "Un metodo comune, criteri OT specifici",
+  "intro": "La valutazione del rischio deve restare coerente a livello aziendale, ma in ambiente OT deve leggere impatti e decisioni legati a continuità operativa, processo e capacità reale di ripristino.",
+  "a": {
+   "h": "Metodo comune",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Linguaggio unico del rischio"
+    },
+    {
+     "d": "Comparabilità tra funzioni aziendali"
+    },
+    {
+     "d": "Decisioni coerenti di priorità"
+    },
+    {
+     "d": "Nessun doppio registro separato"
+    }
+   ]
+  },
+  "b": {
+   "h": "Lente OT",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Continuità operativa e tempi di fermo"
+    },
+    {
+     "d": "Integrità del processo controllato"
+    },
+    {
+     "d": "Dipendenze tra linee e sistemi"
+    },
+    {
+     "d": "Ripristino, fornitori, misure compensative"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m06_s033",
+  "layout": "cards",
+  "kicker": "Processi",
+  "titolo": "Cinque processi condivisi, con dettaglio OT",
+  "intro": "Alcuni processi possono restare unici a livello aziendale, purché prevedano diramazioni chiare per l’impianto. La complementarità emerge soprattutto in cinque aree operative che richiedono lo stesso governo, ma istruzioni diverse.",
+  "cards": [
+   {
+    "h": "Accessi",
+    "d": "Temporanei, privilegiati, tracciati, revocati subito"
+   },
+   {
+    "h": "Modifiche",
+    "d": "Backup validi, test minimi, ritorno in produzione"
+   },
+   {
+    "h": "Incidenti",
+    "d": "Escalation unica, descrizioni operative d’impianto"
+   },
+   {
+    "h": "Fornitori",
+    "d": "Ruoli chiari, richieste tecniche verificabili"
+   },
+   {
+    "h": "Informazioni documentate",
+    "d": "Politiche comuni, contenuti industriali specifici"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s034",
+  "layout": "evidenza",
+  "kicker": "Controlli",
+  "titolo": "Dove la serie industriale entra nel merito",
+  "eyebrow": "",
+  "testo": "La differenza chiave non è nel valore delle norme, ma nel loro mestiere: una costruisce disciplina organizzativa generale, l’altra entra nella precisione tecnica necessaria per proteggere impianti, sistemi e componenti.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m06_s035",
+  "layout": "timeline",
+  "kicker": "Modello organizzativo",
+  "titolo": "Tre passi per un modello OT credibile",
+  "intro": "Se la governance generale esiste già, l’obiettivo non è ricominciare da zero ma creare una cerniera stabile tra sicurezza aziendale e impianto, evitando sia assorbimento totale sia isolamento totale dell’OT.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Responsabilità OT riconoscibile",
+    "d": "Cerniera tra produzione, manutenzione, automazione e IT"
+   },
+   {
+    "t": "02",
+    "h": "Sede di decisione comune",
+    "d": "Priorità, eccezioni, fornitori, vulnerabilità, misure"
+   },
+   {
+    "t": "03",
+    "h": "Lessico condiviso",
+    "d": "Tradurre subito concetti aziendali nella vita d’impianto"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s036",
+  "layout": "tabella",
+  "kicker": "Fornitori e contratti",
+  "titolo": "Dal contratto generale ai requisiti esigibili",
+  "cols": [
+   "Tema",
+   "Base corporate",
+   "Estensione OT esigibile"
+  ],
+  "righe": [
+   [
+    "Accessi remoti",
+    "Clausole generali di sicurezza",
+    "Attivazione su richiesta, account nominativi, chiusura a fine intervento"
+   ],
+   [
+    "Configurazioni e backup",
+    "Obblighi documentali generici",
+    "Consegna configurazioni aggiornate e backup utilizzabili"
+   ],
+   [
+    "Aggiornamenti e vulnerabilità",
+    "Gestione incidenti e conformità",
+    "Patch, bollettini di sicurezza, responsabilità di comunicazione"
+   ],
+   [
+    "Modifiche e ripristino",
+    "Tracciabilità del servizio",
+    "Baseline, istruzioni operative, ripristino dopo modifiche rilevanti"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s037",
+  "layout": "confronto",
+  "kicker": "ISO IEC 27001",
+  "titolo": "Con o senza ISO IEC 27001: stessa logica",
+  "intro": "Il punto di partenza non è la certificazione, ma il contesto reale dell’impianto: valorizzare ciò che esiste già e costruire un programma OT governabile, non un castello teorico.",
+  "a": {
+   "h": "ISO già presente",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Non ripartire da zero"
+    },
+    {
+     "d": "Estendere la governance all’OT"
+    },
+    {
+     "d": "Perimetro critico, ruoli, processi"
+    },
+    {
+     "d": "IEC 62443 aggiunge profondità industriale"
+    }
+   ]
+  },
+  "b": {
+   "h": "ISO non ancora presente",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Non aspettare il sistema perfetto"
+    },
+    {
+     "d": "Partire dal rischio operativo immediato"
+    },
+    {
+     "d": "Responsabilità, accessi, fornitori, incidenti"
+    },
+    {
+     "d": "Base utile da integrare in seguito"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m06_s038",
+  "layout": "organigramma",
+  "kicker": "Primo passo concreto",
+  "titolo": "Chi governa davvero la sicurezza OT",
+  "intro": "Il primo passo utile è assegnare un proprietario chiaro alla sicurezza OT e farlo lavorare con tre mondi essenziali. Conta la chiarezza del coordinamento, non l’eleganza del titolo.",
+  "radice": {
+   "h": "Proprietario della sicurezza OT",
+   "d": "Coordina priorità, rischi, richieste dei fornitori e decisioni"
+  },
+  "rami": [
+   {
+    "h": "Produzione",
+    "d": "Porta il punto di vista operativo",
+    "voci": [
+     "Finestre di fermo",
+     "Impatto sulla continuità"
+    ]
+   },
+   {
+    "h": "Manutenzione",
+    "d": "Conosce modifiche, asset e accessi",
+    "voci": [
+     "Linee e configurazioni",
+     "Fornitori sul campo"
+    ]
+   },
+   {
+    "h": "IT",
+    "d": "Collega l’OT alla governance aziendale",
+    "voci": [
+     "Identità e incidenti",
+     "Metodo e infrastrutture"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s039",
+  "layout": "split",
+  "kicker": "Secondo passo concreto",
+  "titolo": "Inventario utile e schema di zone",
+  "lead": "Questi due strumenti rendono visibile l’impianto: l’inventario dice che cosa esiste, zone e condotti mostrano come comunica. Senza entrambi, priorità e controlli restano deboli.",
+  "punti": [
+   {
+    "h": "Inventario credibile",
+    "d": "Asset critici, collocazione, responsabili, versioni e dipendenze"
+   },
+   {
+    "h": "Zone e condotti",
+    "d": "Raggruppamenti per funzione o fiducia e collegamenti tra confini"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s040",
+  "layout": "flusso",
+  "kicker": "Terzo passo concreto",
+  "titolo": "Dal rischio al programma operativo",
+  "intro": "Con regia e visibilità iniziali, la sicurezza diventa governo: si valutano esposizioni reali, si fissano obiettivi, si chiedono requisiti ai fornitori e si misura l’attuazione nel tempo.",
+  "passi": [
+   {
+    "h": "Valutare il rischio",
+    "d": "Asset critici, esposizioni, dipendenze, conseguenze"
+   },
+   {
+    "h": "Fissare livelli obiettivo",
+    "d": "Priorità diverse per aree diverse"
+   },
+   {
+    "h": "Scrivere requisiti ai fornitori",
+    "d": "Accessi, tracciabilità, configurazioni, vulnerabilità, test"
+   },
+   {
+    "h": "Avviare e misurare",
+    "d": "Piano, verifiche e stato delle misure"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s041",
+  "layout": "numeri",
+  "kicker": "Road map essenziale",
+  "titolo": "Le tre leve della road map",
+  "intro": "Una road map iniziale funziona meglio se parte da un perimetro concreto, per esempio una linea critica: lì costruisci metodo, poi estendi. Tre leve devono restare sempre allineate.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Regia: chi guida davvero",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Visibilità: impianto e connessioni",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Attuazione: requisiti in comportamenti stabili",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s042",
+  "layout": "ciclo",
+  "kicker": "Governo quotidiano",
+  "titolo": "I rituali che tengono vivo il programma",
+  "intro": "Il governo quotidiano non nasce da procedure astratte, ma da poche abitudini difese con costanza. Il valore sta nella cadenza, nella chiarezza delle responsabilità e nella qualità delle informazioni operative.",
+  "ciclo": true,
+  "centro": "",
+  "nodi": [
+   {
+    "h": "Riesame periodico",
+    "d": "Modifiche, accessi, vulnerabilità, backup"
+   },
+   {
+    "h": "Verifica eccezioni",
+    "d": "Chiudere ciò che doveva durare poco"
+   },
+   {
+    "h": "Informazioni operative",
+    "d": "Inventario, baseline, ripristino, riferimenti fornitori"
+   },
+   {
+    "h": "Controllo fornitori",
+    "d": "Account, accessi remoti, riconsegna configurazioni"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s043",
+  "layout": "numeri",
+  "kicker": "Ripasso finale",
+  "titolo": "Sei collegamenti per ripassare il corso",
+  "intro": "Per ripassare bene, collega i concetti invece di memorizzarli separatamente: ogni domanda diventa più leggibile se sai da dove parte il problema e dove porta.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Progettazione e governo continuo",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Organizzazione e tecnica insieme",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Responsabilità distinte dei soggetti",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Servizio sull’impianto e prodotto",
+    "d": ""
+   },
+   {
+    "n": "5",
+    "h": "Norma tecnica e quadro europeo",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s044",
+  "layout": "tabella",
+  "kicker": "Verifica finale",
+  "titolo": "Cinque errori e cinque segnali",
+  "cols": [
+   "Errore ricorrente",
+   "Segnale corretto"
+  ],
+  "righe": [
+   [
+    "Comprare tecnologia e fermarsi lì",
+    "Governare ruoli, accessi, configurazioni e fornitori"
+   ],
+   [
+    "Delegare il rischio al fornitore",
+    "Responsabilità distinte e requisiti chiari"
+   ],
+   [
+    "Lasciare vivere le eccezioni",
+    "Rivedere il temporaneo e richiuderlo"
+   ],
+   [
+    "Trattare inventario e modifiche come burocrazia",
+    "Usarli per patch, ripristino e accessi"
+   ],
+   [
+    "Confondere obblighi europei e norme tecniche",
+    "Distinguere i piani e usare IEC 62443"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m06_s045",
+  "layout": "chiusura",
+  "kicker": "Verso checkpoint ed esame",
+  "titolo": "Quattro idee da portare all’esame",
+  "modNum": "06",
+  "punti": [
+   {
+    "h": "Un impianto sicuro è un sistema",
+    "d": "Architettura, processi, persone e disciplina dell’esercizio"
+   },
+   {
+    "h": "L’asset owner governa il rischio",
+    "d": "Fornitori di servizi e di prodotto hanno ruoli distinti"
+   },
+   {
+    "h": "ISO 27001 e IEC 62443 sono complementari",
+    "d": "Struttura generale e profondità industriale"
+   },
+   {
+    "h": "Norme tecniche e obblighi UE non coincidono",
+    "d": "La prima aiuta a tradurre i secondi in pratica"
+   }
+  ],
+  "prossimo": null
+ }
+]

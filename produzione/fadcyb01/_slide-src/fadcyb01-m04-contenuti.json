@@ -1,0 +1,1304 @@
+[
+ {
+  "id": "fadcyb01_m04_s001",
+  "layout": "apertura",
+  "kicker": "IEC 62443",
+  "titolo": "La mappa dei sette requisiti fondamentali",
+  "corsoLabel": "IEC 62443 · Fondamenti",
+  "eyebrow": "IEC 62443",
+  "sottotitolo": "La protezione industriale prende forma come sette domande operative complementari. Letti insieme, questi requisiti aiutano a distinguere i controlli, evitare sovrapposizioni improprie e mettere ordine tra esigenze di sicurezza e continuità.",
+  "agenda": [
+   "FR 1 · Identità certa",
+   "FR 2 · Azioni consentite",
+   "FR 3 · Integrità",
+   "FR 4 · Riservatezza",
+   "FR 5 · Flussi ristretti"
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s002",
+  "layout": "numeri",
+  "kicker": "Visione d'insieme",
+  "titolo": "Sette FR, sette conseguenze operative",
+  "intro": "I requisiti si distinguono per funzione, ma lavorano come una catena. Quando uno cede, emergono effetti concreti che password, firewall o backup, presi da soli, non compensano.",
+  "numeri": [
+   {
+    "n": "FR 1",
+    "h": "Qualcuno si presenta come soggetto legittimo",
+    "d": ""
+   },
+   {
+    "n": "FR 2",
+    "h": "Un utente reale agisce oltre il dovuto",
+    "d": ""
+   },
+   {
+    "n": "FR 3",
+    "h": "Comandi, dati o firmware vengono alterati",
+    "d": ""
+   },
+   {
+    "n": "FR 4",
+    "h": "Informazioni sensibili vengono lette o copiate",
+    "d": ""
+   },
+   {
+    "n": "FR 5",
+    "h": "Il traffico raggiunge aree da separare",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s003",
+  "layout": "confronto",
+  "kicker": "Primo blocco logico",
+  "titolo": "FR 1 e FR 2 a confronto",
+  "intro": "Le due domande sono vicine ma non equivalenti. Prima si accerta l'identità del soggetto, poi si definisce il perimetro delle azioni consentite nel contesto operativo.",
+  "a": {
+   "h": "FR 1 · Chi sei",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Identificazione e autenticazione"
+    },
+    {
+     "d": "Persone, software e dispositivi"
+    },
+    {
+     "d": "Credenziali personali e secondo fattore"
+    },
+    {
+     "d": "Senza identità certa, le azioni non sono attribuibili"
+    }
+   ]
+  },
+  "b": {
+   "h": "FR 2 · Che cosa puoi fare",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Controllo d'uso dopo l'accesso"
+    },
+    {
+     "d": "Regole per ruolo, contesto e operazione"
+    },
+    {
+     "d": "Consultare log sì, caricare logiche no"
+    },
+    {
+     "d": "Senza limiti coerenti, il danno resta ampio"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m04_s004",
+  "layout": "split",
+  "kicker": "Secondo blocco logico",
+  "titolo": "Integrità e riservatezza proteggono danni diversi",
+  "lead": "FR 3 e FR 4 riguardano ciò che circola, si memorizza o viene eseguito. La prima domanda è sulla modifica impropria, la seconda sulla lettura impropria.",
+  "punti": [
+   {
+    "h": "FR 3 · Integrità",
+    "d": "Protegge dati, software e comandi da alterazioni"
+   },
+   {
+    "h": "FR 4 · Riservatezza",
+    "d": "Protegge informazioni sensibili da letture indebite"
+   },
+   {
+    "h": "Ricetta copiata",
+    "d": "Espone formule, credenziali e proprietà intellettuale"
+   },
+   {
+    "h": "Parametri alterati",
+    "d": "Compromette qualità, sicurezza e continuità produttiva"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s005",
+  "layout": "cards",
+  "kicker": "Terzo blocco logico",
+  "titolo": "Flussi, eventi e disponibilità in impianto",
+  "intro": "FR 5, FR 6 e FR 7 completano il quadro operativo. Insieme governano dove passa il traffico, quanto presto emergono i segnali utili e quanto il servizio regge sotto stress.",
+  "cards": [
+   {
+    "h": "FR 5 · Segmentazione",
+    "d": "Zone separate e percorsi di traffico osservabili"
+   },
+   {
+    "h": "FR 6 · Eventi utili",
+    "d": "Log accessibili, consultabili e segnalati in tempo"
+   },
+   {
+    "h": "FR 7 · Disponibilità",
+    "d": "Resistenza, backup verificati e continuità elettrica"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s006",
+  "layout": "flusso",
+  "kicker": "Lettura applicata",
+  "titolo": "Una giornata di impianto letta coi FR",
+  "intro": "Quando i requisiti entrano in una situazione reale, diventano domande immediate. Ogni accesso, trasferimento, anomalia o guasto mostra dove la protezione è solida e dove resta scoperta.",
+  "passi": [
+   {
+    "h": "Accesso operatore",
+    "d": "FR 1 identifica, FR 2 limita le azioni"
+   },
+   {
+    "h": "Intervento manutentore",
+    "d": "Account condiviso o privilegi ampi rendono fragile il controllo"
+   },
+   {
+    "h": "Trasferimento ricetta",
+    "d": "FR 4 protegge la lettura, FR 3 la modifica"
+   },
+   {
+    "h": "PC uffici anomalo",
+    "d": "FR 5 separa la rete industriale dalla propagazione"
+   },
+   {
+    "h": "Accessi falliti ripetuti",
+    "d": "FR 6 fa emergere il segnale utile"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s007",
+  "layout": "organigramma",
+  "kicker": "Focus su FR 1",
+  "titolo": "FR 1: identità attendibile, non apparente",
+  "intro": "Identificare non basta: occorre autenticare davvero il soggetto che entra. In ambiente industriale questo vale per utenti umani, servizi applicativi e dispositivi che scambiano dati automaticamente.",
+  "radice": {
+   "h": "FR 1",
+   "d": "Rendere riconoscibile e verificabile chi, o che cosa, accede"
+  },
+  "rami": [
+   {
+    "h": "Persone",
+    "d": "Account nominativi, non categorie generiche",
+    "voci": []
+   },
+   {
+    "h": "Software e dispositivi",
+    "d": "Identità gestite anche negli accessi automatici",
+    "voci": []
+   },
+   {
+    "h": "Autenticazione",
+    "d": "Verificare il soggetto, non solo il nome dichiarato",
+    "voci": []
+   },
+   {
+    "h": "Debolezze tipiche",
+    "d": "Opacità che impedisce fiducia operativa",
+    "voci": [
+     "Account condivisi",
+     "Credenziali predefinite",
+     "Utenze tecniche fisse"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s008",
+  "layout": "tabella",
+  "kicker": "FR 1 nella pratica",
+  "titolo": "I quattro meccanismi pratici di FR 1",
+  "cols": [
+   "Meccanismo",
+   "Valore per FR 1",
+   "Quando pesa di più"
+  ],
+  "righe": [
+   [
+    "Password",
+    "Base minima della verifica",
+    "Da sola spesso non basta"
+   ],
+   [
+    "Più fattori",
+    "Riduce l'uso improprio dell'identità",
+    "Accessi remoti e reti meno fidate"
+   ],
+   [
+    "Tentativi falliti",
+    "Limita insistenza e segnala anomalie",
+    "Dopo errori ripetuti"
+   ],
+   [
+    "Certificati",
+    "Riconosce servizi e dispositivi",
+    "Scambi tra componenti e applicazioni"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s009",
+  "layout": "piramide",
+  "kicker": "Focus su FR 2",
+  "titolo": "FR 2 assegna privilegi per ruolo",
+  "intro": "Dopo l'ingresso, conta il perimetro delle azioni consentite. FR 2 richiede minimo necessario, ruoli distinti e, nelle attività critiche, separazione tra chi prepara, autorizza, esegue o valida.",
+  "livelli": [
+   {
+    "h": "Amministratori",
+    "d": "Pochi account, privilegi molto estesi, gestione rigorosa"
+   },
+   {
+    "h": "Ingegneria",
+    "d": "Modifiche profonde solo in finestre controllate"
+   },
+   {
+    "h": "Manutenzione",
+    "d": "Diagnosi e interventi entro perimetri assegnati"
+   },
+   {
+    "h": "Operatività minima",
+    "d": "Ogni ruolo vede e comanda solo ciò che serve"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s010",
+  "layout": "ciclo",
+  "kicker": "FR 2",
+  "titolo": "FR 2 nell'uso quotidiano",
+  "intro": "FR 2 non si esaurisce al login: continua durante l'uso quotidiano, nelle postazioni lasciate attive, nei dispositivi esterni, nelle reti wireless e nella capacità di attribuire ogni azione a una persona.",
+  "ciclo": false,
+  "centro": "Controllo d'uso continuo",
+  "nodi": [
+   {
+    "h": "Blocco di sessione",
+    "d": "Una postazione incustodita non deve ereditare privilegi"
+   },
+   {
+    "h": "Dispositivi portatili",
+    "d": "Solo strumenti autorizzati e operazioni presidiate"
+   },
+   {
+    "h": "Reti senza fili",
+    "d": "Utili, ma senza permessi impliciti"
+   },
+   {
+    "h": "Registrazione azioni",
+    "d": "Serve tracciabilità, non identità condivise"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s011",
+  "layout": "definizione",
+  "kicker": "FR 3",
+  "titolo": "L'integrità del sistema in FR 3",
+  "eyebrow": "",
+  "definizione": "Coerenza verificabile tra ciò che il sistema deve essere e ciò che esegue davvero.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m04_s012",
+  "layout": "numeri",
+  "kicker": "FR 3 nella pratica",
+  "titolo": "I quattro fronti operativi di FR 3",
+  "intro": "Per rendere visibile FR 3 conviene guardare quattro fronti ricorrenti, diversi tra loro ma uniti dalla stessa esigenza: impedire contenuti alterati e comportamenti imprevedibili.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Comunicazioni non manipolate",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Codice malevolo sotto controllo",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Software e firmware verificati",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Ingressi anomali gestiti",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s013",
+  "layout": "confronto",
+  "kicker": "FR 4",
+  "titolo": "Dati in transito e dati a riposo",
+  "intro": "FR 4 chiede di distinguere quali informazioni meritano protezione dalla lettura non autorizzata e in quale momento della loro vita: mentre viaggiano oppure quando restano memorizzate.",
+  "a": {
+   "h": "In transito",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Ricette inviate a sistemi superiori"
+    },
+    {
+     "d": "Configurazioni trasferite a stazioni tecniche"
+    },
+    {
+     "d": "Credenziali scambiate da remoto"
+    },
+    {
+     "d": "Flussi tra componenti e livelli diversi"
+    }
+   ]
+  },
+  "b": {
+   "h": "A riposo",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Archivi storici e dati qualità"
+    },
+    {
+     "d": "Backup e supporti dismessi"
+    },
+    {
+     "d": "File in cartelle condivise"
+    },
+    {
+     "d": "Credenziali memorizzate sui sistemi"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m04_s014",
+  "layout": "evidenza",
+  "kicker": "FR 5",
+  "titolo": "FR 5 ordina i percorsi del traffico",
+  "eyebrow": "",
+  "testo": "Il valore di FR 5 sta nel far seguire al traffico l'architettura del processo, non le scorciatoie accumulate nel tempo. Quando i percorsi sono pensati, le anomalie diventano più leggibili.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m04_s015",
+  "layout": "cards",
+  "kicker": "FR 5 nella pratica",
+  "titolo": "Zone, confini, DMZ, isolamento",
+  "intro": "Applicare FR 5 significa disegnare aree con funzioni e rischi diversi, governare i passaggi tra queste aree e preparare anche la possibilità di separarle rapidamente quando serve.",
+  "cards": [
+   {
+    "h": "Zona",
+    "d": "Area con funzione, rischio e regole comuni"
+   },
+   {
+    "h": "Confine",
+    "d": "Punto in cui il traffico viene ammesso o negato"
+   },
+   {
+    "h": "DMZ",
+    "d": "Interscambio controllato tra mondi che non vanno fusi"
+   },
+   {
+    "h": "Isolamento",
+    "d": "Separazione rapida di un'area in incidente o manutenzione"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s016",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "A quale requisito fondamentale appartiene la segmentazione della rete in zone?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "FR 5 – Flusso dati ristretto",
+     "FR 1 – Identificazione e autenticazione",
+     "FR 4 – Riservatezza dei dati",
+     "FR 7 – Disponibilità delle risorse"
+    ],
+    "giuste": [
+     "FR 5 – Flusso dati ristretto"
+    ],
+    "spiega": "FR 5 riguarda il controllo di dove può passare il traffico: zone, confini, isolamento."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s017",
+  "layout": "flusso",
+  "kicker": "FR 6",
+  "titolo": "Dall'evento alla reazione utile",
+  "intro": "FR 6 conta quando i segnali deboli arrivano prima del danno evidente: servono eventi accessibili, raccolti con continuità e presentati con priorità abbastanza chiare da permettere una reazione utile.",
+  "passi": [
+   {
+    "h": "Raccogliere",
+    "d": "Registri consultabili sui componenti rilevanti"
+   },
+   {
+    "h": "Centralizzare",
+    "d": "Ridurre frammentazione tra stazioni, server e confini"
+   },
+   {
+    "h": "Monitorare",
+    "d": "Leggere gli eventi con continuità"
+   },
+   {
+    "h": "Prioritizzare",
+    "d": "Far emergere i segnali che contano"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s018",
+  "layout": "numeri",
+  "kicker": "FR 7",
+  "titolo": "I quattro pilastri iniziali di FR 7",
+  "intro": "FR 7 guarda alla capacità di restare operativi, assorbire disturbi e ripartire in modo credibile. La disponibilità nasce da misure diverse che proteggono la stessa funzione utile.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Sovraccarichi e negazione del servizio",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Backup e ripristino credibili",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Alimentazione di emergenza",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Solo funzioni necessarie",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s019",
+  "layout": "cards",
+  "kicker": "FR 7",
+  "titolo": "Tre prove concrete per FR 7",
+  "intro": "Per capire se la disponibilità è trattata seriamente, non basta vedere copie eseguite: servono evidenze su qualità del backup, capacità di ripristino e riduzione delle fragilità più banali.",
+  "cards": [
+   {
+    "h": "Backup utili",
+    "d": "Copie integre, complete, davvero riutilizzabili"
+   },
+   {
+    "h": "Ripristino provato",
+    "d": "Procedure aggiornate, ordine noto, tempi compatibili"
+   },
+   {
+    "h": "Fragilità ridotta",
+    "d": "UPS, meno servizi inutili, meno colli di bottiglia"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s020",
+  "layout": "flusso",
+  "kicker": "Parte 3-3",
+  "titolo": "Dai sette FR ai requisiti di sistema",
+  "intro": "La parte 3-3 trasforma le domande guida dei requisiti fondamentali in uno strumento operativo per progettare, selezionare misure e valutare una soluzione integrata rispetto a un livello di protezione dichiarato.",
+  "passi": [
+   {
+    "h": "Sette famiglie FR",
+    "d": "Mappa concettuale di orientamento"
+   },
+   {
+    "h": "Requisiti di sistema",
+    "d": "Traduzione operativa sul sistema"
+   },
+   {
+    "h": "Base e RE",
+    "d": "Capacità iniziale più rafforzamenti"
+   },
+   {
+    "h": "SL da 1 a 4",
+    "d": "Selezione coerente col livello obiettivo"
+   },
+   {
+    "h": "Ruoli distinti",
+    "d": "Asset owner definisce, integratore dimostra"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s021",
+  "layout": "split",
+  "kicker": "Parte 3-3",
+  "titolo": "Il requisito vive nel sistema integrato",
+  "lead": "In ambiente industriale la protezione non si giudica dal pregio del singolo apparato, ma dall'effetto coordinato di funzioni, collegamenti, ruoli e misure che fanno lavorare l'impianto.",
+  "punti": [
+   {
+    "h": "Dove nasce il rischio",
+    "d": "Relazioni tra reti, accessi, ruoli, procedure"
+   },
+   {
+    "h": "Perché il pezzo non basta",
+    "d": "Prodotti validi, architettura debole"
+   },
+   {
+    "h": "La domanda corretta",
+    "d": "Il sistema realizza davvero il requisito"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s022",
+  "layout": "piramide",
+  "kicker": "Struttura dei requisiti",
+  "titolo": "Base e rafforzamenti crescono per livelli",
+  "intro": "Ogni requisito di sistema parte da un nucleo iniziale e, salendo di livello, aggiunge severità o robustezza. La logica è progressiva e cumulativa, non una raccolta di alternative scollegate.",
+  "livelli": [
+   {
+    "h": "SL4",
+    "d": "Severità più ampia e generalizzata"
+   },
+   {
+    "h": "SL3",
+    "d": "Robustezza maggiore nei contesti esposti"
+   },
+   {
+    "h": "SL2",
+    "d": "Più precisione o restrizione"
+   },
+   {
+    "h": "SL1 / base",
+    "d": "Primo gradino reale della capacità"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s023",
+  "layout": "organigramma",
+  "kicker": "Uso operativo",
+  "titolo": "Livello obiettivo, zone, condotti, ruoli",
+  "intro": "La parte 3-3 diventa operativa quando collega bisogno di protezione, perimetri del sistema e responsabilità tra chi governa l'impianto e chi deve tradurre l'obiettivo in soluzione verificabile.",
+  "radice": {
+   "h": "Parte 3-3 in pratica",
+   "d": "Il livello obiettivo guida la selezione dei requisiti"
+  },
+  "rami": [
+   {
+    "h": "Asset owner",
+    "d": "Definisce il livello richiesto",
+    "voci": [
+     "Conosce processo e continuità",
+     "Valuta criticità delle aree"
+    ]
+   },
+   {
+    "h": "Zone e condotti",
+    "d": "Ponte tra rischio e tecnica",
+    "voci": [
+     "Zone con profilo simile",
+     "Condotti tra aree diverse"
+    ]
+   },
+   {
+    "h": "Integratore",
+    "d": "Traduce e dimostra",
+    "voci": [
+     "Progetta architettura e configurazioni",
+     "Mostra come i requisiti sono soddisfatti"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s024",
+  "layout": "flusso",
+  "kicker": "Metodo di lettura",
+  "titolo": "Quattro passi per leggere un requisito",
+  "intro": "Prima dell'esempio, conviene fissare il metodo: leggere bene un requisito significa capirne oggetto, progressione per livelli, risultato richiesto e severità aggiunta salendo.",
+  "passi": [
+   {
+    "h": "1. Identifica l'oggetto",
+    "d": "Quale funzione è davvero in gioco"
+   },
+   {
+    "h": "2. Leggi per livelli",
+    "d": "La logica è cumulativa, non alternativa"
+   },
+   {
+    "h": "3. Separa fine e mezzo",
+    "d": "Che cosa ottenere, non quale prodotto"
+   },
+   {
+    "h": "4. Cerca la severità",
+    "d": "Che cosa cambia salendo di livello"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s025",
+  "layout": "confronto",
+  "kicker": "Esempio FR 1",
+  "titolo": "Da tutti gli utenti all'identità univoca",
+  "intro": "Nei primi due livelli dell'esempio, il salto non è tecnologico ma logico: prima il sistema deve riconoscere ogni utente umano, poi deve distinguere con precisione ogni singola persona.",
+  "a": {
+   "h": "SL1",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Tutti gli utenti umani"
+    },
+    {
+     "d": "Accessi informali esclusi"
+    },
+    {
+     "d": "Identità verificata come base"
+    }
+   ]
+  },
+  "b": {
+   "h": "SL2",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Univocità per ogni utente"
+    },
+    {
+     "d": "Niente utenze condivise"
+    },
+    {
+     "d": "Azioni attribuibili alla persona"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m04_s026",
+  "layout": "timeline",
+  "kicker": "Esempio FR 1",
+  "titolo": "Più fattori: prima mirati, poi estesi",
+  "intro": "Nei livelli successivi la robustezza dell'autenticazione cresce in modo leggibile: prima si rafforzano gli accessi più esposti, poi la protezione viene estesa all'intero perimetro degli accessi.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "SL3",
+    "d": "Più fattori per accessi da reti non fidate"
+   },
+   {
+    "t": "02",
+    "h": "SL4",
+    "d": "Più fattori richiesti per tutti gli accessi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s027",
+  "layout": "punti",
+  "kicker": "Metodo",
+  "titolo": "La lettura cumulativa guida progetto e verifica",
+  "intro": "L'esempio consegna una regola di lavoro: i rafforzamenti contano solo se poggiano sulla base già richiesta. Per questo la lettura cumulativa serve sia a progettare sia a verificare con rigore.",
+  "punti": [
+   {
+    "h": "Parti dalla base",
+    "d": "Controlla i livelli inferiori prima dei rafforzamenti"
+   },
+   {
+    "h": "Diffida del controllo isolato",
+    "d": "Una misura visibile non dimostra completezza"
+   },
+   {
+    "h": "Traduci il requisito",
+    "d": "Architettura, account, processi, prove coerenti"
+   },
+   {
+    "h": "Spiega la progressione",
+    "d": "Identità, univocità, robustezza, estensione"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s028",
+  "layout": "split",
+  "kicker": "Parte 4-2",
+  "titolo": "Sistema integrato e capacità del componente",
+  "lead": "La parte quattro due sposta il fuoco dal risultato complessivo alle capacità del singolo componente. Serve a separare ciò che il sistema deve realizzare da ciò che ciascun elemento può mettere a disposizione.",
+  "punti": [
+   {
+    "h": "Parte 3-3",
+    "d": "Verifica il requisito sul sistema integrato"
+   },
+   {
+    "h": "Parte 4-2",
+    "d": "Valuta che cosa il componente sa offrire"
+   },
+   {
+    "h": "Integratore",
+    "d": "Attiva, configura e combina le capacità disponibili"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s029",
+  "layout": "cards",
+  "kicker": "Classificazione",
+  "titolo": "I quattro tipi di componente",
+  "intro": "La parte quattro due distingue i componenti in quattro famiglie, perché funzioni, vincoli e superfici di rischio cambiano in modo sostanziale da un caso all'altro.",
+  "cards": [
+   {
+    "h": "Applicazione software",
+    "d": "Utenti, ruoli, eventi, dati applicativi"
+   },
+   {
+    "h": "Dispositivo embedded",
+    "d": "Vicino al processo, risorse e stabilità critiche"
+   },
+   {
+    "h": "Dispositivo host",
+    "d": "Account locali, software eseguiti, dati persistenti"
+   },
+   {
+    "h": "Dispositivo di rete",
+    "d": "Confini, segmentazione, flussi, visibilità del traffico"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s030",
+  "layout": "definizione",
+  "kicker": "Formula chiave",
+  "titolo": "SLC: potenziale, non protezione attiva",
+  "eyebrow": "",
+  "definizione": "Capacità disponibile: autenticazione, logging, filtri, integrità, protezione dati. Il risultato effettivo dipende poi da configurazione, integrazione e verifica sul sistema.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m04_s031",
+  "layout": "numeri",
+  "kicker": "Applicazione software",
+  "titolo": "Quattro capacità chiave del software",
+  "intro": "Su un software come uno SCADA la domanda corretta è semplice: quali strumenti concreti offre per contribuire ai requisiti fondamentali, senza confondere il componente con l'intera architettura.",
+  "numeri": [
+   {
+    "n": "01",
+    "h": "Utenti nominativi e ruoli distinti",
+    "d": ""
+   },
+   {
+    "n": "02",
+    "h": "Tracciabilità delle azioni rilevanti",
+    "d": ""
+   },
+   {
+    "n": "03",
+    "h": "Registrazione di accessi, errori, modifiche",
+    "d": ""
+   },
+   {
+    "n": "04",
+    "h": "Protezione di dati, ricette e configurazioni",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s032",
+  "layout": "tabella",
+  "kicker": "Dispositivo embedded",
+  "titolo": "Embedded: sicurezza senza perdere prevedibilità",
+  "cols": [
+   "Capacità da verificare",
+   "Perché conta"
+  ],
+  "righe": [
+   [
+    "Identità e profili autorizzati",
+    "Limita accessi e operazioni tecniche"
+   ],
+   [
+    "Integrità di software e firmware",
+    "Riduce caricamenti alterati o inattesi"
+   ],
+   [
+    "Protezione delle comunicazioni",
+    "Difende scambi rilevanti col processo"
+   ],
+   [
+    "Gestione prudente delle modifiche",
+    "Preserva continuità e stabilità operativa"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s033",
+  "layout": "ciclo",
+  "kicker": "Dispositivo host",
+  "titolo": "L'host come nodo di convergenza",
+  "intro": "Server, workstation e PC industriali sono spesso il punto in cui si incontrano persone, applicazioni, dati e rete. Per questo incidono contemporaneamente su più requisiti fondamentali.",
+  "ciclo": false,
+  "centro": "Dispositivo host",
+  "nodi": [
+   {
+    "h": "Utenti",
+    "d": "Account personali, privilegi, sessioni amministrative"
+   },
+   {
+    "h": "Applicazioni",
+    "d": "Controllo del software eseguito e degli strumenti"
+   },
+   {
+    "h": "Dati",
+    "d": "File di progetto, ricette, credenziali, archivi"
+   },
+   {
+    "h": "Rete",
+    "d": "Ponte operativo verso supervisione e automazione"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s034",
+  "layout": "definizione",
+  "kicker": "Dispositivo di rete",
+  "titolo": "Leve tecniche per far valere i confini",
+  "eyebrow": "",
+  "definizione": "Filtrare, separare, registrare eventi, sostenere isolamento e controllo dei flussi. La parte quattro due valuta se il componente possiede queste leve, non se l'architettura sia già ben disegnata.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m04_s035",
+  "layout": "confronto",
+  "kicker": "Lettura corretta della parte 4-2",
+  "titolo": "Requisiti comuni e requisiti specifici",
+  "intro": "La struttura della parte quattro due è doppia: un terreno condiviso tra famiglie di componenti e capacità che acquistano senso soprattutto dentro una famiglia precisa.",
+  "a": {
+   "h": "Requisiti comuni",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Terreno condiviso tra software, host, embedded e rete"
+    },
+    {
+     "d": "Contributo ai requisiti fondamentali secondo natura"
+    },
+    {
+     "d": "Base utile per leggere schede e capitolati"
+    }
+   ]
+  },
+  "b": {
+   "h": "Requisiti specifici",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Dipendono dalla famiglia del componente"
+    },
+    {
+     "d": "Evitano confronti uguali tra oggetti diversi"
+    },
+    {
+     "d": "Smontano slogan generici come 'protezione avanzata'"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m04_s036",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: misure e requisiti fondamentali",
+  "intro": "Assegna ogni misura al requisito fondamentale a cui contribuisce in modo principale.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Autenticazione a più fattori per l’accesso remoto",
+    "tipo": "scelta",
+    "opzioni": [
+     "FR 1 – Identificazione e autenticazione",
+     "FR 2 – Controllo d’uso",
+     "FR 3 – Integrità del sistema",
+     "FR 4 – Riservatezza dei dati",
+     "FR 5 – Flusso dati ristretto",
+     "FR 6 – Risposta agli eventi",
+     "FR 7 – Disponibilità delle risorse"
+    ],
+    "giuste": [
+     "FR 1 – Identificazione e autenticazione"
+    ],
+    "spiega": "Autenticazione a più fattori per l’accesso remoto: FR 1 – Identificazione e autenticazione."
+   },
+   {
+    "h": "Profili operatore e manutentore con permessi diversi",
+    "tipo": "scelta",
+    "opzioni": [
+     "FR 1 – Identificazione e autenticazione",
+     "FR 2 – Controllo d’uso",
+     "FR 3 – Integrità del sistema",
+     "FR 4 – Riservatezza dei dati",
+     "FR 5 – Flusso dati ristretto",
+     "FR 6 – Risposta agli eventi",
+     "FR 7 – Disponibilità delle risorse"
+    ],
+    "giuste": [
+     "FR 2 – Controllo d’uso"
+    ],
+    "spiega": "Profili operatore e manutentore con permessi diversi: FR 2 – Controllo d’uso."
+   },
+   {
+    "h": "Verifica dell’integrità del firmware prima dell’installazione",
+    "tipo": "scelta",
+    "opzioni": [
+     "FR 1 – Identificazione e autenticazione",
+     "FR 2 – Controllo d’uso",
+     "FR 3 – Integrità del sistema",
+     "FR 4 – Riservatezza dei dati",
+     "FR 5 – Flusso dati ristretto",
+     "FR 6 – Risposta agli eventi",
+     "FR 7 – Disponibilità delle risorse"
+    ],
+    "giuste": [
+     "FR 3 – Integrità del sistema"
+    ],
+    "spiega": "Verifica dell’integrità del firmware prima dell’installazione: FR 3 – Integrità del sistema."
+   },
+   {
+    "h": "Cifratura dei file di ricetta scambiati con l’ERP",
+    "tipo": "scelta",
+    "opzioni": [
+     "FR 1 – Identificazione e autenticazione",
+     "FR 2 – Controllo d’uso",
+     "FR 3 – Integrità del sistema",
+     "FR 4 – Riservatezza dei dati",
+     "FR 5 – Flusso dati ristretto",
+     "FR 6 – Risposta agli eventi",
+     "FR 7 – Disponibilità delle risorse"
+    ],
+    "giuste": [
+     "FR 4 – Riservatezza dei dati"
+    ],
+    "spiega": "Cifratura dei file di ricetta scambiati con l’ERP: FR 4 – Riservatezza dei dati."
+   },
+   {
+    "h": "Firewall tra zona uffici e zona di supervisione",
+    "tipo": "scelta",
+    "opzioni": [
+     "FR 1 – Identificazione e autenticazione",
+     "FR 2 – Controllo d’uso",
+     "FR 3 – Integrità del sistema",
+     "FR 4 – Riservatezza dei dati",
+     "FR 5 – Flusso dati ristretto",
+     "FR 6 – Risposta agli eventi",
+     "FR 7 – Disponibilità delle risorse"
+    ],
+    "giuste": [
+     "FR 5 – Flusso dati ristretto"
+    ],
+    "spiega": "Firewall tra zona uffici e zona di supervisione: FR 5 – Flusso dati ristretto."
+   },
+   {
+    "h": "Raccolta centralizzata dei registri di evento",
+    "tipo": "scelta",
+    "opzioni": [
+     "FR 1 – Identificazione e autenticazione",
+     "FR 2 – Controllo d’uso",
+     "FR 3 – Integrità del sistema",
+     "FR 4 – Riservatezza dei dati",
+     "FR 5 – Flusso dati ristretto",
+     "FR 6 – Risposta agli eventi",
+     "FR 7 – Disponibilità delle risorse"
+    ],
+    "giuste": [
+     "FR 6 – Risposta agli eventi"
+    ],
+    "spiega": "Raccolta centralizzata dei registri di evento: FR 6 – Risposta agli eventi."
+   },
+   {
+    "h": "Backup periodico e gruppo di continuità del server SCADA",
+    "tipo": "scelta",
+    "opzioni": [
+     "FR 1 – Identificazione e autenticazione",
+     "FR 2 – Controllo d’uso",
+     "FR 3 – Integrità del sistema",
+     "FR 4 – Riservatezza dei dati",
+     "FR 5 – Flusso dati ristretto",
+     "FR 6 – Risposta agli eventi",
+     "FR 7 – Disponibilità delle risorse"
+    ],
+    "giuste": [
+     "FR 7 – Disponibilità delle risorse"
+    ],
+    "spiega": "Backup periodico e gruppo di continuità del server SCADA: FR 7 – Disponibilità delle risorse."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s037",
+  "layout": "flusso",
+  "kicker": "Integrazione",
+  "titolo": "Tre passaggi verso la soluzione integrata",
+  "intro": "Dalla scelta del componente al risultato in impianto c'è un percorso preciso: selezionare capacità coerenti, attivarle con configurazioni reali e verificare che l'insieme resti solido, non solo interessante sulla carta.",
+  "passi": [
+   {
+    "h": "Selezione dei componenti",
+    "d": "Capacità coerenti con requisiti fondamentali e di sistema"
+   },
+   {
+    "h": "Attivazione delle capacità",
+    "d": "Funzioni presenti tradotte in configurazione reale e mantenibile"
+   },
+   {
+    "h": "Verifica d'insieme",
+    "d": "Componenti validi non bastano se l'integrazione resta incoerente"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s038",
+  "layout": "tabella",
+  "kicker": "Caso di studio",
+  "titolo": "Quattro letture iniziali del Pastificio Matese",
+  "cols": [
+   "Requisito",
+   "Situazione iniziale",
+   "Intervento previsto"
+  ],
+  "righe": [
+   [
+    "FR1",
+    "Account condivisi su HMI e SCADA",
+    "Account nominativi; credenziali predefinite sostituite"
+   ],
+   [
+    "FR2",
+    "Tutti amministratori",
+    "Profili distinti per ruolo"
+   ],
+   [
+    "FR3",
+    "Nessun controllo sui supporti rimovibili",
+    "Postazione di scansione; applicazioni ammesse"
+   ],
+   [
+    "FR5",
+    "Rete unica uffici-impianto",
+    "Zone, DMZ e firewall"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s039",
+  "layout": "cards",
+  "kicker": "Caso di studio",
+  "titolo": "Tre correzioni su identità, privilegi e integrità",
+  "intro": "I primi interventi non sono misure isolate. Rimettono ordine su chi accede, su che cosa può fare e su come entrano strumenti e contenuti esterni nel lavoro quotidiano.",
+  "cards": [
+   {
+    "h": "Identità attribuibile",
+    "d": "Account nominativi e credenziali standard eliminate"
+   },
+   {
+    "h": "Permessi proporzionati",
+    "d": "Profili distinti per operatore, manutentore, ingegnere, amministratore"
+   },
+   {
+    "h": "Supporti mediati da controllo",
+    "d": "Scansione preventiva e software eseguibile ristretto"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s040",
+  "layout": "confronto",
+  "kicker": "Caso di studio",
+  "titolo": "Rete, eventi e backup: tre snodi",
+  "intro": "Tre debolezze convivono e si rafforzano: architettura piatta, eventi dispersi, disponibilità solo presunta. Le correzioni utili cambiano la logica del sistema, non solo qualche impostazione locale.",
+  "a": {
+   "h": "Fotografia iniziale",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Rete unica tra uffici e impianto"
+    },
+    {
+     "d": "Registri dispersi su più nodi"
+    },
+    {
+     "d": "Backup presenti ma mai provati"
+    }
+   ]
+  },
+  "b": {
+   "h": "Correzione utile",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Zone, DMZ e firewall"
+    },
+    {
+     "d": "Raccolta centralizzata con allarmi"
+    },
+    {
+     "d": "Prove di ripristino"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m04_s041",
+  "layout": "numeri",
+  "kicker": "Lettura metodologica",
+  "titolo": "Sei esposizioni nella fotografia iniziale",
+  "intro": "La situazione iniziale non è un elenco casuale di difetti. È una mappa di esposizioni che si rinforzano tra loro, mentre non tutti i requisiti fondamentali emergono con la stessa evidenza.",
+  "numeri": [
+   {
+    "n": "FR1",
+    "h": "Account condivisi",
+    "d": ""
+   },
+   {
+    "n": "FR2",
+    "h": "Privilegi troppo alti",
+    "d": ""
+   },
+   {
+    "n": "FR3",
+    "h": "Supporti rimovibili senza controllo",
+    "d": ""
+   },
+   {
+    "n": "FR5",
+    "h": "Rete unica uffici-impianto",
+    "d": ""
+   },
+   {
+    "n": "FR6",
+    "h": "Registri non raccolti utilmente",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s042",
+  "layout": "timeline",
+  "kicker": "Priorità",
+  "titolo": "La sequenza sensata degli interventi",
+  "intro": "La domanda non è quale prodotto comprare per primo, ma quale ordine riduce l'esposizione senza creare caos operativo. In questo caso la progressione parte dagli accessi e arriva a visibilità e ripristino.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "1. Identità e autorizzazioni",
+    "d": "Account nominativi, credenziali predefinite sostituite, ruoli distinti"
+   },
+   {
+    "t": "02",
+    "h": "2. Integrità operativa",
+    "d": "Scansione dei supporti e applicazioni ammesse"
+   },
+   {
+    "t": "03",
+    "h": "3. Architettura di rete",
+    "d": "Zone, DMZ e firewall per separare gli ambienti"
+   },
+   {
+    "t": "04",
+    "h": "4. Visibilità e ripristino",
+    "d": "Registri centralizzati e prove di recovery"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s043",
+  "layout": "confronto",
+  "kicker": "Parte 3-3 e Parte 4-2",
+  "titolo": "Sistema integrato e capacità del componente",
+  "intro": "Nel caso di studio la stessa misura va letta su due piani diversi: il risultato richiesto all'insieme e le capacità che i singoli elementi devono mettere davvero a disposizione.",
+  "a": {
+   "h": "Risultato di sistema",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Accessi umani riconoscibili e governati"
+    },
+    {
+     "d": "Ruoli con perimetri distinti"
+    },
+    {
+     "d": "Uso organizzato di supporti e strumenti esterni"
+    }
+   ]
+  },
+  "b": {
+   "h": "Capacità del componente",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Identità individuali e autenticazione adeguata"
+    },
+    {
+     "d": "Ruoli, privilegi, blocco sessione, tracciabilità"
+    },
+    {
+     "d": "Limitazione dell'eseguibile e controlli affidabili"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m04_s044",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Quale differenza c’è tra la parte 3-3 e la parte 4-2?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "La 3-3 riguarda il sistema integrato, la 4-2 il singolo componente",
+     "La 3-3 riguarda i processi, la 4-2 le persone",
+     "La 3-3 è un rapporto tecnico, la 4-2 un regolamento",
+     "Nessuna: sono due edizioni dello stesso documento"
+    ],
+    "giuste": [
+     "La 3-3 riguarda il sistema integrato, la 4-2 il singolo componente"
+    ],
+    "spiega": "Stessi sette requisiti fondamentali, due prospettive: sistema (3-3) e componente (4-2)."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m04_s045",
+  "layout": "chiusura",
+  "kicker": "Chiusura modulo",
+  "titolo": "Quattro idee da portare via",
+  "modNum": "04",
+  "punti": [
+   {
+    "h": "Sette domande sempre attive",
+    "d": "Identità, autorizzazioni, integrità, riservatezza, flussi, eventi, disponibilità"
+   },
+   {
+    "h": "Due prospettive distinte",
+    "d": "Parte 3-3 sul sistema integrato, Parte 4-2 sul componente"
+   },
+   {
+    "h": "Il caso come diagnosi",
+    "d": "Problemi diversi ricondotti a famiglie di controllo"
+   },
+   {
+    "h": "La capacità non basta",
+    "d": "Il prodotto scelto va configurato, integrato e verificato"
+   }
+  ],
+  "prossimo": {
+   "modulo": "05",
+   "titolo": "Valutazione del rischio e progettazione"
+  }
+ }
+]

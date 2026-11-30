@@ -1,0 +1,1007 @@
+{
+  "parametri": {
+    "ore": 20,
+    "test": "soglia 0.75",
+    "esame": "20 estratte, soglia 0.75"
+  },
+  "checkpoint": [
+    {
+      "modulo": "m01",
+      "fonte": "step",
+      "dopoSlide": 5,
+      "domanda": "In un impianto industriale, quale proprietà ha in genere la priorità più alta?",
+      "opzioni": [
+        "La disponibilità del sistema, insieme all’integrità dei comandi",
+        "La riservatezza dei dati di processo",
+        "La velocità di installazione degli aggiornamenti",
+        "La compatibilità con i sistemi gestionali"
+      ],
+      "corretta": 0,
+      "spiegazione": "In OT un fermo o un comando alterato possono avere effetti fisici: disponibilità e integrità vengono prima della riservatezza."
+    },
+    {
+      "modulo": "m01",
+      "fonte": "step",
+      "dopoSlide": 9,
+      "domanda": "Nel caso di studio, quale elemento rappresenta il rischio più immediato?",
+      "opzioni": [
+        "Il router di teleassistenza nel quadro, che collega l’impianto all’esterno senza controllo",
+        "La presenza di due linee di produzione anziché una",
+        "L’uso di un historian per archiviare i dati",
+        "La presenza di un controllore di sicurezza dedicato"
+      ],
+      "corretta": 0,
+      "spiegazione": "Un accesso remoto non governato scavalca ogni separazione di rete ed è una delle vie d’ingresso più frequenti."
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Che cosa comprende un sistema IACS secondo l’impostazione della IEC 62443?",
+      "opzioni": [
+        "Persone, hardware, software e procedure che governano il processo",
+        "Solo i PLC e le reti di campo",
+        "Solo il software di supervisione",
+        "Solo i sistemi gestionali collegati all’impianto"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Quale affermazione descrive meglio la differenza tra IT e OT?",
+      "opzioni": [
+        "In OT disponibilità e integrità prevalgono, e i sistemi restano in esercizio per molti anni",
+        "In OT gli aggiornamenti sono più frequenti che in IT",
+        "In IT i ritardi di rete non sono mai tollerati",
+        "In OT la riservatezza è sempre la prima priorità"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m01",
+      "domanda": "A quale livello del modello di riferimento si colloca un PLC?",
+      "opzioni": [
+        "Livello 1 – Controllo",
+        "Livello 0 – Processo",
+        "Livello 3 – Gestione operativa",
+        "Livello 4 – Enterprise"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m01",
+      "domanda": "A che cosa serve la DMZ industriale?",
+      "opzioni": [
+        "A evitare traffico diretto tra rete aziendale e rete di impianto",
+        "Ad aumentare la velocità della rete di campo",
+        "A sostituire i sistemi strumentati di sicurezza",
+        "A collegare direttamente i PLC a Internet"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Che cosa ha mostrato il caso TRITON/TRISIS?",
+      "opzioni": [
+        "Che anche i sistemi strumentati di sicurezza possono essere attaccati",
+        "Che i ransomware colpiscono solo i sistemi gestionali",
+        "Che gli impianti isolati non possono essere raggiunti",
+        "Che i protocolli industriali sono sempre cifrati"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Qual è il rapporto tra safety e security in impianto?",
+      "opzioni": [
+        "Sono distinte ma collegate: un attacco può compromettere una funzione di sicurezza",
+        "Sono la stessa cosa e si gestiscono con le stesse analisi",
+        "La security riguarda solo gli uffici",
+        "La safety rende superflua la security"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "fonte": "step",
+      "dopoSlide": 4,
+      "domanda": "Chi è responsabile di decidere quale rischio è tollerabile per l’impianto?",
+      "opzioni": [
+        "L’asset owner",
+        "Il fornitore di prodotto",
+        "Il fornitore di servizi di integrazione",
+        "L’ente di normazione"
+      ],
+      "corretta": 0,
+      "spiegazione": "Il rischio è dell’asset owner: fornitori e integratori contribuiscono, ma la decisione e la responsabilità restano a chi esercisce l’impianto."
+    },
+    {
+      "modulo": "m02",
+      "fonte": "step",
+      "dopoSlide": 8,
+      "domanda": "Quale parte della serie è il riferimento per i requisiti da chiedere a chi integra o mantiene l’impianto?",
+      "opzioni": [
+        "La parte 2-4",
+        "La parte 4-2",
+        "La parte 1-1",
+        "La parte 3-3"
+      ],
+      "corretta": 0,
+      "spiegazione": "La 2-4 definisce i requisiti del programma di sicurezza dei fornitori di servizi IACS."
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Perché la IEC 62443 è definita una norma orizzontale?",
+      "opzioni": [
+        "Perché si applica a tutti i settori che usano sistemi di automazione",
+        "Perché riguarda solo le reti di livello enterprise",
+        "Perché vale solo per il settore energetico",
+        "Perché si applica solo ai prodotti software"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale gruppo della serie contiene i requisiti per i componenti?",
+      "opzioni": [
+        "Il gruppo 4",
+        "Il gruppo 1",
+        "Il gruppo 2",
+        "Il gruppo 3"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale parte tratta il programma di sicurezza dell’asset owner?",
+      "opzioni": [
+        "La parte 2-1",
+        "La parte 3-2",
+        "La parte 4-1",
+        "La parte 4-2"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Che cosa indica un rapporto tecnico (TR) della serie?",
+      "opzioni": [
+        "Una guida con buone pratiche, senza requisiti vincolanti",
+        "Un requisito obbligatorio per la certificazione di prodotto",
+        "Un regolamento europeo",
+        "Un contratto tipo tra asset owner e fornitore"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Che cosa misurano i livelli di maturità?",
+      "opzioni": [
+        "Quanto bene sono attuati i processi di un’organizzazione",
+        "La robustezza tecnica di un componente",
+        "Il numero di zone di un impianto",
+        "La gravità di una vulnerabilità"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale parte descrive il ciclo di vita di sviluppo sicuro dei prodotti?",
+      "opzioni": [
+        "La parte 4-1",
+        "La parte 2-3",
+        "La parte 3-3",
+        "La parte 2-4"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "fonte": "step",
+      "dopoSlide": 4,
+      "domanda": "Che cos’è un condotto nella IEC 62443?",
+      "opzioni": [
+        "Il raggruppamento dei canali di comunicazione tra zone, con requisiti di sicurezza comuni",
+        "Un cavo di rete tra due PLC della stessa linea",
+        "Un insieme di asset con la stessa criticità",
+        "Un livello del modello di riferimento"
+      ],
+      "corretta": 0,
+      "spiegazione": "Il condotto è l’elemento che collega le zone ed è il punto naturale in cui applicare i controlli sul traffico."
+    },
+    {
+      "modulo": "m03",
+      "fonte": "step",
+      "dopoSlide": 8,
+      "domanda": "Un PLC ha capacità inferiore al livello obiettivo della zona in cui è installato. Che cosa prevede l’approccio della norma?",
+      "opzioni": [
+        "Adottare contromisure compensative a livello di sistema",
+        "Abbassare il livello obiettivo fino alla capacità del PLC",
+        "Ignorare la differenza se il PLC è recente",
+        "Dichiarare comunque raggiunto il livello obiettivo"
+      ],
+      "corretta": 0,
+      "spiegazione": "Segmentazione, controllo degli accessi e monitoraggio a livello di zona compensano i limiti del singolo componente."
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa significa difesa in profondità?",
+      "opzioni": [
+        "Sovrapporre più strati di protezione indipendenti",
+        "Usare un solo firewall molto potente",
+        "Isolare fisicamente l’impianto senza altre misure",
+        "Cifrare tutte le comunicazioni di campo"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa caratterizza gli asset di una stessa zona?",
+      "opzioni": [
+        "Condividono gli stessi requisiti di sicurezza",
+        "Sono dello stesso produttore",
+        "Hanno lo stesso indirizzo di rete",
+        "Sono stati installati nello stesso anno"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Contro che cosa protegge un livello di sicurezza 1?",
+      "opzioni": [
+        "Violazioni casuali o accidentali",
+        "Attacchi con risorse estese e alta motivazione",
+        "Attacchi con mezzi sofisticati e competenze specifiche",
+        "Qualsiasi attacco intenzionale"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Chi definisce il livello di sicurezza obiettivo (SL-T)?",
+      "opzioni": [
+        "L’asset owner, sulla base della valutazione del rischio",
+        "Il fornitore del componente",
+        "L’organismo di certificazione",
+        "Il produttore del firewall"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Perché il livello di sicurezza si esprime come vettore?",
+      "opzioni": [
+        "Perché ogni requisito fondamentale può richiedere un livello diverso",
+        "Perché ogni zona ha sette condotti",
+        "Perché esistono sette tipi di attaccante",
+        "Perché ogni componente ha sette interfacce"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa richiede il principio delle funzioni essenziali?",
+      "opzioni": [
+        "Che le misure di sicurezza non compromettano le funzioni essenziali del processo",
+        "Che tutte le funzioni siano protette con lo stesso livello",
+        "Che le funzioni di sicurezza siano disattivabili da remoto",
+        "Che le funzioni essenziali siano documentate solo dal fornitore"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "fonte": "step",
+      "dopoSlide": 4,
+      "domanda": "A quale requisito fondamentale appartiene la segmentazione della rete in zone?",
+      "opzioni": [
+        "FR 5 – Flusso dati ristretto",
+        "FR 1 – Identificazione e autenticazione",
+        "FR 4 – Riservatezza dei dati",
+        "FR 7 – Disponibilità delle risorse"
+      ],
+      "corretta": 0,
+      "spiegazione": "FR 5 riguarda il controllo di dove può passare il traffico: zone, confini, isolamento."
+    },
+    {
+      "modulo": "m04",
+      "fonte": "step",
+      "dopoSlide": 8,
+      "domanda": "Quale differenza c’è tra la parte 3-3 e la parte 4-2?",
+      "opzioni": [
+        "La 3-3 riguarda il sistema integrato, la 4-2 il singolo componente",
+        "La 3-3 riguarda i processi, la 4-2 le persone",
+        "La 3-3 è un rapporto tecnico, la 4-2 un regolamento",
+        "Nessuna: sono due edizioni dello stesso documento"
+      ],
+      "corretta": 0,
+      "spiegazione": "Stessi sette requisiti fondamentali, due prospettive: sistema (3-3) e componente (4-2)."
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Quanti sono i requisiti fondamentali della IEC 62443?",
+      "opzioni": [
+        "Sette",
+        "Quattro",
+        "Cinque",
+        "Dieci"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Quale requisito fondamentale riguarda i permessi assegnati a un utente autenticato?",
+      "opzioni": [
+        "FR 2 – Controllo d’uso",
+        "FR 1 – Identificazione e autenticazione",
+        "FR 6 – Risposta tempestiva agli eventi",
+        "FR 5 – Flusso dati ristretto"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "domanda": "A quale requisito fondamentale contribuiscono backup e ripristino?",
+      "opzioni": [
+        "FR 7 – Disponibilità delle risorse",
+        "FR 4 – Riservatezza dei dati",
+        "FR 2 – Controllo d’uso",
+        "FR 1 – Identificazione e autenticazione"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Che cosa sono i rafforzamenti (RE) di un requisito?",
+      "opzioni": [
+        "Richieste aggiuntive che rendono il requisito più severo ai livelli superiori",
+        "Deroghe che permettono di non applicare il requisito",
+        "Requisiti validi solo per i dispositivi di rete",
+        "Note informative senza valore prescrittivo"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Quali tipi di componente distingue la parte 4-2?",
+      "opzioni": [
+        "Applicazione software, dispositivo embedded, dispositivo host, dispositivo di rete",
+        "Sensore, attuatore, PLC, SCADA",
+        "Hardware, software, persone, procedure",
+        "Componenti IT, componenti OT, componenti cloud, componenti mobili"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Che cosa esprime il livello di capacità di un componente conforme alla 4-2?",
+      "opzioni": [
+        "Ciò che il componente è in grado di soddisfare se configurato correttamente",
+        "Il livello raggiunto dall’impianto in cui è installato",
+        "Il livello obiettivo deciso dall’asset owner",
+        "Il livello di maturità del fornitore"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "fonte": "step",
+      "dopoSlide": 4,
+      "domanda": "Come va stimato il rischio nella valutazione iniziale?",
+      "opzioni": [
+        "Nel caso peggiore, senza considerare le misure di sicurezza informatica esistenti",
+        "Considerando tutte le misure già installate",
+        "Solo per gli asset di livello enterprise",
+        "Solo dopo aver completato la valutazione dettagliata"
+      ],
+      "corretta": 0,
+      "spiegazione": "La valutazione iniziale ragiona sul rischio non mitigato: serve a decidere priorità e livelli obiettivo."
+    },
+    {
+      "modulo": "m05",
+      "fonte": "step",
+      "dopoSlide": 8,
+      "domanda": "Chi approva la specifica dei requisiti di cybersecurity?",
+      "opzioni": [
+        "I responsabili dell’asset owner",
+        "Il fornitore dei PLC",
+        "L’integratore, in autonomia",
+        "Il produttore dei firewall"
+      ],
+      "corretta": 0,
+      "spiegazione": "L’approvazione è una decisione sul rischio e spetta a chi ne risponde."
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Da quali elementi dipende il rischio?",
+      "opzioni": [
+        "Dalla probabilità che una minaccia sfrutti una vulnerabilità e dalle conseguenze",
+        "Solo dal numero di vulnerabilità note",
+        "Solo dal valore economico degli asset",
+        "Solo dal livello di capacità dei componenti"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Quale parte della serie descrive la valutazione del rischio per la progettazione del sistema?",
+      "opzioni": [
+        "La parte 3-2",
+        "La parte 4-2",
+        "La parte 2-4",
+        "La parte 1-1"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Qual è il primo passo del processo?",
+      "opzioni": [
+        "Identificare il sistema in esame",
+        "Eseguire la valutazione dettagliata",
+        "Approvare la specifica",
+        "Scegliere i componenti"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Quale criterio di separazione è indicato dalla norma?",
+      "opzioni": [
+        "Separare gli asset legati alla sicurezza delle persone dagli altri",
+        "Mettere tutti gli asset dello stesso produttore nella stessa zona",
+        "Riunire uffici e impianto per semplificare la gestione",
+        "Separare gli asset in base all’anno di installazione"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Quando è necessaria la valutazione dettagliata di una zona?",
+      "opzioni": [
+        "Quando il rischio iniziale supera quello tollerabile",
+        "Sempre, per tutte le zone senza eccezioni",
+        "Solo se richiesto dal fornitore di prodotto",
+        "Solo dopo un incidente"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Che cosa contiene la specifica dei requisiti di cybersecurity?",
+      "opzioni": [
+        "Zone, condotti, livelli obiettivo, ambiente di minaccia e rischio tollerabile",
+        "Il codice sorgente delle logiche dei PLC",
+        "L’elenco dei prezzi dei componenti",
+        "Solo l’elenco delle password di sistema"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "fonte": "step",
+      "dopoSlide": 4,
+      "domanda": "Quale elemento del programma di sicurezza comprende inventario e controllo delle modifiche?",
+      "opzioni": [
+        "Gestione della configurazione",
+        "Protezione dei dati",
+        "Controllo degli accessi degli utenti",
+        "Gestione di eventi e incidenti"
+      ],
+      "corretta": 0,
+      "spiegazione": "Senza inventario e controllo delle modifiche non si sa che cosa proteggere né se qualcosa è cambiato."
+    },
+    {
+      "modulo": "m06",
+      "fonte": "step",
+      "dopoSlide": 7,
+      "domanda": "Che rapporto c’è tra IEC 62443 e obblighi di legge europei?",
+      "opzioni": [
+        "È una norma volontaria, utile come riferimento tecnico per dimostrare l’adempimento",
+        "È un regolamento europeo direttamente applicabile",
+        "Sostituisce la direttiva NIS 2",
+        "Si applica solo fuori dall’Unione europea"
+      ],
+      "corretta": 0,
+      "spiegazione": "La norma non è una legge, ma offre un linguaggio tecnico riconosciuto per attuare e dimostrare le misure richieste."
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale parte definisce i requisiti del programma di sicurezza dell’asset owner?",
+      "opzioni": [
+        "La parte 2-1",
+        "La parte 3-3",
+        "La parte 4-2",
+        "La parte 2-3"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quante pratiche prevede il ciclo di sviluppo sicuro della parte 4-1?",
+      "opzioni": [
+        "Otto",
+        "Quattro",
+        "Sette",
+        "Dodici"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Chi è responsabile di correggere una vulnerabilità nel firmware di un componente?",
+      "opzioni": [
+        "Il fornitore di prodotto",
+        "L’asset owner",
+        "Il fornitore di servizi di manutenzione",
+        "L’operatore di linea"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale area rientra nei requisiti per i fornitori di servizi della parte 2-4?",
+      "opzioni": [
+        "L’accesso remoto",
+        "Il ciclo di sviluppo del firmware",
+        "La definizione del rischio tollerabile",
+        "La certificazione del sistema di gestione"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale atto europeo riguarda i fabbricanti di prodotti con elementi digitali?",
+      "opzioni": [
+        "Il regolamento sulla ciberresilienza",
+        "La direttiva NIS 2",
+        "Il regolamento generale sulla protezione dei dati",
+        "La direttiva sulla sicurezza generale dei prodotti"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Come si collocano ISO/IEC 27001 e IEC 62443 l’una rispetto all’altra?",
+      "opzioni": [
+        "Sono complementari: governo complessivo la prima, impianto e componenti la seconda",
+        "Sono alternative: chi applica una non può applicare l’altra",
+        "La 27001 contiene tutti i requisiti tecnici della 62443",
+        "La 62443 riguarda solo gli uffici"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    }
+  ],
+  "esame": [
+    {
+      "modulo": "m01",
+      "domanda": "Che cosa comprende un sistema IACS secondo l’impostazione della IEC 62443?",
+      "opzioni": [
+        "Persone, hardware, software e procedure che governano il processo",
+        "Solo i PLC e le reti di campo",
+        "Solo il software di supervisione",
+        "Solo i sistemi gestionali collegati all’impianto"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Quale affermazione descrive meglio la differenza tra IT e OT?",
+      "opzioni": [
+        "In OT disponibilità e integrità prevalgono, e i sistemi restano in esercizio per molti anni",
+        "In OT gli aggiornamenti sono più frequenti che in IT",
+        "In IT i ritardi di rete non sono mai tollerati",
+        "In OT la riservatezza è sempre la prima priorità"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m01",
+      "domanda": "A quale livello del modello di riferimento si colloca un PLC?",
+      "opzioni": [
+        "Livello 1 – Controllo",
+        "Livello 0 – Processo",
+        "Livello 3 – Gestione operativa",
+        "Livello 4 – Enterprise"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m01",
+      "domanda": "A che cosa serve la DMZ industriale?",
+      "opzioni": [
+        "A evitare traffico diretto tra rete aziendale e rete di impianto",
+        "Ad aumentare la velocità della rete di campo",
+        "A sostituire i sistemi strumentati di sicurezza",
+        "A collegare direttamente i PLC a Internet"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Che cosa ha mostrato il caso TRITON/TRISIS?",
+      "opzioni": [
+        "Che anche i sistemi strumentati di sicurezza possono essere attaccati",
+        "Che i ransomware colpiscono solo i sistemi gestionali",
+        "Che gli impianti isolati non possono essere raggiunti",
+        "Che i protocolli industriali sono sempre cifrati"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Qual è il rapporto tra safety e security in impianto?",
+      "opzioni": [
+        "Sono distinte ma collegate: un attacco può compromettere una funzione di sicurezza",
+        "Sono la stessa cosa e si gestiscono con le stesse analisi",
+        "La security riguarda solo gli uffici",
+        "La safety rende superflua la security"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Perché la IEC 62443 è definita una norma orizzontale?",
+      "opzioni": [
+        "Perché si applica a tutti i settori che usano sistemi di automazione",
+        "Perché riguarda solo le reti di livello enterprise",
+        "Perché vale solo per il settore energetico",
+        "Perché si applica solo ai prodotti software"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale gruppo della serie contiene i requisiti per i componenti?",
+      "opzioni": [
+        "Il gruppo 4",
+        "Il gruppo 1",
+        "Il gruppo 2",
+        "Il gruppo 3"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale parte tratta il programma di sicurezza dell’asset owner?",
+      "opzioni": [
+        "La parte 2-1",
+        "La parte 3-2",
+        "La parte 4-1",
+        "La parte 4-2"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Che cosa indica un rapporto tecnico (TR) della serie?",
+      "opzioni": [
+        "Una guida con buone pratiche, senza requisiti vincolanti",
+        "Un requisito obbligatorio per la certificazione di prodotto",
+        "Un regolamento europeo",
+        "Un contratto tipo tra asset owner e fornitore"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Che cosa misurano i livelli di maturità?",
+      "opzioni": [
+        "Quanto bene sono attuati i processi di un’organizzazione",
+        "La robustezza tecnica di un componente",
+        "Il numero di zone di un impianto",
+        "La gravità di una vulnerabilità"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale parte descrive il ciclo di vita di sviluppo sicuro dei prodotti?",
+      "opzioni": [
+        "La parte 4-1",
+        "La parte 2-3",
+        "La parte 3-3",
+        "La parte 2-4"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa significa difesa in profondità?",
+      "opzioni": [
+        "Sovrapporre più strati di protezione indipendenti",
+        "Usare un solo firewall molto potente",
+        "Isolare fisicamente l’impianto senza altre misure",
+        "Cifrare tutte le comunicazioni di campo"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa caratterizza gli asset di una stessa zona?",
+      "opzioni": [
+        "Condividono gli stessi requisiti di sicurezza",
+        "Sono dello stesso produttore",
+        "Hanno lo stesso indirizzo di rete",
+        "Sono stati installati nello stesso anno"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Contro che cosa protegge un livello di sicurezza 1?",
+      "opzioni": [
+        "Violazioni casuali o accidentali",
+        "Attacchi con risorse estese e alta motivazione",
+        "Attacchi con mezzi sofisticati e competenze specifiche",
+        "Qualsiasi attacco intenzionale"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Chi definisce il livello di sicurezza obiettivo (SL-T)?",
+      "opzioni": [
+        "L’asset owner, sulla base della valutazione del rischio",
+        "Il fornitore del componente",
+        "L’organismo di certificazione",
+        "Il produttore del firewall"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Perché il livello di sicurezza si esprime come vettore?",
+      "opzioni": [
+        "Perché ogni requisito fondamentale può richiedere un livello diverso",
+        "Perché ogni zona ha sette condotti",
+        "Perché esistono sette tipi di attaccante",
+        "Perché ogni componente ha sette interfacce"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa richiede il principio delle funzioni essenziali?",
+      "opzioni": [
+        "Che le misure di sicurezza non compromettano le funzioni essenziali del processo",
+        "Che tutte le funzioni siano protette con lo stesso livello",
+        "Che le funzioni di sicurezza siano disattivabili da remoto",
+        "Che le funzioni essenziali siano documentate solo dal fornitore"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Quanti sono i requisiti fondamentali della IEC 62443?",
+      "opzioni": [
+        "Sette",
+        "Quattro",
+        "Cinque",
+        "Dieci"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Quale requisito fondamentale riguarda i permessi assegnati a un utente autenticato?",
+      "opzioni": [
+        "FR 2 – Controllo d’uso",
+        "FR 1 – Identificazione e autenticazione",
+        "FR 6 – Risposta tempestiva agli eventi",
+        "FR 5 – Flusso dati ristretto"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "A quale requisito fondamentale contribuiscono backup e ripristino?",
+      "opzioni": [
+        "FR 7 – Disponibilità delle risorse",
+        "FR 4 – Riservatezza dei dati",
+        "FR 2 – Controllo d’uso",
+        "FR 1 – Identificazione e autenticazione"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Che cosa sono i rafforzamenti (RE) di un requisito?",
+      "opzioni": [
+        "Richieste aggiuntive che rendono il requisito più severo ai livelli superiori",
+        "Deroghe che permettono di non applicare il requisito",
+        "Requisiti validi solo per i dispositivi di rete",
+        "Note informative senza valore prescrittivo"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Quali tipi di componente distingue la parte 4-2?",
+      "opzioni": [
+        "Applicazione software, dispositivo embedded, dispositivo host, dispositivo di rete",
+        "Sensore, attuatore, PLC, SCADA",
+        "Hardware, software, persone, procedure",
+        "Componenti IT, componenti OT, componenti cloud, componenti mobili"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Che cosa esprime il livello di capacità di un componente conforme alla 4-2?",
+      "opzioni": [
+        "Ciò che il componente è in grado di soddisfare se configurato correttamente",
+        "Il livello raggiunto dall’impianto in cui è installato",
+        "Il livello obiettivo deciso dall’asset owner",
+        "Il livello di maturità del fornitore"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Da quali elementi dipende il rischio?",
+      "opzioni": [
+        "Dalla probabilità che una minaccia sfrutti una vulnerabilità e dalle conseguenze",
+        "Solo dal numero di vulnerabilità note",
+        "Solo dal valore economico degli asset",
+        "Solo dal livello di capacità dei componenti"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Quale parte della serie descrive la valutazione del rischio per la progettazione del sistema?",
+      "opzioni": [
+        "La parte 3-2",
+        "La parte 4-2",
+        "La parte 2-4",
+        "La parte 1-1"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Qual è il primo passo del processo?",
+      "opzioni": [
+        "Identificare il sistema in esame",
+        "Eseguire la valutazione dettagliata",
+        "Approvare la specifica",
+        "Scegliere i componenti"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Quale criterio di separazione è indicato dalla norma?",
+      "opzioni": [
+        "Separare gli asset legati alla sicurezza delle persone dagli altri",
+        "Mettere tutti gli asset dello stesso produttore nella stessa zona",
+        "Riunire uffici e impianto per semplificare la gestione",
+        "Separare gli asset in base all’anno di installazione"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Quando è necessaria la valutazione dettagliata di una zona?",
+      "opzioni": [
+        "Quando il rischio iniziale supera quello tollerabile",
+        "Sempre, per tutte le zone senza eccezioni",
+        "Solo se richiesto dal fornitore di prodotto",
+        "Solo dopo un incidente"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Che cosa contiene la specifica dei requisiti di cybersecurity?",
+      "opzioni": [
+        "Zone, condotti, livelli obiettivo, ambiente di minaccia e rischio tollerabile",
+        "Il codice sorgente delle logiche dei PLC",
+        "L’elenco dei prezzi dei componenti",
+        "Solo l’elenco delle password di sistema"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale parte definisce i requisiti del programma di sicurezza dell’asset owner?",
+      "opzioni": [
+        "La parte 2-1",
+        "La parte 3-3",
+        "La parte 4-2",
+        "La parte 2-3"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quante pratiche prevede il ciclo di sviluppo sicuro della parte 4-1?",
+      "opzioni": [
+        "Otto",
+        "Quattro",
+        "Sette",
+        "Dodici"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Chi è responsabile di correggere una vulnerabilità nel firmware di un componente?",
+      "opzioni": [
+        "Il fornitore di prodotto",
+        "L’asset owner",
+        "Il fornitore di servizi di manutenzione",
+        "L’operatore di linea"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale area rientra nei requisiti per i fornitori di servizi della parte 2-4?",
+      "opzioni": [
+        "L’accesso remoto",
+        "Il ciclo di sviluppo del firmware",
+        "La definizione del rischio tollerabile",
+        "La certificazione del sistema di gestione"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale atto europeo riguarda i fabbricanti di prodotti con elementi digitali?",
+      "opzioni": [
+        "Il regolamento sulla ciberresilienza",
+        "La direttiva NIS 2",
+        "Il regolamento generale sulla protezione dei dati",
+        "La direttiva sulla sicurezza generale dei prodotti"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Come si collocano ISO/IEC 27001 e IEC 62443 l’una rispetto all’altra?",
+      "opzioni": [
+        "Sono complementari: governo complessivo la prima, impianto e componenti la seconda",
+        "Sono alternative: chi applica una non può applicare l’altra",
+        "La 27001 contiene tutti i requisiti tecnici della 62443",
+        "La 62443 riguarda solo gli uffici"
+      ],
+      "corretta": 0
+    }
+  ]
+}

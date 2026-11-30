@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "fadcyb02_m06_s001",
+  "layout": "apertura",
+  "kicker": "Modulo 6",
+  "titolo": "Governare le modifiche in impianto",
+  "corsoLabel": "IEC 62443 · Esercizio e manutenzione OT",
+  "eyebrow": "Modulo 6",
+  "sottotitolo": "In questa parte finale il cambiamento diventa il filo che tiene insieme sicurezza, affidabilità e continuità: non conta evitare le modifiche, ma introdurle senza perdere coerenza tra realtà tecnica e rappresentazione ufficiale.",
+  "agenda": [
+   "Perché il cambiamento conta",
+   "Il vero problema",
+   "La deriva nascosta",
+   "Effetti concreti",
+   "I quattro allineamenti"
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s002",
+  "layout": "cards",
+  "kicker": "Rischio",
+  "titolo": "Il rischio cresce per accumulo",
+  "intro": "Quando una modifica sfugge al controllo, spesso non rompe nulla subito: la produzione continua, ma eccezioni temporanee, aperture veloci e piccoli aggiustamenti cambiano poco alla volta il profilo di rischio dell'impianto.",
+  "cards": [
+   {
+    "h": "Eccezioni mai riviste",
+    "d": "piccoli aggiustamenti che abbassano la barriera"
+   },
+   {
+    "h": "Aperture di rete troppo ampie",
+    "d": "esigenza legittima, condotto inatteso mesi dopo"
+   },
+   {
+    "h": "Nuovi dispositivi non preparati",
+    "d": "servizi inutili attivi, credenziali deboli"
+   },
+   {
+    "h": "Modifiche non coperte dal backup",
+    "d": "guasto successivo, ripristino incoerente"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s003",
+  "layout": "flusso",
+  "kicker": "Processo",
+  "titolo": "Le sei fasi del processo",
+  "intro": "Una modifica affidabile non è un gesto tecnico isolato: funziona quando richiesta, valutazione, decisione, prova, esecuzione e riallineamento restano una catena continua, senza anelli saltati.",
+  "passi": [
+   {
+    "h": "Richiesta motivata",
+    "d": "obiettivo, beneficio atteso, urgenza reale"
+   },
+   {
+    "h": "Valutazione d'impatto",
+    "d": "processo, safety, security, dipendenze"
+   },
+   {
+    "h": "Approvazione",
+    "d": "rischio compreso, responsabilità assegnate"
+   },
+   {
+    "h": "Prova e ritorno",
+    "d": "test preventivi, rollback praticabile"
+   },
+   {
+    "h": "Esecuzione pianificata",
+    "d": "finestra concordata, persone chiave disponibili"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s004",
+  "layout": "numeri",
+  "kicker": "Valutazione",
+  "titolo": "Tre domande da non saltare",
+  "intro": "Tre controlli semplici intercettano gran parte degli errori: se la modifica tocca segmentazione, livello di protezione o funzioni critiche, non può essere trattata come un dettaglio tecnico da chiudere in fretta.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Cambia zone, condotti o flussi ammessi",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Riduce il livello di sicurezza della zona",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Tocca funzioni essenziali o di sicurezza",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s005",
+  "layout": "split",
+  "kicker": "Esecuzione",
+  "titolo": "Dalla decisione al riallineamento",
+  "lead": "Dopo la valutazione, il valore del processo si misura qui: approvazione chiara, prova credibile, finestra adatta e chiusura completa trasformano una modifica ragionata in un cambiamento davvero controllato.",
+  "punti": [
+   {
+    "h": "Approvazione esplicita",
+    "d": "rischio accettabile, ruoli e responsabilità chiari"
+   },
+   {
+    "h": "Prova e piano di ritorno",
+    "d": "criteri di successo, rollback preparato"
+   },
+   {
+    "h": "Finestra concordata",
+    "d": "impatto gestibile, persone chiave raggiungibili"
+   },
+   {
+    "h": "Verifica e riallineamento",
+    "d": "esito tecnico, inventario, baseline, backup"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s006",
+  "layout": "tabella",
+  "kicker": "Classificazione",
+  "titolo": "Tre categorie, tre percorsi",
+  "cols": [
+   "Categoria",
+   "Quando usarla",
+   "Percorso"
+  ],
+  "righe": [
+   [
+    "Standard",
+    "ripetitiva, basso rischio, pre-approvata",
+    "procedura già definita e autorizzata"
+   ],
+   [
+    "Normale",
+    "cambia configurazioni, flussi o versioni",
+    "valutazione e approvazione specifiche"
+   ],
+   [
+    "Emergenza",
+    "danno in corso o rischio attuale",
+    "iter abbreviato, non cancellato"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s007",
+  "layout": "organigramma",
+  "kicker": "Standard",
+  "titolo": "La logica della modifica standard",
+  "intro": "Una modifica standard è veloce perché la cautela è già stata incorporata a monte: procedura chiara, prerequisiti verificabili, equivalenza reale dei ricambi e soglia precisa oltre cui serve escalation.",
+  "radice": {
+   "h": "Pre-approvata, non improvvisata",
+   "d": "controlli incorporati in procedura, criteri e verifiche"
+  },
+  "rami": [
+   {
+    "h": "Quando funziona",
+    "d": "ripetitiva, rischio basso, esito prevedibile",
+    "voci": []
+   },
+   {
+    "h": "Esempi tipici",
+    "d": "HMI identica da backup; firme antimalware periodiche",
+    "voci": []
+   },
+   {
+    "h": "Quando cambia categoria",
+    "d": "ricambio solo simile o backup non attendibile",
+    "voci": []
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s008",
+  "layout": "confronto",
+  "kicker": "Normale",
+  "titolo": "Due casi tipici di modifica normale",
+  "intro": "La modifica normale copre i cambiamenti pianificabili ma non banali: non sono routine, non sono emergenza, e richiedono valutazione specifica, approvazione consapevole, prove adeguate e piano di ritorno.",
+  "a": {
+   "h": "Regola firewall verso MES",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Host coinvolti e verso del flusso"
+    },
+    {
+     "d": "Porte e protocolli davvero necessari"
+    },
+    {
+     "d": "Apertura continua o occasionale"
+    },
+    {
+     "d": "Controlli che restano attivi"
+    }
+   ]
+  },
+  "b": {
+   "h": "Firmware PLC di linea",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Impatto su processo e stabilità"
+    },
+    {
+     "d": "Compatibilità con macchine e supporto"
+    },
+    {
+     "d": "Tempi e modalità di ritorno"
+    },
+    {
+     "d": "Conta il contesto, non la novità"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m06_s009",
+  "layout": "esercizio",
+  "kicker": "Emergenza",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: classifica le richieste di modifica",
+  "intro": "Assegna ogni richiesta al tipo di modifica corretto.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Sostituzione di una HMI guasta con ricambio identico e configurazione da backup, secondo procedura approvata",
+    "tipo": "scelta",
+    "opzioni": [
+     "Standard (pre-approvata)",
+     "Normale (valutazione e approvazione)",
+     "Emergenza (approvazione accelerata, revisione successiva)"
+    ],
+    "giuste": [
+     "Standard (pre-approvata)"
+    ],
+    "spiega": "Sostituzione di una HMI guasta con ricambio identico e configurazione da backup, secondo procedura approvata: Standard (pre-approvata)."
+   },
+   {
+    "h": "Aggiornamento settimanale delle firme antimalware secondo procedura",
+    "tipo": "scelta",
+    "opzioni": [
+     "Standard (pre-approvata)",
+     "Normale (valutazione e approvazione)",
+     "Emergenza (approvazione accelerata, revisione successiva)"
+    ],
+    "giuste": [
+     "Standard (pre-approvata)"
+    ],
+    "spiega": "Aggiornamento settimanale delle firme antimalware secondo procedura: Standard (pre-approvata)."
+   },
+   {
+    "h": "Nuova regola del firewall per collegare il MES a una linea",
+    "tipo": "scelta",
+    "opzioni": [
+     "Standard (pre-approvata)",
+     "Normale (valutazione e approvazione)",
+     "Emergenza (approvazione accelerata, revisione successiva)"
+    ],
+    "giuste": [
+     "Normale (valutazione e approvazione)"
+    ],
+    "spiega": "Nuova regola del firewall per collegare il MES a una linea: Normale (valutazione e approvazione)."
+   },
+   {
+    "h": "Aggiornamento del firmware dei PLC di linea a una nuova versione",
+    "tipo": "scelta",
+    "opzioni": [
+     "Standard (pre-approvata)",
+     "Normale (valutazione e approvazione)",
+     "Emergenza (approvazione accelerata, revisione successiva)"
+    ],
+    "giuste": [
+     "Normale (valutazione e approvazione)"
+    ],
+    "spiega": "Aggiornamento del firmware dei PLC di linea a una nuova versione: Normale (valutazione e approvazione)."
+   },
+   {
+    "h": "Regola di blocco da applicare subito durante un attacco in corso",
+    "tipo": "scelta",
+    "opzioni": [
+     "Standard (pre-approvata)",
+     "Normale (valutazione e approvazione)",
+     "Emergenza (approvazione accelerata, revisione successiva)"
+    ],
+    "giuste": [
+     "Emergenza (approvazione accelerata, revisione successiva)"
+    ],
+    "spiega": "Regola di blocco da applicare subito durante un attacco in corso: Emergenza (approvazione accelerata, revisione successiva)."
+   },
+   {
+    "h": "Disattivazione immediata dell’account di un fornitore risultato compromesso",
+    "tipo": "scelta",
+    "opzioni": [
+     "Standard (pre-approvata)",
+     "Normale (valutazione e approvazione)",
+     "Emergenza (approvazione accelerata, revisione successiva)"
+    ],
+    "giuste": [
+     "Emergenza (approvazione accelerata, revisione successiva)"
+    ],
+    "spiega": "Disattivazione immediata dell’account di un fornitore risultato compromesso: Emergenza (approvazione accelerata, revisione successiva)."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s010",
+  "layout": "cards",
+  "kicker": "Controllo continuo",
+  "titolo": "I 7 ambiti delle verifiche periodiche",
+  "intro": "Verificare significa confrontare lo stato reale dell'impianto con ciò che era stato deciso, autorizzato e documentato, per far emergere scostamenti che la sola carta non mostra.",
+  "cards": [
+   {
+    "h": "Account",
+    "d": "Identità e autorizzazioni coerenti"
+   },
+   {
+    "h": "Firewall",
+    "d": "Eccezioni rimosse, aperture minime"
+   },
+   {
+    "h": "Inventario",
+    "d": "Asset presenti e registrati"
+   },
+   {
+    "h": "Backup",
+    "d": "Prove di ripristino eseguite"
+   },
+   {
+    "h": "Patch",
+    "d": "Decisioni attuate o motivate"
+   },
+   {
+    "h": "Accessi remoti",
+    "d": "Sessioni registrate e archiviate"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s011",
+  "layout": "evidenza",
+  "kicker": "Controlli tipici",
+  "titolo": "Tre controlli che rivelano gli scostamenti",
+  "eyebrow": "",
+  "testo": "I confronti più utili sono quelli che mettono fianco a fianco ciò che risulta autorizzato e ciò che l'impianto mostra davvero: identità attive, regole di traffico e asset effettivamente presenti.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m06_s012",
+  "layout": "ciclo",
+  "kicker": "Evidenze operative",
+  "titolo": "Quattro verifiche oltre l'apparenza operativa",
+  "intro": "Alcuni controlli smascherano bene la normalità apparente: non basta che esistano backup, decisioni o accessi; serve vedere se funzionano davvero come previsto e con prove disponibili.",
+  "ciclo": false,
+  "centro": "Verifica periodica",
+  "nodi": [
+   {
+    "h": "Backup",
+    "d": "Prove di ripristino nei tempi"
+   },
+   {
+    "h": "Patch",
+    "d": "Decisione presa, azione eseguita"
+   },
+   {
+    "h": "Accessi remoti",
+    "d": "Sessioni registrate e archiviate"
+   },
+   {
+    "h": "Registro modifiche",
+    "d": "Approvazione e traccia verificabili"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s013",
+  "layout": "esercizio",
+  "kicker": "Esiti della verifica",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: verifica periodica",
+  "intro": "Stai conducendo la verifica periodica al Pastificio Matese. Seleziona solo le situazioni da registrare come non conformità.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Account di un ex dipendente ancora attivo sul server SCADA",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Regola del firewall «temporanea», che consente tutto il traffico tra due zone, mai rimossa",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Due switch installati sei mesi fa non presenti in inventario",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Ultima prova di ripristino eseguita tre anni fa, a fronte di una frequenza annuale stabilita",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Registro delle modifiche aggiornato, con le relative approvazioni",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "Credenziali predefinite sostituite su tutti i PLC",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "Sessioni remote dei fornitori registrate e archiviate",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s014",
+  "layout": "piramide",
+  "kicker": "Misurazione utile",
+  "titolo": "Tre condizioni di un indicatore utile",
+  "intro": "Un indicatore serve se aiuta a decidere e a dare priorità. Qui gli esempi chiave sono copertura delle versioni note e vulnerabilità valutate entro i tempi stabiliti.",
+  "livelli": [
+   {
+    "h": "Pochi",
+    "d": "Evitano dispersione e rumore"
+   },
+   {
+    "h": "Misurabili",
+    "d": "Rendono il confronto affidabile"
+   },
+   {
+    "h": "Osservati con regolarità",
+    "d": "Fanno vedere derive e tenuta"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s015",
+  "layout": "cards",
+  "kicker": "Accessi e ripristino",
+  "titolo": "Due indicatori dove il controllo si vede",
+  "intro": "Accessi e backup sono aree molto parlanti: quando questi indicatori peggiorano, si indeboliscono insieme tracciabilità delle azioni e capacità reale di recupero dopo un fermo.",
+  "cards": [
+   {
+    "h": "Account non nominativi attivi",
+    "d": "Eccezioni da conoscere e ridurre"
+   },
+   {
+    "h": "Prove di ripristino eseguite",
+    "d": "Affidabilità operativa, non solo copie"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s016",
+  "layout": "punti",
+  "kicker": "Maturità operativa",
+  "titolo": "Due segnali della maturità operativa",
+  "intro": "Guardati insieme, questi indicatori mostrano se l'organizzazione governa il cambiamento e se sa contenere un evento con prontezza, senza affidarsi solo a procedure teoriche.",
+  "punti": [
+   {
+    "h": "Modifiche senza approvazione",
+    "d": "Processo praticabile o aggirato"
+   },
+   {
+    "h": "Tempo rilevazione-contenimento",
+    "d": "Prontezza reale di risposta"
+   },
+   {
+    "h": "Leggi le cause",
+    "d": "Ruoli, criteri, reperibilità, coordinamento"
+   },
+   {
+    "h": "Non bastano le medie",
+    "d": "Contano anche i casi critici"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s017",
+  "layout": "flusso",
+  "kicker": "Riesame periodico",
+  "titolo": "Il riesame porta i numeri a decisione",
+  "intro": "Il riesame con la direzione ha valore quando trasforma andamento e scostamenti in scelte concrete: che cosa affrontare subito, con quali risorse e con quali livelli obiettivo aggiornati.",
+  "passi": [
+   {
+    "h": "Leggere l'andamento",
+    "d": "Trend, scostamenti, segnali ricorrenti"
+   },
+   {
+    "h": "Fissare priorità",
+    "d": "Che cosa erode i controlli di base"
+   },
+   {
+    "h": "Allocare risorse",
+    "d": "Tempo, competenze, budget, finestre operative"
+   },
+   {
+    "h": "Aggiornare gli obiettivi",
+    "d": "Se cambiano minacce e processo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s018",
+  "layout": "ciclo",
+  "kicker": "Fine vita degli asset",
+  "titolo": "Dismissione sicura: dentro e intorno all'asset",
+  "intro": "Un asset fuori servizio può lasciare credenziali, configurazioni e dipendenze ancora attive. Governare la dismissione protegge il valore informativo residuo e la coerenza dell'impianto che resta.",
+  "ciclo": false,
+  "centro": "Asset dismesso",
+  "nodi": [
+   {
+    "h": "Dentro",
+    "d": "Dati, configurazioni, certificati, password"
+   },
+   {
+    "h": "Intorno",
+    "d": "Account, regole, backup, allarmi"
+   },
+   {
+    "h": "Bonifica",
+    "d": "Rimuovere valore informativo residuo"
+   },
+   {
+    "h": "Allineamento",
+    "d": "Aggiornare inventario e schemi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s019",
+  "layout": "numeri",
+  "kicker": "Dismissione sicura",
+  "titolo": "Tre azioni per una dismissione sicura",
+  "intro": "Quando un asset esce dal servizio, la sicurezza si gioca su tre passaggi essenziali: svuotare davvero ciò che contiene, spegnere la sua identità nel sistema e rimuovere le aperture create attorno a lui.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Cancellazione sicura di dati, configurazioni e credenziali",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Revoca di account, certificati e accessi associati",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Rimozione di regole ed eccezioni non più necessarie",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s020",
+  "layout": "confronto",
+  "kicker": "Fine vita governata",
+  "titolo": "Fine vita: riallineare e pianificare",
+  "intro": "La dismissione non si chiude con l'uscita tecnica del componente: va ricostruita una rappresentazione fedele dell'impianto e va anticipata la sostituzione degli asset che stanno perdendo supporto.",
+  "a": {
+   "h": "Riallineare il quadro",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Aggiornare inventario, baseline e schemi"
+    },
+    {
+     "d": "Correggere i riferimenti di backup"
+    },
+    {
+     "d": "Evitare verifiche su una realtà sbagliata"
+    }
+   ]
+  },
+  "b": {
+   "h": "Pianificare la sostituzione",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Individuare asset vicini alla fine supporto"
+    },
+    {
+     "d": "Valutare criticità e dipendenze"
+    },
+    {
+     "d": "Preparare finestre sostenibili di intervento"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m06_s021",
+  "layout": "timeline",
+  "kicker": "Rischio nel ciclo di vita",
+  "titolo": "La fine vita cambia il tipo di rischio",
+  "intro": "Il rischio non sparisce quando un asset invecchia o viene ritirato: cambia posizione. Per questo la fine vita va letta come un tratto continuo del ciclo di sicurezza, non come un episodio isolato.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "In esercizio",
+    "d": "Proteggere l'asset e mantenerlo allineato"
+   },
+   {
+    "t": "02",
+    "h": "Vicino alla fine supporto",
+    "d": "Diminuisce il margine di manovra operativa"
+   },
+   {
+    "t": "03",
+    "h": "Fuori dall'impianto",
+    "d": "Evitare dati, accessi e confusione residua"
+   },
+   {
+    "t": "04",
+    "h": "Decisione esplicita",
+    "d": "Tenere, compensare, sostituire o ritirare"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s022",
+  "layout": "cards",
+  "kicker": "Priorità di sostituzione",
+  "titolo": "Le quattro dimensioni della priorità",
+  "intro": "La priorità non dipende solo dall'età del componente. Per capire dove intervenire prima servono quattro domande capaci di leggere impatto operativo, dipendenze, capacità di governo ed esposizione accumulata.",
+  "cards": [
+   {
+    "h": "Criticità operativa",
+    "d": "Se si ferma, che cosa si blocca davvero"
+   },
+   {
+    "h": "Dipendenza tecnica",
+    "d": "Quanti sistemi usano dati, servizi o collegamenti"
+   },
+   {
+    "h": "Governabilità",
+    "d": "Competenze, ricambi, copie affidabili, strumenti di diagnosi"
+   },
+   {
+    "h": "Esposizione",
+    "d": "Eccezioni e rinvii già accettati per mantenerlo vivo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s023",
+  "layout": "split",
+  "kicker": "Sostituzione non immediata",
+  "titolo": "Nel rinvio servono due discipline",
+  "lead": "Quando l'asset resta in esercizio nonostante la fine vita, il punto non è aspettare. Il punto è contenere il rischio nel frattempo e impedire che il rinvio si trasformi in abitudine permanente.",
+  "punti": [
+   {
+    "h": "Contenere l'esposizione",
+    "d": "Limitare flussi, accessi, backup e presidio operativo"
+   },
+   {
+    "h": "Governare il rinvio",
+    "d": "Responsabilità, motivazione e orizzonte temporale espliciti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s024",
+  "layout": "numeri",
+  "kicker": "Piano di dismissione",
+  "titolo": "I sette elementi del piano di dismissione",
+  "intro": "Un piano è credibile quando rende leggibili oggetto, responsabilità, sequenza e verifiche. Se resta generico, nei momenti di pressione i passaggi critici diventano i primi a essere saltati.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Oggetto, identificativi e relazioni",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Motivo dell'uscita",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Data o finestra prevista",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Ruoli e responsabilità",
+    "d": ""
+   },
+   {
+    "n": "5",
+    "h": "Piano di continuità",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s025",
+  "layout": "organigramma",
+  "kicker": "Pulizia del contenuto",
+  "titolo": "Che cosa può restare dentro un asset",
+  "intro": "La domanda decisiva non è se il dispositivo sia acceso o spento, ma quali informazioni conserva ancora. Prima che esca dal perimetro di controllo, quel contenuto deve perdere utilità e riusabilità.",
+  "radice": {
+   "h": "Prima verifica",
+   "d": "Che cosa contiene ancora"
+  },
+  "rami": [
+   {
+    "h": "Configurazioni",
+    "d": "Informazioni tecniche riutilizzabili",
+    "voci": [
+     "Rete e destinazioni",
+     "Parametri di processo",
+     "Connessioni memorizzate"
+    ]
+   },
+   {
+    "h": "Identità",
+    "d": "Accessi che possono restare validi",
+    "voci": [
+     "Utenti locali",
+     "Password salvate",
+     "Certificati"
+    ]
+   },
+   {
+    "h": "Dati e logica",
+    "d": "Conoscenza operativa incorporata",
+    "voci": [
+     "Storici e log",
+     "Logiche applicative",
+     "Dati di diagnostica"
+    ]
+   },
+   {
+    "h": "Destinazione successiva",
+    "d": "Anche fuori linea resta un rischio",
+    "voci": [
+     "Magazzino",
+     "Riparazione",
+     "Smaltimento",
+     "Laboratorio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s026",
+  "layout": "tabella",
+  "kicker": "Rischi residui",
+  "titolo": "Dopo la pulizia restano relazioni da chiudere",
+  "cols": [
+   "Area",
+   "Che cosa verificare",
+   "Esito atteso"
+  ],
+  "righe": [
+   [
+    "Identità",
+    "Account locali, servizi, certificati",
+    "Revocati o disattivati"
+   ],
+   [
+    "Regole di rete",
+    "Aperture, permessi, accessi remoti",
+    "Rimosse se non più necessarie"
+   ],
+   [
+    "Riferimenti residui",
+    "Monitoraggio, eccezioni, integrazioni",
+    "Riesaminati e riallineati"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s027",
+  "layout": "cards",
+  "kicker": "Riallineamento finale",
+  "titolo": "Quattro allineamenti per chiudere la dismissione",
+  "intro": "La dismissione si completa quando la rappresentazione ufficiale dell'impianto torna fedele al reale. Inventario, baseline, schemi e backup devono raccontare il nuovo assetto senza ambiguità residue.",
+  "cards": [
+   {
+    "h": "Inventario",
+    "d": "Togliere il vecchio, registrare il subentrato"
+   },
+   {
+    "h": "Baseline",
+    "d": "Aggiornare il riferimento per i confronti futuri"
+   },
+   {
+    "h": "Schemi",
+    "d": "Mostrare componenti e flussi realmente presenti"
+   },
+   {
+    "h": "Backup",
+    "d": "Includere il nuovo e chiarire le copie storiche"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s028",
+  "layout": "flusso",
+  "kicker": "Fine vita",
+  "titolo": "Custodia fisica senza zone grigie",
+  "intro": "Quando un asset esce dal reparto, il rischio non finisce: cambia mano, cambia luogo e può perdere responsabilità chiara. La custodia va governata fino al destino finale, non solo fino allo spegnimento.",
+  "passi": [
+   {
+    "h": "Identificare il dismesso",
+    "d": "Etichetta chiara appena lascia il servizio"
+   },
+   {
+    "h": "Separare dal materiale attivo",
+    "d": "Fuori da ricambi, laboratorio e apparati in uso"
+   },
+   {
+    "h": "Tracciare il percorso",
+    "d": "Custodia, passaggi e destinazione registrati"
+   },
+   {
+    "h": "Uscire già neutralizzato",
+    "d": "Pulizia logica e identità revocate prima del trasporto"
+   },
+   {
+    "h": "Trattenere con regole semplici",
+    "d": "Luogo, stato logico e responsabile sempre noti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s029",
+  "layout": "timeline",
+  "kicker": "Caso guidato",
+  "titolo": "Il caso Matese in cinque mosse",
+  "intro": "La vecchia stazione di supervisione non va tolta d'impulso: va prima riconosciuta come asset di fine vita, contenuta nel rischio e poi accompagnata in una dismissione completa.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Riconoscere il fine vita",
+    "d": "L'asset esce dal limbo operativo"
+   },
+   {
+    "t": "02",
+    "h": "Censire dipendenze",
+    "d": "Ricette, collegamenti, credenziali, inventario, backup"
+   },
+   {
+    "t": "03",
+    "h": "Contenere subito il rischio",
+    "d": "Limitare flussi, verificare account, rivedere il remoto"
+   },
+   {
+    "t": "04",
+    "h": "Pianificare ruoli e sostituzione",
+    "d": "Autorizzazioni, migrazione, aggiornamenti, custodia"
+   },
+   {
+    "t": "05",
+    "h": "Chiudere davvero il vecchio sistema",
+    "d": "Rimuovere residui e riallineare la rappresentazione"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s030",
+  "layout": "numeri",
+  "kicker": "Sintesi operativa",
+  "titolo": "Le sette regole pratiche di fine vita",
+  "intro": "La gestione della dismissione si può condensare in sette regole immediate. Servono a decidere per tempo, contenere il rischio durante il rinvio e chiudere senza lasciare residui tecnici o informativi.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Intercetta il fine vita prima del guasto",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Valuta criticità, dipendenze, governabilità, esposizione",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Tratta ogni rinvio come scelta temporanea",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Rimuovi dati, configurazioni e identità residue",
+    "d": ""
+   },
+   {
+    "n": "5",
+    "h": "Riesamina eccezioni e regole di rete",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s031",
+  "layout": "split",
+  "kicker": "Controllo finale",
+  "titolo": "Le quattro verifiche della dismissione completa",
+  "lead": "Un asset è davvero dismesso solo se non conserva valore, non mantiene identità attive e non lascia incoerenze nell'impianto. Per verificarlo, conviene chiudere sempre con quattro controlli espliciti.",
+  "punti": [
+   {
+    "h": "Contenuto inutilizzabile",
+    "d": "Dati, configurazioni e credenziali non più riusabili"
+   },
+   {
+    "h": "Identità revocate",
+    "d": "Account, servizi, certificati e accessi remoti chiusi"
+   },
+   {
+    "h": "Eccezioni riesaminate",
+    "d": "Regole nate per l'asset confermate o rimosse"
+   },
+   {
+    "h": "Rappresentazione allineata",
+    "d": "Inventario, baseline, schemi e backup aggiornati"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s032",
+  "layout": "confronto",
+  "kicker": "Maturità",
+  "titolo": "Maturità visibile, errori ricorrenti",
+  "intro": "La buona gestione della fine vita si riconosce da segnali concreti. Allo stesso modo, molti rischi nascono da errori ripetuti che sembrano piccoli, ma lasciano aperti residui tecnici e organizzativi.",
+  "a": {
+   "h": "Segnali di maturità",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Fine vita rilevata in anticipo"
+    },
+    {
+     "d": "Ruoli distinti lungo tutta la dismissione"
+    },
+    {
+     "d": "Allineamento rapido delle basi informative"
+    },
+    {
+     "d": "Bene ritirato custodito senza ambiguità"
+    }
+   ]
+  },
+  "b": {
+   "h": "Errori da evitare",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Credere neutro ciò che non produce più"
+    },
+    {
+     "d": "Rinviare la pulizia del contenuto interno"
+    },
+    {
+     "d": "Dimenticare account, certificati, accessi remoti"
+    },
+    {
+     "d": "Lasciare aperte regole non più necessarie"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m06_s033",
+  "layout": "ciclo",
+  "kicker": "Visione d'insieme",
+  "titolo": "I sei verbi dell'esercizio sicuro",
+  "intro": "Le attività efficaci non sono compiti isolati: formano un ciclo. Se uno dei sei verbi si indebolisce, anche gli altri perdono forza e l'esercizio diventa meno leggibile, meno protetto e meno governabile.",
+  "ciclo": true,
+  "centro": "Esercizio sicuro",
+  "nodi": [
+   {
+    "h": "Conoscere",
+    "d": "Inventario e baseline come riferimento"
+   },
+   {
+    "h": "Proteggere",
+    "d": "Controlli proporzionati al rischio"
+   },
+   {
+    "h": "Rilevare",
+    "d": "Registri, eventi e allarmi utili"
+   },
+   {
+    "h": "Rispondere",
+    "d": "Contenere e ripristinare con criterio"
+   },
+   {
+    "h": "Governare",
+    "d": "Modifiche e fine vita coerenti"
+   },
+   {
+    "h": "Migliorare",
+    "d": "Riesame continuo delle decisioni"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s034",
+  "layout": "tabella",
+  "kicker": "Da portare in azienda",
+  "titolo": "I sei risultati pratici da stabilizzare",
+  "cols": [
+   "Risultato stabile",
+   "Segnale minimo"
+  ],
+  "righe": [
+   [
+    "Inventario approvato",
+    "Aggiornato dalle modifiche rilevanti"
+   ],
+   [
+    "Patch valutate",
+    "Decisioni registrate e riesaminabili"
+   ],
+   [
+    "Accesso remoto governato",
+    "Autorizzato, tracciato, richiudibile"
+   ],
+   [
+    "Visibilità e risposta reali",
+    "Registri utili e piano provato"
+   ],
+   [
+    "Backup affidabili",
+    "Ripristino verificato verso stato utile"
+   ],
+   [
+    "Ciclo di vita controllato",
+    "Ingresso, variazione e uscita tracciati"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m06_s035",
+  "layout": "evidenza",
+  "kicker": "Metodo",
+  "titolo": "Le quattro domande della coerenza operativa",
+  "eyebrow": "",
+  "testo": "La logica comune del corso è la coerenza. Quando realtà tecnica, decisioni organizzative ed evidenze non coincidono, cresce il rischio. Per ragionare bene su casi e verifiche, basta seguire quattro domande.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m06_s036",
+  "layout": "esercizio",
+  "kicker": "Chiusura del corso",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Durante un attacco in corso serve subito una regola di blocco sul firewall di zona. Come si gestisce?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "Come modifica di emergenza: approvazione accelerata e revisione successiva",
+     "Come modifica standard, senza alcuna registrazione",
+     "Si attende la prossima riunione di approvazione",
+     "Si applica senza informare nessuno"
+    ],
+    "giuste": [
+     "Come modifica di emergenza: approvazione accelerata e revisione successiva"
+    ],
+    "spiega": "L’emergenza abbrevia il processo ma non lo cancella: la modifica va registrata e rivista a posteriori."
+   }
+  ]
+ }
+]

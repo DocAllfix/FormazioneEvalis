@@ -45,6 +45,8 @@ const COURSES: Record<string, string> = {
   fad23104: "94d4e97a-86e6-454f-937a-71c39cdf0d80",
   fadsa800002: "86d2b77d-ea74-4205-ae0b-0e400f9d5ed0",
   fadpdr192: "ea973f88-803a-48ea-b47a-5ba633b06216",
+  fadcyb01: "b4aa837a-399f-458e-973b-c225c37aa421",
+  fadcyb02: "07d2b1fa-e162-494c-af90-2a79c380c41e",
 };
 
 async function slidesOf(courseId: string) {

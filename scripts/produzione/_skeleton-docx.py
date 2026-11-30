@@ -609,6 +609,50 @@ CORSI = {
         "piede": "Conciliazione vita familiare-lavoro: la UNI/PdR 192:2026 — Evalis Academy",
         "file": "Evalis_Academy_PdR192-2026_FAD-PDR192-01_Approvazione.docx",
     },
+    "fadcyb01": {
+        "copertura": { 1: "Sistemi IACS e contesto OT", 2: "Struttura della serie e ruoli", 3: "Zone, condotti e livelli di sicurezza", 4: "Requisiti fondamentali e tecnici", 5: "Valutazione del rischio (parte 3-2)", 6: "Programma di sicurezza e quadro normativo" },
+        "tipo_documento": "normativa",
+        "titolo_corso": "CYBERSECURITY INDUSTRIALE SECONDO LA IEC 62443 – FONDAMENTI",
+        "titolo_doc": "PROPOSTA DIDATTICA — CORSO FAD-CYB-01",
+        "presentazione": "Il presente documento raccoglie la struttura didattica del corso FAD-CYB-01 sulla sicurezza informatica dei sistemi di automazione e controllo industriale secondo la serie IEC 62443. Il corso nasce dal materiale didattico già redatto (sei moduli con domande di controllo, esercitazioni e il caso di studio Pastificio Matese) e ne conserva ordine, regole ed esempi. Ogni slide è narrata dal relatore avatar, con lo stesso standard di voce, impaginazione e verifica dei corsi già in catalogo; le esercitazioni diventano esercizi guidati narrati e, sullo schermo, prove interattive.",
+        "titolo_sintesi": "Cybersecurity industriale secondo la IEC 62443 – Fondamenti",
+        "ore": 20,
+        "verifiche": "Ogni modulo è una lezione della piattaforma e si chiude con un checkpoint di verifica (quiz con domande "
+            "estratte da banca dati, non conteggiato nel monte ore), costruito sulle domande di controllo e sui test di fine modulo del "
+            "materiale didattico. Il corso si chiude con l'esame finale: 20 domande estratte dalla banca dei test del materiale, soglia del 75%.",
+        "obiettivi": ["Distinguere i sistemi IACS e le priorità dell'OT rispetto all'IT", 'Orientarsi nella serie IEC 62443 e nei ruoli di asset owner, integratore e fornitore', 'Applicare difesa in profondità, zone, condotti e livelli di sicurezza', 'Leggere i sette requisiti fondamentali, svolgere la valutazione del rischio e impostare il programma di sicurezza'],
+        "dettagli": [
+            "Destinatari: responsabili di impianto e manutenzione, responsabili IT e OT, integratori, fornitori di automazione, consulenti",
+            "Checkpoint: uno per modulo, bloccante, cinque domande estratte da una banca, soglia 80%",
+            "Esame finale: 20 domande estratte dalla banca, soglia 75%",
+            "Certificato: certificato provvisorio al superamento dell'esame finale, poi certificato accreditato dell'ente",
+            "Modalità: FAD asincrona con relatore avatar su ogni slide · Prezzo: 300 €, IVA esclusa",
+        ],
+        "piede": "Cybersecurity industriale secondo la IEC 62443 – Fondamenti — Evalis Academy",
+        "file": "Evalis_Academy_FAD-CYB-01_IEC62443_Approvazione.docx",
+    },
+    "fadcyb02": {
+        "copertura": { 1: "Ruoli, inventario, baseline", 2: "Patch e vulnerabilità", 3: "Hardening, account, accesso remoto", 4: "Monitoraggio e rilevamento", 5: "Incidenti, backup e ripristino", 6: "Modifiche, verifiche e miglioramento" },
+        "tipo_documento": "normativa",
+        "titolo_corso": "CYBERSECURITY INDUSTRIALE SECONDO LA IEC 62443 – ESERCIZIO E MANUTENZIONE DELLA SICUREZZA OT",
+        "titolo_doc": "PROPOSTA DIDATTICA — CORSO FAD-CYB-02",
+        "presentazione": "Il presente documento raccoglie la struttura didattica del corso FAD-CYB-02 sull'esercizio e la manutenzione della sicurezza OT secondo la serie IEC 62443 (prerequisito: FAD-CYB-01). Il corso nasce dal materiale didattico già redatto (sei moduli con domande di controllo, esercitazioni e il caso di studio Pastificio Matese) e ne conserva ordine, regole ed esempi. Ogni slide è narrata dal relatore avatar, con lo stesso standard di voce, impaginazione e verifica dei corsi già in catalogo; le esercitazioni diventano esercizi guidati narrati e, sullo schermo, prove interattive.",
+        "titolo_sintesi": "Cybersecurity industriale secondo la IEC 62443 – Esercizio e manutenzione della sicurezza OT",
+        "ore": 16,
+        "verifiche": "Ogni modulo è una lezione della piattaforma e si chiude con un checkpoint di verifica (quiz con domande "
+            "estratte da banca dati, non conteggiato nel monte ore), costruito sulle domande di controllo e sui test di fine modulo del "
+            "materiale didattico. Il corso si chiude con l'esame finale: 15 domande estratte dalla banca dei test del materiale, soglia del 75%.",
+        "obiettivi": ['Organizzare ruoli, inventario e baseline della sicurezza in esercizio', 'Gestire patch, vulnerabilità, hardening, account e accessi remoti', "Monitorare l'impianto, rilevare gli eventi e gestire gli incidenti con backup e ripristino", 'Governare le modifiche, le verifiche periodiche e il miglioramento'],
+        "dettagli": [
+            "Destinatari: chi ha seguito FAD-CYB-01: responsabili di impianto, manutenzione, IT e OT, integratori e fornitori di servizi",
+            "Checkpoint: uno per modulo, bloccante, cinque domande estratte da una banca, soglia 80%",
+            "Esame finale: 15 domande estratte dalla banca, soglia 75%",
+            "Certificato: certificato provvisorio al superamento dell'esame finale, poi certificato accreditato dell'ente",
+            "Modalità: FAD asincrona con relatore avatar su ogni slide · Prezzo: 300 €, IVA esclusa",
+        ],
+        "piede": "Cybersecurity industriale secondo la IEC 62443 – Esercizio e manutenzione della sicurezza OT — Evalis Academy",
+        "file": "Evalis_Academy_FAD-CYB-02_IEC62443_Approvazione.docx",
+    },
 }
 if corso not in CORSI:
     sys.exit(f"{corso}: testi del corso mancanti in CORSI (copertura, presentazione, obiettivi...)")

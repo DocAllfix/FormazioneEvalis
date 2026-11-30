@@ -1,0 +1,924 @@
+{
+  "parametri": {
+    "ore": 16,
+    "test": "soglia 0.75",
+    "esame": "15 estratte, soglia 0.75"
+  },
+  "checkpoint": [
+    {
+      "modulo": "m01",
+      "fonte": "step",
+      "dopoSlide": 6,
+      "domanda": "Perché in un impianto si preferisce la rilevazione passiva per costruire l’inventario?",
+      "opzioni": [
+        "Perché le scansioni attive possono disturbare o bloccare i dispositivi più datati",
+        "Perché è l’unico metodo ammesso dalla norma",
+        "Perché non richiede alcun accesso alla rete",
+        "Perché rileva anche gli asset spenti"
+      ],
+      "corretta": 0,
+      "spiegazione": "La rilevazione passiva osserva il traffico senza interrogare i dispositivi: è meno completa, ma non interferisce con il processo."
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Perché il livello di sicurezza raggiunto tende a ridursi nel tempo?",
+      "opzioni": [
+        "Per nuove vulnerabilità, modifiche non governate ed eccezioni mai rimosse",
+        "Perché i componenti perdono capacità di calcolo",
+        "Perché la norma viene aggiornata ogni anno",
+        "Perché gli operatori cambiano turno"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Chi deve concordare il momento di un intervento di sicurezza in impianto?",
+      "opzioni": [
+        "La produzione, insieme a chi esegue l’intervento",
+        "Solo il fornitore del componente",
+        "Solo la funzione IT",
+        "Nessuno: gli interventi di sicurezza sono sempre urgenti"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Che cos’è la baseline di configurazione?",
+      "opzioni": [
+        "La configurazione approvata di riferimento del sistema",
+        "L’elenco dei fornitori qualificati",
+        "Il livello minimo di sicurezza previsto dalla norma",
+        "Il primo backup eseguito dopo l’installazione"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Quale dato non può mancare nell’inventario di un asset?",
+      "opzioni": [
+        "La versione di firmware o software installata",
+        "Il prezzo di acquisto",
+        "Il nome dell’operatore di turno",
+        "Il colore del quadro elettrico"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m01",
+      "domanda": "In quale zona del caso di studio si trova il jump host per l’accesso remoto?",
+      "opzioni": [
+        "Nella DMZ industriale",
+        "Nella zona di controllo linea",
+        "Nella zona safety",
+        "Nella zona enterprise"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Come si mantiene aggiornato l’inventario?",
+      "opzioni": [
+        "Collegandolo alla gestione delle modifiche",
+        "Rifacendolo da zero ogni cinque anni",
+        "Affidandolo solo alla memoria dei manutentori",
+        "Aggiornandolo solo dopo un incidente"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "fonte": "step",
+      "dopoSlide": 5,
+      "domanda": "Su una HMI con sistema operativo fuori supporto viene pubblicata una vulnerabilità grave, senza patch. Qual è la decisione corretta?",
+      "opzioni": [
+        "Adottare misure compensative e aumentare il monitoraggio, pianificando la sostituzione",
+        "Ignorare la vulnerabilità perché non esiste una patch",
+        "Spegnere subito la HMI senza consultare la produzione",
+        "Installare una patch destinata a un altro sistema operativo"
+      ],
+      "corretta": 0,
+      "spiegazione": "Quando la patch non esiste si riduce il rischio a livello di sistema e si pianifica l’uscita dall’obsolescenza."
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale parte della serie IEC 62443 è la guida per la gestione delle patch?",
+      "opzioni": [
+        "La parte 2-3",
+        "La parte 4-1",
+        "La parte 3-2",
+        "La parte 1-1"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Perché una patch va validata prima dell’installazione su un sistema di controllo?",
+      "opzioni": [
+        "Perché può alterare compatibilità e tempi di risposta del sistema",
+        "Perché le patch sono sempre dannose",
+        "Perché lo richiede il produttore del sistema operativo",
+        "Perché la validazione sostituisce il backup"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale fattore può alzare la priorità di una vulnerabilità di gravità media?",
+      "opzioni": [
+        "L’asset è esposto verso reti esterne e ci sono attacchi in corso",
+        "L’asset è stato acquistato di recente",
+        "La vulnerabilità ha un nome noto",
+        "Il bollettino è stato pubblicato di venerdì"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Che cosa si fa quando un bollettino riguarda un prodotto non presente in inventario?",
+      "opzioni": [
+        "Si documenta la non applicabilità",
+        "Si installa comunque la patch per precauzione",
+        "Si ferma l’impianto",
+        "Si chiede al fornitore di rimuovere il bollettino"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale attività precede sempre l’installazione di una patch?",
+      "opzioni": [
+        "Il backup, con un piano di ritorno alla situazione precedente",
+        "La cancellazione dei registri di evento",
+        "La disattivazione del firewall di zona",
+        "La modifica delle password degli operatori"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale tra queste è una misura compensativa?",
+      "opzioni": [
+        "Restringere le regole del firewall di zona verso l’asset vulnerabile",
+        "Rimuovere l’asset dall’inventario",
+        "Rinviare la valutazione al prossimo anno",
+        "Aumentare i permessi degli utenti"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "fonte": "step",
+      "dopoSlide": 5,
+      "domanda": "Il costruttore della linea chiede di lasciare sempre attivo il proprio accesso remoto «per intervenire più in fretta». Che cosa si risponde?",
+      "opzioni": [
+        "L’accesso si attiva su richiesta approvata, per l’asset e il tempo necessari, e si chiude a fine intervento",
+        "Va bene, purché la password sia lunga",
+        "Va bene, purché il collegamento avvenga di notte",
+        "L’accesso remoto è vietato in ogni caso"
+      ],
+      "corretta": 0,
+      "spiegazione": "L’accesso remoto non si vieta: si governa, con attivazione su richiesta, limiti di tempo e di perimetro."
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa significa hardening?",
+      "opzioni": [
+        "Lasciare attivo solo ciò che serve, riducendo la superficie di attacco",
+        "Installare il maggior numero possibile di strumenti di sicurezza",
+        "Aumentare la potenza di calcolo dei dispositivi",
+        "Cifrare tutti i dati di processo"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Perché le credenziali predefinite vanno sempre sostituite?",
+      "opzioni": [
+        "Perché sono pubbliche e note a chiunque consulti la documentazione",
+        "Perché scadono dopo trenta giorni",
+        "Perché rallentano il dispositivo",
+        "Perché non funzionano con le reti industriali"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Perché la lista di applicazioni ammesse è adatta a HMI e server di impianto?",
+      "opzioni": [
+        "Perché questi sistemi cambiano poco e i programmi necessari sono noti",
+        "Perché elimina la necessità di backup",
+        "Perché sostituisce la segmentazione di rete",
+        "Perché non richiede alcuna configurazione"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa richiede una corretta gestione degli account dei fornitori?",
+      "opzioni": [
+        "Credenziali personali, a tempo, disattivate fuori dagli interventi",
+        "Un account unico per tutto il personale del fornitore",
+        "La stessa password degli operatori interni",
+        "Nessun controllo, se esiste un contratto"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Da dove deve passare l’accesso remoto di un fornitore nel caso di studio?",
+      "opzioni": [
+        "Dal jump host nella DMZ industriale",
+        "Da un router installato nel quadro della linea",
+        "Direttamente dal PLC",
+        "Dalla rete senza fili degli uffici"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa si fa con una deroga a una regola di hardening?",
+      "opzioni": [
+        "Si approva, si motiva e le si assegna una scadenza",
+        "Si applica senza registrarla",
+        "Si estende automaticamente a tutti gli asset",
+        "Si comunica solo al fornitore"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "fonte": "step",
+      "dopoSlide": 5,
+      "domanda": "Perché in impianto si preferisce un rilevamento passivo a un blocco automatico del traffico?",
+      "opzioni": [
+        "Perché un blocco automatico può fermare un comando legittimo e causare un fermo",
+        "Perché il rilevamento passivo impedisce ogni attacco",
+        "Perché il blocco automatico non è previsto dai firewall",
+        "Perché i protocolli industriali sono sempre cifrati"
+      ],
+      "corretta": 0,
+      "spiegazione": "In OT la disponibilità viene prima: si rileva, si valuta con la produzione e poi si interviene."
+    },
+    {
+      "modulo": "m04",
+      "domanda": "A quale requisito fondamentale della norma risponde il monitoraggio?",
+      "opzioni": [
+        "Risposta tempestiva agli eventi",
+        "Riservatezza dei dati",
+        "Identificazione e autenticazione",
+        "Controllo d’uso"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Perché gli orologi degli asset devono essere sincronizzati?",
+      "opzioni": [
+        "Per poter correlare gli eventi registrati da fonti diverse",
+        "Per aumentare la velocità della rete",
+        "Per ridurre il consumo di energia",
+        "Per rispettare i turni di lavoro"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Quale evento registrato da un PLC merita sempre attenzione?",
+      "opzioni": [
+        "Il caricamento di nuova logica senza una modifica autorizzata",
+        "La lettura di un valore da parte dello SCADA",
+        "Il normale ciclo di scansione",
+        "L’accensione a inizio settimana"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Perché il rilevamento basato su anomalie funziona bene in impianto?",
+      "opzioni": [
+        "Perché il traffico è ripetitivo e ciò che esce dalla baseline spicca",
+        "Perché non richiede di conoscere la rete",
+        "Perché sostituisce l’inventario",
+        "Perché blocca automaticamente ogni comando"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Che priorità ha un dispositivo sconosciuto comparso nella zona di controllo?",
+      "opzioni": [
+        "Alta",
+        "Media",
+        "Bassa",
+        "Nessuna: si registra soltanto"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Che cosa rende utile un registro di evento durante un’indagine?",
+      "opzioni": [
+        "Essere protetto da modifiche e conservato per il tempo stabilito",
+        "Essere cancellato ogni giorno",
+        "Essere accessibile in scrittura a tutti gli utenti",
+        "Contenere solo gli eventi andati a buon fine"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "fonte": "step",
+      "dopoSlide": 6,
+      "scenario": "Sono le 03:50. Sulla HMI della linea 1 compare una richiesta di riscatto. La linea è in marcia e i PLC funzionano regolarmente.",
+      "domanda": "Qual è la prima azione corretta?",
+      "opzioni": [
+        "Isolare la zona colpita al condotto e, con la produzione, portare la linea in stato sicuro secondo le procedure di esercizio",
+        "Togliere subito alimentazione a tutti i PLC dello stabilimento",
+        "Reinstallare immediatamente la HMI per riprendere la produzione",
+        "Pagare il riscatto per recuperare la HMI il prima possibile"
+      ],
+      "corretta": 0,
+      "spiegazione": "Contenere senza creare pericoli, mantenere il controllo locale, preservare le evidenze: poi si passa a eliminazione e ripristino."
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Quando si definisce chi può decidere di fermare una linea durante un incidente?",
+      "opzioni": [
+        "Prima, nel piano di risposta",
+        "Durante l’incidente, in base a chi è presente",
+        "Dopo l’incidente, nell’analisi finale",
+        "Non serve definirlo"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Qual è il criterio che viene prima di ogni altro nel contenimento in impianto?",
+      "opzioni": [
+        "La sicurezza delle persone",
+        "La rapidità di ripresa della produzione",
+        "La conservazione dei dati di produzione",
+        "La riduzione dei costi di intervento"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Perché non si reinstalla subito un sistema compromesso?",
+      "opzioni": [
+        "Perché si perderebbero le evidenze necessarie a capire causa ed estensione",
+        "Perché la reinstallazione è vietata dalla norma",
+        "Perché i sistemi compromessi si riparano da soli",
+        "Perché serve l’autorizzazione del fornitore del sistema operativo"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Che cosa rende affidabile un backup?",
+      "opzioni": [
+        "Una prova di ripristino periodica con esito registrato",
+        "Il messaggio «completato» del programma di backup",
+        "La conservazione sullo stesso server",
+        "L’uso delle credenziali di amministrazione quotidiane"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Che cosa indica il punto di ripristino?",
+      "opzioni": [
+        "Quanta produzione o quanti dati si accetta di perdere",
+        "Entro quanto tempo la linea deve ripartire",
+        "Il luogo in cui sono conservate le copie",
+        "Il numero di copie disponibili"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Che cosa si fa prima di ricollegare un sistema ripristinato?",
+      "opzioni": [
+        "Si riapplicano hardening e patch e si cambiano le credenziali esposte",
+        "Si disattiva il monitoraggio per evitare falsi allarmi",
+        "Si riaprono tutti i condotti insieme",
+        "Si cancellano i registri dell’incidente"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "fonte": "step",
+      "dopoSlide": 6,
+      "domanda": "Durante un attacco in corso serve subito una regola di blocco sul firewall di zona. Come si gestisce?",
+      "opzioni": [
+        "Come modifica di emergenza: approvazione accelerata e revisione successiva",
+        "Come modifica standard, senza alcuna registrazione",
+        "Si attende la prossima riunione di approvazione",
+        "Si applica senza informare nessuno"
+      ],
+      "corretta": 0,
+      "spiegazione": "L’emergenza abbrevia il processo ma non lo cancella: la modifica va registrata e rivista a posteriori."
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Che cosa tiene allineati impianto reale, inventario, baseline e backup?",
+      "opzioni": [
+        "La gestione delle modifiche",
+        "Il rinnovo dei contratti con i fornitori",
+        "La sostituzione periodica dei PLC",
+        "La formazione degli operatori"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale domanda fa parte della valutazione di impatto di una modifica?",
+      "opzioni": [
+        "La modifica cambia zone, condotti o flussi ammessi?",
+        "La modifica è stata richiesta da un dirigente?",
+        "La modifica è gratuita?",
+        "La modifica è stata già eseguita altrove?"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale richiesta è una modifica normale?",
+      "opzioni": [
+        "Una nuova regola del firewall tra due zone",
+        "L’aggiornamento periodico delle firme antimalware secondo procedura",
+        "La sostituzione con ricambio identico secondo procedura approvata",
+        "Una regola di blocco urgente durante un attacco"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Che cosa richiede una non conformità rilevata in verifica?",
+      "opzioni": [
+        "Un’azione correttiva con responsabile e scadenza",
+        "Solo un’annotazione sul verbale",
+        "La sospensione immediata della produzione",
+        "La sostituzione del responsabile della sicurezza"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale indicatore descrive l’affidabilità dei backup?",
+      "opzioni": [
+        "Prove di ripristino eseguite rispetto a quelle pianificate",
+        "Numero di copie salvate sullo stesso server",
+        "Dimensione complessiva dei file di backup",
+        "Numero di utenti con accesso al sistema di backup"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Che cosa si fa alla dismissione di un asset?",
+      "opzioni": [
+        "Si cancellano in modo sicuro dati e credenziali e si aggiornano inventario e regole",
+        "Lo si conserva collegato alla rete per ogni evenienza",
+        "Si lasciano attivi i suoi account per uso futuro",
+        "Lo si cede senza alcuna verifica"
+      ],
+      "corretta": 0,
+      "fonte": "test"
+    }
+  ],
+  "esame": [
+    {
+      "modulo": "m01",
+      "domanda": "Perché il livello di sicurezza raggiunto tende a ridursi nel tempo?",
+      "opzioni": [
+        "Per nuove vulnerabilità, modifiche non governate ed eccezioni mai rimosse",
+        "Perché i componenti perdono capacità di calcolo",
+        "Perché la norma viene aggiornata ogni anno",
+        "Perché gli operatori cambiano turno"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Chi deve concordare il momento di un intervento di sicurezza in impianto?",
+      "opzioni": [
+        "La produzione, insieme a chi esegue l’intervento",
+        "Solo il fornitore del componente",
+        "Solo la funzione IT",
+        "Nessuno: gli interventi di sicurezza sono sempre urgenti"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Che cos’è la baseline di configurazione?",
+      "opzioni": [
+        "La configurazione approvata di riferimento del sistema",
+        "L’elenco dei fornitori qualificati",
+        "Il livello minimo di sicurezza previsto dalla norma",
+        "Il primo backup eseguito dopo l’installazione"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Quale dato non può mancare nell’inventario di un asset?",
+      "opzioni": [
+        "La versione di firmware o software installata",
+        "Il prezzo di acquisto",
+        "Il nome dell’operatore di turno",
+        "Il colore del quadro elettrico"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m01",
+      "domanda": "In quale zona del caso di studio si trova il jump host per l’accesso remoto?",
+      "opzioni": [
+        "Nella DMZ industriale",
+        "Nella zona di controllo linea",
+        "Nella zona safety",
+        "Nella zona enterprise"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m01",
+      "domanda": "Come si mantiene aggiornato l’inventario?",
+      "opzioni": [
+        "Collegandolo alla gestione delle modifiche",
+        "Rifacendolo da zero ogni cinque anni",
+        "Affidandolo solo alla memoria dei manutentori",
+        "Aggiornandolo solo dopo un incidente"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale parte della serie IEC 62443 è la guida per la gestione delle patch?",
+      "opzioni": [
+        "La parte 2-3",
+        "La parte 4-1",
+        "La parte 3-2",
+        "La parte 1-1"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Perché una patch va validata prima dell’installazione su un sistema di controllo?",
+      "opzioni": [
+        "Perché può alterare compatibilità e tempi di risposta del sistema",
+        "Perché le patch sono sempre dannose",
+        "Perché lo richiede il produttore del sistema operativo",
+        "Perché la validazione sostituisce il backup"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale fattore può alzare la priorità di una vulnerabilità di gravità media?",
+      "opzioni": [
+        "L’asset è esposto verso reti esterne e ci sono attacchi in corso",
+        "L’asset è stato acquistato di recente",
+        "La vulnerabilità ha un nome noto",
+        "Il bollettino è stato pubblicato di venerdì"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Che cosa si fa quando un bollettino riguarda un prodotto non presente in inventario?",
+      "opzioni": [
+        "Si documenta la non applicabilità",
+        "Si installa comunque la patch per precauzione",
+        "Si ferma l’impianto",
+        "Si chiede al fornitore di rimuovere il bollettino"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale attività precede sempre l’installazione di una patch?",
+      "opzioni": [
+        "Il backup, con un piano di ritorno alla situazione precedente",
+        "La cancellazione dei registri di evento",
+        "La disattivazione del firewall di zona",
+        "La modifica delle password degli operatori"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m02",
+      "domanda": "Quale tra queste è una misura compensativa?",
+      "opzioni": [
+        "Restringere le regole del firewall di zona verso l’asset vulnerabile",
+        "Rimuovere l’asset dall’inventario",
+        "Rinviare la valutazione al prossimo anno",
+        "Aumentare i permessi degli utenti"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa significa hardening?",
+      "opzioni": [
+        "Lasciare attivo solo ciò che serve, riducendo la superficie di attacco",
+        "Installare il maggior numero possibile di strumenti di sicurezza",
+        "Aumentare la potenza di calcolo dei dispositivi",
+        "Cifrare tutti i dati di processo"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Perché le credenziali predefinite vanno sempre sostituite?",
+      "opzioni": [
+        "Perché sono pubbliche e note a chiunque consulti la documentazione",
+        "Perché scadono dopo trenta giorni",
+        "Perché rallentano il dispositivo",
+        "Perché non funzionano con le reti industriali"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Perché la lista di applicazioni ammesse è adatta a HMI e server di impianto?",
+      "opzioni": [
+        "Perché questi sistemi cambiano poco e i programmi necessari sono noti",
+        "Perché elimina la necessità di backup",
+        "Perché sostituisce la segmentazione di rete",
+        "Perché non richiede alcuna configurazione"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa richiede una corretta gestione degli account dei fornitori?",
+      "opzioni": [
+        "Credenziali personali, a tempo, disattivate fuori dagli interventi",
+        "Un account unico per tutto il personale del fornitore",
+        "La stessa password degli operatori interni",
+        "Nessun controllo, se esiste un contratto"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Da dove deve passare l’accesso remoto di un fornitore nel caso di studio?",
+      "opzioni": [
+        "Dal jump host nella DMZ industriale",
+        "Da un router installato nel quadro della linea",
+        "Direttamente dal PLC",
+        "Dalla rete senza fili degli uffici"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m03",
+      "domanda": "Che cosa si fa con una deroga a una regola di hardening?",
+      "opzioni": [
+        "Si approva, si motiva e le si assegna una scadenza",
+        "Si applica senza registrarla",
+        "Si estende automaticamente a tutti gli asset",
+        "Si comunica solo al fornitore"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "A quale requisito fondamentale della norma risponde il monitoraggio?",
+      "opzioni": [
+        "Risposta tempestiva agli eventi",
+        "Riservatezza dei dati",
+        "Identificazione e autenticazione",
+        "Controllo d’uso"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Perché gli orologi degli asset devono essere sincronizzati?",
+      "opzioni": [
+        "Per poter correlare gli eventi registrati da fonti diverse",
+        "Per aumentare la velocità della rete",
+        "Per ridurre il consumo di energia",
+        "Per rispettare i turni di lavoro"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Quale evento registrato da un PLC merita sempre attenzione?",
+      "opzioni": [
+        "Il caricamento di nuova logica senza una modifica autorizzata",
+        "La lettura di un valore da parte dello SCADA",
+        "Il normale ciclo di scansione",
+        "L’accensione a inizio settimana"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Perché il rilevamento basato su anomalie funziona bene in impianto?",
+      "opzioni": [
+        "Perché il traffico è ripetitivo e ciò che esce dalla baseline spicca",
+        "Perché non richiede di conoscere la rete",
+        "Perché sostituisce l’inventario",
+        "Perché blocca automaticamente ogni comando"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Che priorità ha un dispositivo sconosciuto comparso nella zona di controllo?",
+      "opzioni": [
+        "Alta",
+        "Media",
+        "Bassa",
+        "Nessuna: si registra soltanto"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m04",
+      "domanda": "Che cosa rende utile un registro di evento durante un’indagine?",
+      "opzioni": [
+        "Essere protetto da modifiche e conservato per il tempo stabilito",
+        "Essere cancellato ogni giorno",
+        "Essere accessibile in scrittura a tutti gli utenti",
+        "Contenere solo gli eventi andati a buon fine"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Quando si definisce chi può decidere di fermare una linea durante un incidente?",
+      "opzioni": [
+        "Prima, nel piano di risposta",
+        "Durante l’incidente, in base a chi è presente",
+        "Dopo l’incidente, nell’analisi finale",
+        "Non serve definirlo"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Qual è il criterio che viene prima di ogni altro nel contenimento in impianto?",
+      "opzioni": [
+        "La sicurezza delle persone",
+        "La rapidità di ripresa della produzione",
+        "La conservazione dei dati di produzione",
+        "La riduzione dei costi di intervento"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Perché non si reinstalla subito un sistema compromesso?",
+      "opzioni": [
+        "Perché si perderebbero le evidenze necessarie a capire causa ed estensione",
+        "Perché la reinstallazione è vietata dalla norma",
+        "Perché i sistemi compromessi si riparano da soli",
+        "Perché serve l’autorizzazione del fornitore del sistema operativo"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Che cosa rende affidabile un backup?",
+      "opzioni": [
+        "Una prova di ripristino periodica con esito registrato",
+        "Il messaggio «completato» del programma di backup",
+        "La conservazione sullo stesso server",
+        "L’uso delle credenziali di amministrazione quotidiane"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Che cosa indica il punto di ripristino?",
+      "opzioni": [
+        "Quanta produzione o quanti dati si accetta di perdere",
+        "Entro quanto tempo la linea deve ripartire",
+        "Il luogo in cui sono conservate le copie",
+        "Il numero di copie disponibili"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m05",
+      "domanda": "Che cosa si fa prima di ricollegare un sistema ripristinato?",
+      "opzioni": [
+        "Si riapplicano hardening e patch e si cambiano le credenziali esposte",
+        "Si disattiva il monitoraggio per evitare falsi allarmi",
+        "Si riaprono tutti i condotti insieme",
+        "Si cancellano i registri dell’incidente"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Che cosa tiene allineati impianto reale, inventario, baseline e backup?",
+      "opzioni": [
+        "La gestione delle modifiche",
+        "Il rinnovo dei contratti con i fornitori",
+        "La sostituzione periodica dei PLC",
+        "La formazione degli operatori"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale domanda fa parte della valutazione di impatto di una modifica?",
+      "opzioni": [
+        "La modifica cambia zone, condotti o flussi ammessi?",
+        "La modifica è stata richiesta da un dirigente?",
+        "La modifica è gratuita?",
+        "La modifica è stata già eseguita altrove?"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale richiesta è una modifica normale?",
+      "opzioni": [
+        "Una nuova regola del firewall tra due zone",
+        "L’aggiornamento periodico delle firme antimalware secondo procedura",
+        "La sostituzione con ricambio identico secondo procedura approvata",
+        "Una regola di blocco urgente durante un attacco"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Che cosa richiede una non conformità rilevata in verifica?",
+      "opzioni": [
+        "Un’azione correttiva con responsabile e scadenza",
+        "Solo un’annotazione sul verbale",
+        "La sospensione immediata della produzione",
+        "La sostituzione del responsabile della sicurezza"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Quale indicatore descrive l’affidabilità dei backup?",
+      "opzioni": [
+        "Prove di ripristino eseguite rispetto a quelle pianificate",
+        "Numero di copie salvate sullo stesso server",
+        "Dimensione complessiva dei file di backup",
+        "Numero di utenti con accesso al sistema di backup"
+      ],
+      "corretta": 0
+    },
+    {
+      "modulo": "m06",
+      "domanda": "Che cosa si fa alla dismissione di un asset?",
+      "opzioni": [
+        "Si cancellano in modo sicuro dati e credenziali e si aggiornano inventario e regole",
+        "Lo si conserva collegato alla rete per ogni evenienza",
+        "Si lasciano attivi i suoi account per uso futuro",
+        "Lo si cede senza alcuna verifica"
+      ],
+      "corretta": 0
+    }
+  ]
+}

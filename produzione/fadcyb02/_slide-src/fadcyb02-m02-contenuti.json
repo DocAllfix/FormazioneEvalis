@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "fadcyb02_m02_s001",
+  "layout": "apertura",
+  "kicker": "Modulo 2",
+  "titolo": "La mappa della gestione patch OT",
+  "corsoLabel": "IEC 62443 · Esercizio e manutenzione OT",
+  "eyebrow": "Modulo 2",
+  "sottotitolo": "In OT aggiornare non significa correre subito: significa decidere con metodo, bilanciando vulnerabilità, continuità del processo, sicurezza operativa e finestre reali di intervento.",
+  "agenda": [
+   "Perché OT è diversa",
+   "Decisione, non automatismo",
+   "Dal bollettino al metodo",
+   "Contesto reale dell'asset",
+   "Due obiettivi da bilanciare"
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s002",
+  "layout": "cards",
+  "kicker": "Impatto operativo",
+  "titolo": "Quando il riavvio diventa rischio operativo",
+  "intro": "In OT il problema non è solo il riavvio: conta quando accade, quali funzioni interrompe e se modifica tempi, driver o comunicazioni che reggono il processo.",
+  "cards": [
+   {
+    "h": "Fermo nel momento sbagliato",
+    "d": "Anche pochi minuti pesano sul processo"
+   },
+   {
+    "h": "Visibilità persa in fase critica",
+    "d": "HMI indisponibile proprio quando serve"
+   },
+   {
+    "h": "Compatibilità che cambia",
+    "d": "Librerie, driver, servizi alterano comportamenti"
+   },
+   {
+    "h": "Prestazioni solo apparentemente minime",
+    "d": "Pochi secondi complicano diagnosi e risposta"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s003",
+  "layout": "evidenza",
+  "kicker": "Fornitore e ciclo di vita",
+  "titolo": "Validazione e obsolescenza cambiano la scelta",
+  "eyebrow": "",
+  "testo": "In molti sistemi OT una patch disponibile non è ancora applicabile: contano compatibilità confermata dal fornitore, combinazioni precise di versione e, nei casi peggiori, asset ormai fuori supporto.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m02_s004",
+  "layout": "confronto",
+  "kicker": "Mentalità decisionale",
+  "titolo": "Fretta improduttiva e metodo maturo",
+  "intro": "In OT non basta leggere grave o critica: la priorità nasce dall'incrocio tra esposizione, impatto dell'intervento e alternative disponibili quando la patch non può partire subito.",
+  "a": {
+   "h": "Fretta improduttiva",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Guarda solo la vulnerabilità"
+    },
+    {
+     "d": "Tratta casi diversi allo stesso modo"
+    },
+    {
+     "d": "Confonde urgenza reale e velocità"
+    }
+   ]
+  },
+  "b": {
+   "h": "Metodo maturo",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Riporta il rischio nel contesto operativo"
+    },
+    {
+     "d": "Decide tempi, cautele e priorità"
+    },
+    {
+     "d": "Attiva misure compensative se necessario"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m02_s005",
+  "layout": "flusso",
+  "kicker": "Avvio del processo",
+  "titolo": "Dal bollettino all'inventario applicabile",
+  "intro": "Il processo serio inizia prima dell'installazione: una segnalazione affidabile va registrata, assegnata e confrontata con un inventario capace di dire davvero dove il caso si applica.",
+  "passi": [
+   {
+    "h": "Ricezione affidabile",
+    "d": "Bollettini fornitori, costruttori, centri di risposta"
+   },
+   {
+    "h": "Registrazione",
+    "d": "Data, fonte, prodotto, responsabile valutazione"
+   },
+   {
+    "h": "Verifica su inventario",
+    "d": "Versioni, moduli, ruolo operativo, dipendenze"
+   },
+   {
+    "h": "Perimetro reale",
+    "d": "Asset coinvolti separati da quelli estranei"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s006",
+  "layout": "ciclo",
+  "kicker": "Priorità e prova",
+  "titolo": "Quattro nodi prima dell'intervento",
+  "intro": "Dopo l'applicabilità, il compito è tradurre il dato tecnico in priorità operativa e in una prova utile, abbastanza aderente al reale da ridurre davvero l'incertezza.",
+  "ciclo": false,
+  "centro": "Priorità operativa",
+  "nodi": [
+   {
+    "h": "Esposizione e ruolo",
+    "d": "Quanto l'asset conta nel processo"
+   },
+   {
+    "h": "Patch e validazione",
+    "d": "Disponibile, confermata, sostenibile sul servizio"
+   },
+   {
+    "h": "Prova utile",
+    "d": "Connessioni, allarmi, storico, diagnostica"
+   },
+   {
+    "h": "Ambiente rappresentativo",
+    "d": "Laboratorio, asset simile, verifica mirata"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s007",
+  "layout": "timeline",
+  "kicker": "Esecuzione controllata",
+  "titolo": "Installare, verificare, registrare correttamente",
+  "intro": "L'installazione è il punto più delicato: servono finestra concordata, ruoli chiari, verifica funzionale con la produzione e aggiornamento immediato di inventario e registrazioni.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Finestra concordata",
+    "d": "Personale giusto e ruoli definiti"
+   },
+   {
+    "t": "02",
+    "h": "Esecuzione disciplinata",
+    "d": "Chi aggiorna, osserva, valida, decide il ritorno"
+   },
+   {
+    "t": "03",
+    "h": "Verifica funzionale",
+    "d": "Schermate, allarmi, connessioni, tempi percepiti"
+   },
+   {
+    "t": "04",
+    "h": "Registrazioni allineate",
+    "d": "Inventario e storico interventi aggiornati"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s008",
+  "layout": "numeri",
+  "kicker": "Dalla gravità alla priorità",
+  "titolo": "Cinque domande oltre il punteggio",
+  "intro": "La gravità pubblicata resta teorica finché non la traduci nel tuo impianto: esposizione, sfruttamento, processo, barriere esistenti e costo operativo trasformano un numero in priorità.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Esposizione dell'asset",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Sfruttamento noto o attivo",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Criticità del processo servito",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Misure già presenti",
+    "d": ""
+   },
+   {
+    "n": "5",
+    "h": "Costo reale dell'intervento",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s009",
+  "layout": "cards",
+  "kicker": "Primo blocco di fattori",
+  "titolo": "Tre fattori per leggere l'urgenza",
+  "intro": "Esposizione, sfruttamento e criticità del processo vanno letti insieme: raggiungibilità, campagne attive e conseguenze sul processo fisico possono alzare o abbassare l'urgenza reale.",
+  "cards": [
+   {
+    "h": "Esposizione",
+    "d": "Reti raggiungibili, passaggi, restrizioni, intermediazioni"
+   },
+   {
+    "h": "Sfruttamento",
+    "d": "Exploit pubblici, campagne attive, procedure disponibili"
+   },
+   {
+    "h": "Criticità del processo",
+    "d": "Perdita di visibilità, controllo, tracciabilità o continuità"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s010",
+  "layout": "split",
+  "kicker": "Valutazione",
+  "titolo": "Contesto protettivo e costo cambiano la priorità",
+  "lead": "Gli ultimi due fattori non misurano solo il rischio tecnico: cambiano la scelta operativa. Stessa vulnerabilità, stessa gravità apparente, ma priorità diverse se cambiano protezioni già presenti e impatto reale dell'intervento.",
+  "punti": [
+   {
+    "h": "Misure esistenti",
+    "d": "Segmentazione, accessi limitati e monitoraggio mirato riducono la probabilità"
+   },
+   {
+    "h": "Costo reale",
+    "d": "Fermo, test, riavvio, fornitore, verifica funzionale e ritorno indietro"
+   },
+   {
+    "h": "Priorità pratica",
+    "d": "Si interviene prima dove il beneficio è alto e il costo operativo basso"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s011",
+  "layout": "organigramma",
+  "kicker": "Metodo",
+  "titolo": "I fattori della priorità operativa",
+  "intro": "La priorità nasce solo quando la segnalazione tecnica viene riletta dentro l'impianto. Ogni fattore corregge gli altri: se ne salti uno, ottieni una classifica apparente, non una decisione davvero utile.",
+  "radice": {
+   "h": "Priorità operativa sensata",
+   "d": "Sintesi finale, non dato iniziale"
+  },
+  "rami": [
+   {
+    "h": "Esposizione",
+    "d": "Raggiungibilità reale dell'asset",
+    "voci": [
+     "Da dove è accessibile",
+     "Quali filtri lo proteggono"
+    ]
+   },
+   {
+    "h": "Sfruttamento",
+    "d": "Pressione esterna attuale",
+    "voci": [
+     "Attacchi in corso",
+     "Exploit già disponibili"
+    ]
+   },
+   {
+    "h": "Criticità",
+    "d": "Effetto sul processo",
+    "voci": [
+     "Comando e visibilità",
+     "Produzione, scarti, risposta"
+    ]
+   },
+   {
+    "h": "Misure esistenti",
+    "d": "Contesto di protezione",
+    "voci": [
+     "Segmentazione e accessi",
+     "Servizi spenti, monitoraggio"
+    ]
+   },
+   {
+    "h": "Costo intervento",
+    "d": "Fattibilità pratica",
+    "voci": [
+     "Fermo e validazione",
+     "Finestra, persone, rollback"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s012",
+  "layout": "numeri",
+  "kicker": "Decisione",
+  "titolo": "Le quattro decisioni operative",
+  "intro": "Dopo la valutazione non scegli tra installare o non installare. In OT la decisione professionale è proporzionata al contesto e ricade, nella maggior parte dei casi, in una di queste quattro uscite.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Prima finestra utile, dopo test",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Prossima fermata programmata",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Misura compensativa e monitoraggio",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Non applicabile, documentare",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s013",
+  "layout": "definizione",
+  "kicker": "Decisione 1",
+  "titolo": "Il senso di prima finestra utile",
+  "eyebrow": "",
+  "definizione": "Primo momento davvero gestibile: patch disponibile e validata, prova rappresentativa, backup essenziale, verifica post-riavvio e impatto operativo basso o sostenibile.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb02_m02_s014",
+  "layout": "tabella",
+  "kicker": "Decisione 2",
+  "titolo": "Pianificare bene la prossima fermata",
+  "cols": [
+   "Da definire",
+   "Perché conta",
+   "Esito atteso"
+  ],
+  "righe": [
+   [
+    "Fermata",
+    "Individua la finestra coerente col processo",
+    "Data già riconoscibile"
+   ],
+   [
+    "Presenze",
+    "Serve il personale giusto al momento giusto",
+    "Produzione e supporto coinvolti"
+   ],
+   [
+    "Backup",
+    "Permette ritorno a stato noto",
+    "Materiale pronto prima del fermo"
+   ],
+   [
+    "Prove finali",
+    "Confermano il riavvio funzionale",
+    "Verifica reale post-aggiornamento"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s015",
+  "layout": "cards",
+  "kicker": "Decisione 3",
+  "titolo": "Le quattro misure compensative tipiche",
+  "intro": "Quando la correzione diretta non è possibile oggi, la gestione del rischio non si ferma. Si sposta dal componente vulnerabile all'ambiente che lo circonda e alla capacità di vedere segnali di abuso.",
+  "cards": [
+   {
+    "h": "Firewall di zona",
+    "d": "Ridurre le comunicazioni al minimo necessario"
+   },
+   {
+    "h": "Servizio vulnerabile",
+    "d": "Disattivarlo se non serve davvero al processo"
+   },
+   {
+    "h": "Controllo degli accessi",
+    "d": "Limitare account, privilegi, postazioni e tempi"
+   },
+   {
+    "h": "Monitoraggio",
+    "d": "Aumentare visibilità su log, allarmi e anomalie"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s016",
+  "layout": "tabella",
+  "kicker": "Decisione 4",
+  "titolo": "Quattro segnalazioni, decisione corretta",
+  "cols": [
+   "Segnalazione",
+   "Decisione"
+  ],
+  "righe": [
+   [
+    "Jump host esposto, attacchi in corso, patch validata",
+    "Prima finestra utile, dopo test"
+   ],
+   [
+    "Workstation di ingegneria, update validato, senza fermo",
+    "Prima finestra utile, dopo test"
+   ],
+   [
+    "Firmware PLC di linea, fermo necessario, asset confinato",
+    "Prossima fermata programmata"
+   ],
+   [
+    "HMI fuori supporto, nessuna patch disponibile",
+    "Misura compensativa e monitoraggio"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s017",
+  "layout": "evidenza",
+  "kicker": "Esecuzione",
+  "titolo": "Una prova utile è rappresentativa",
+  "eyebrow": "",
+  "testo": "Provare prima di toccare la produzione serve a ridurre l'incertezza, non a compilare una formalità. Anche senza un laboratorio perfetto, il test deve assomigliare abbastanza alla realtà da far emergere i problemi veri.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m02_s018",
+  "layout": "flusso",
+  "kicker": "Esecuzione",
+  "titolo": "Tre pilastri dell'intervento controllato",
+  "intro": "Dopo la prova, l'aggiornamento va preparato come un intervento operativo completo. Backup, ritorno e finestra non riducono solo il danno possibile: rendono l'azione governabile anche quando qualcosa non va come previsto.",
+  "passi": [
+   {
+    "h": "Backup sul servizio reale",
+    "d": "Progetti, configurazioni, driver, licenze e ciò che serve a ripartire"
+   },
+   {
+    "h": "Piano di ritorno credibile",
+    "d": "Chi decide, chi esegue, ordine delle azioni e soglie di ripristino"
+   },
+   {
+    "h": "Finestra concordata",
+    "d": "Momento realistico con produzione, supporto e verifiche finali previste"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s019",
+  "layout": "split",
+  "kicker": "Dopo la patch",
+  "titolo": "Verifica reale e memoria dell'intervento",
+  "lead": "L'intervento si chiude solo quando il sistema dimostra di funzionare nel contesto produttivo e quando resta una traccia tecnica affidabile di ciò che è stato fatto e osservato.",
+  "punti": [
+   {
+    "h": "Funzioni che contano",
+    "d": "Non basta un riavvio senza errori"
+   },
+   {
+    "h": "Produzione coinvolta",
+    "d": "Coglie deviazioni sottili e ritardi inconsueti"
+   },
+   {
+    "h": "Scelte ancora aperte",
+    "d": "Accettare, approfondire o tornare indietro"
+   },
+   {
+    "h": "Registrazione tecnica",
+    "d": "Versioni, data, presenti, prove, esito, anomalie"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s020",
+  "layout": "flusso",
+  "kicker": "Metodo",
+  "titolo": "Le sette fasi corrette della patch",
+  "intro": "Gli esercizi finali fissano una sequenza precisa: la patch si gestisce con ordine, prova e tracciabilità, non con reazioni impulsive o scorciatoie tecniche.",
+  "passi": [
+   {
+    "h": "Bollettino ricevuto",
+    "d": "La vulnerabilità entra nel radar"
+   },
+   {
+    "h": "Applicabilità verificata",
+    "d": "Confronto con l'inventario reale"
+   },
+   {
+    "h": "Rischio e priorità",
+    "d": "Il contesto pesa più del punteggio"
+   },
+   {
+    "h": "Prova controllata",
+    "d": "Test o asset meno critico"
+   },
+   {
+    "h": "Backup e finestra",
+    "d": "Preparazione prima del cambiamento"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s021",
+  "layout": "numeri",
+  "kicker": "Affidabilità del test",
+  "titolo": "I tre livelli della rappresentatività",
+  "intro": "Un ambiente di prova è utile solo se riproduce gli elementi che possono cambiare l'esito in produzione. L'affidabilità nasce da tre somiglianze da presidiare insieme.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Tecnica: versioni, driver, configurazioni",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Funzionale: flussi operativi reali",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Contesto: rete, carico, interfacce, tempi",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s022",
+  "layout": "cards",
+  "kicker": "Senza laboratorio",
+  "titolo": "I cinque criteri del primo candidato",
+  "intro": "Quando il laboratorio non esiste, la prova diventa progressiva. Il primo asset va scelto non perché è comodo, ma perché insegna qualcosa di credibile con un rischio più contenuto.",
+  "cards": [
+   {
+    "h": "Versione software",
+    "d": "Stessa release del bersaglio finale"
+   },
+   {
+    "h": "Componenti installati",
+    "d": "Driver e librerie comparabili"
+   },
+   {
+    "h": "Collegamenti principali",
+    "d": "Rete, database, periferiche chiave"
+   },
+   {
+    "h": "Carico operativo tipico",
+    "d": "Uso simile nel turno reale"
+   },
+   {
+    "h": "Conseguenze di un problema",
+    "d": "Meglio imparare dove il danno è minore"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s023",
+  "layout": "confronto",
+  "kicker": "Criteri di accettazione",
+  "titolo": "Che cosa blocca e che cosa osservare",
+  "intro": "Prima del test conviene distinguere i segnali che fermano subito l'estensione da quelli che richiedono attenzione. La differenza protegge sia la continuità sia la qualità della decisione.",
+  "a": {
+   "h": "Blocca l'estensione",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Perdita comunicazione con controllore"
+    },
+    {
+     "d": "Crash dell'applicativo principale"
+    },
+    {
+     "d": "Autenticazione impossibile"
+    },
+    {
+     "d": "Funzione critica indisponibile"
+    }
+   ]
+  },
+  "b": {
+   "h": "Da osservare con attenzione",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Login più lento del solito"
+    },
+    {
+     "d": "Allarme con piccolo ritardo"
+    },
+    {
+     "d": "Coda di stampa meno reattiva"
+    },
+    {
+     "d": "Comportamento insolito non impeditivo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m02_s024",
+  "layout": "organigramma",
+  "kicker": "Preparazione al ritorno",
+  "titolo": "Il backup serve al servizio, non ai file",
+  "intro": "Un backup è davvero utile solo se permette di ricostruire il servizio con le sue dipendenze. Copiare alcuni dati non garantisce da solo un ripristino operativo credibile.",
+  "radice": {
+   "h": "Ripristino utile",
+   "d": "Rimettere in servizio l'asset con tempi e funzioni accettabili"
+  },
+  "rami": [
+   {
+    "h": "Dati e progetti",
+    "d": "Ricette, file operativi, storico locale",
+    "voci": []
+   },
+   {
+    "h": "Software e licenze",
+    "d": "Versioni, componenti aggiuntivi, chiavi",
+    "voci": []
+   },
+   {
+    "h": "Configurazioni e driver",
+    "d": "Rete, stampanti, periferiche, account",
+    "voci": []
+   },
+   {
+    "h": "Backup verificato",
+    "d": "Leggibilità, completezza, supporti necessari",
+    "voci": []
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s025",
+  "layout": "evidenza",
+  "kicker": "Decisione sotto pressione",
+  "titolo": "Le soglie che fanno scattare il ritorno",
+  "eyebrow": "",
+  "testo": "Il momento critico non è avere il backup, ma sapere quando usarlo. Le soglie vanno definite prima, sulla funzione reale dell'asset e non sotto stress in finestra.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m02_s026",
+  "layout": "numeri",
+  "kicker": "Coordinamento",
+  "titolo": "I quattro ruoli della finestra operativa",
+  "intro": "Una finestra efficace non è solo tempo disponibile. Regge quando produzione, competenze presenti, margine di prova e possibilità di ritorno sono tradotti in ruoli chiari.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Chi esegue l'aggiornamento",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Chi osserva il comportamento tecnico",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Chi valida il processo operativo",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Chi autorizza l'eventuale ritorno",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s027",
+  "layout": "confronto",
+  "kicker": "Post-installazione",
+  "titolo": "Verifica tecnica e verifica di processo",
+  "intro": "Dopo la patch, il sistema può sembrare regolare ai log ma non all'operatore. La verifica affidabile unisce il controllo tecnico con una breve prova di uso reale.",
+  "a": {
+   "h": "Vista tecnica",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Servizi e log nella norma"
+    },
+    {
+     "d": "Applicativo aperto correttamente"
+    },
+    {
+     "d": "Connessioni risultano attive"
+    },
+    {
+     "d": "Nessun errore evidente al riavvio"
+    }
+   ]
+  },
+  "b": {
+   "h": "Vista di processo",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Schermate e dati aggiornati"
+    },
+    {
+     "d": "Allarmi e comandi reagiscono bene"
+    },
+    {
+     "d": "Stampa o etichette vanno a buon fine"
+    },
+    {
+     "d": "Operatore conferma uso reale stabile"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m02_s028",
+  "layout": "split",
+  "kicker": "Tracciabilità",
+  "titolo": "Inventario e registrazioni devono procedere insieme",
+  "lead": "La registrazione non chiude un adempimento: conserva il ragionamento tecnico. Insieme all’inventario aggiornato trasforma un intervento isolato in esperienza riusabile, confrontabile e utile tra funzioni diverse.",
+  "punti": [
+   {
+    "h": "Inventario aggiornato",
+    "d": "Descrive l’ambiente com’è adesso"
+   },
+   {
+    "h": "Registrazione dell’intervento",
+    "d": "Spiega decisione, modifiche, esiti e anomalie"
+   },
+   {
+    "h": "Formato ricorrente",
+    "d": "Riduce omissioni e rende i casi confrontabili"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s029",
+  "layout": "flusso",
+  "kicker": "Caso guidato",
+  "titolo": "Cinque passaggi del caso completo",
+  "intro": "Sul caso della workstation di ingegneria il processo si vede come catena continua: conferma dell’applicabilità, giudizio sul contesto, prova, preparazione del ritorno e intervento nella finestra corretta.",
+  "passi": [
+   {
+    "h": "Applicabilità",
+    "d": "Versioni, software, ruolo e dipendenze coerenti"
+   },
+   {
+    "h": "Contesto e priorità",
+    "d": "Asset sensibile, costo operativo contenuto"
+   },
+   {
+    "h": "Prova rappresentativa",
+    "d": "Avvio, progetto, PLC di test, diagnostica, salvataggio"
+   },
+   {
+    "h": "Backup e soglia di ritorno",
+    "d": "Immagine, progetti, configurazioni, licenza, driver"
+   },
+   {
+    "h": "Finestra utile",
+    "d": "Intervento sulla macchina principale dopo il test"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s030",
+  "layout": "cards",
+  "kicker": "Errori ricorrenti",
+  "titolo": "Sei errori che rendono fragile l’intervento",
+  "intro": "I sei errori hanno una radice comune: semplificare troppo. Il controllo finale serve proprio a verificare che rapidità, prova, backup, ruoli e tracciabilità restino dentro una sequenza ordinata.",
+  "cards": [
+   {
+    "h": "Urgenza scambiata per fretta",
+    "d": "Si saltano verifica, prova o backup"
+   },
+   {
+    "h": "Test solo d’avvio",
+    "d": "Funzioni e prestazioni restano scoperte"
+   },
+   {
+    "h": "Backup incompleto",
+    "d": "Non sostiene il ripristino del servizio"
+   },
+   {
+    "h": "Ruoli non definiti",
+    "d": "Decisioni e ritorno diventano confusi"
+   },
+   {
+    "h": "Verifica finale formale",
+    "d": "Mancano processo e operatori reali"
+   },
+   {
+    "h": "Tracciabilità assente",
+    "d": "Inventario e registrazioni restano errati"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s031",
+  "layout": "esercizio",
+  "kicker": "Caso senza patch",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Su una HMI con sistema operativo fuori supporto viene pubblicata una vulnerabilità grave, senza patch. Qual è la decisione corretta?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "Adottare misure compensative e aumentare il monitoraggio, pianificando la sostituzione",
+     "Ignorare la vulnerabilità perché non esiste una patch",
+     "Spegnere subito la HMI senza consultare la produzione",
+     "Installare una patch destinata a un altro sistema operativo"
+    ],
+    "giuste": [
+     "Adottare misure compensative e aumentare il monitoraggio, pianificando la sostituzione"
+    ],
+    "spiega": "Quando la patch non esiste si riduce il rischio a livello di sistema e si pianifica l’uscita dall’obsolescenza."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s032",
+  "layout": "tabella",
+  "kicker": "Validazione fornitore",
+  "titolo": "Server SCADA non validato: azioni immediate",
+  "cols": [
+   "Azione",
+   "Scopo"
+  ],
+  "righe": [
+   [
+    "Restringere i flussi ammessi",
+    "Lasciare solo comunicazioni necessarie"
+   ],
+   [
+    "Limitare gli accessi amministrativi",
+    "Ridurre origine, orario e profili"
+   ],
+   [
+    "Disattivare servizi non indispensabili",
+    "Isolare superfici evitabili"
+   ],
+   [
+    "Monitorare segnali chiave",
+    "Cogliere sfruttamento e instabilità"
+   ],
+   [
+    "Fissare il riesame",
+    "Evitare prudenza senza data"
+   ],
+   [
+    "Preparare test, finestra e backup",
+    "Essere pronti alla validazione"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s033",
+  "layout": "timeline",
+  "kicker": "Finestra di fermo",
+  "titolo": "Firmware del PLC: fermata programmata",
+  "intro": "Quando il firmware del PLC richiede fermo completo, la decisione corretta è spostare l’intervento nella finestra che il processo può assorbire. La qualità dipende da preparazione, persone presenti e prove di ripartenza.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Prima della fermata",
+    "d": "Progetto affidabile, backup, parametri, prove e ruoli"
+   },
+   {
+    "t": "02",
+    "h": "Durante l’intervento",
+    "d": "Aggiornamento con tempo anche per il ritorno"
+   },
+   {
+    "t": "03",
+    "h": "Ripartenza della linea",
+    "d": "Segnali, comandi, sincronismi e allarmi coerenti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s034",
+  "layout": "esercizio",
+  "kicker": "Allenamento guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: decidi che cosa fare",
+  "intro": "Hai ricevuto sei segnalazioni. Per ciascuna scegli la decisione corretta.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Vulnerabilità critica, con attacchi in corso, sul jump host esposto verso l’esterno; patch disponibile e validata",
+    "tipo": "scelta",
+    "opzioni": [
+     "Applicare nella prima finestra utile, dopo test",
+     "Pianificare alla prossima fermata programmata",
+     "Misura compensativa e monitoraggio",
+     "Non applicabile: documentare"
+    ],
+    "giuste": [
+     "Applicare nella prima finestra utile, dopo test"
+    ],
+    "spiega": "Vulnerabilità critica, con attacchi in corso, sul jump host esposto verso l’esterno; patch disponibile e validata: Applicare nella prima finestra utile, dopo test."
+   },
+   {
+    "h": "Aggiornamento di sicurezza per la workstation di ingegneria, validato dal fornitore, installabile senza fermo impianto",
+    "tipo": "scelta",
+    "opzioni": [
+     "Applicare nella prima finestra utile, dopo test",
+     "Pianificare alla prossima fermata programmata",
+     "Misura compensativa e monitoraggio",
+     "Non applicabile: documentare"
+    ],
+    "giuste": [
+     "Applicare nella prima finestra utile, dopo test"
+    ],
+    "spiega": "Aggiornamento di sicurezza per la workstation di ingegneria, validato dal fornitore, installabile senza fermo impianto: Applicare nella prima finestra utile, dopo test."
+   },
+   {
+    "h": "Vulnerabilità media sul firmware del PLC di linea, raggiungibile solo dalla sua zona; l’aggiornamento richiede il fermo linea",
+    "tipo": "scelta",
+    "opzioni": [
+     "Applicare nella prima finestra utile, dopo test",
+     "Pianificare alla prossima fermata programmata",
+     "Misura compensativa e monitoraggio",
+     "Non applicabile: documentare"
+    ],
+    "giuste": [
+     "Pianificare alla prossima fermata programmata"
+    ],
+    "spiega": "Vulnerabilità media sul firmware del PLC di linea, raggiungibile solo dalla sua zona; l’aggiornamento richiede il fermo linea: Pianificare alla prossima fermata programmata."
+   },
+   {
+    "h": "Vulnerabilità grave su una HMI con sistema operativo fuori supporto: nessuna patch disponibile",
+    "tipo": "scelta",
+    "opzioni": [
+     "Applicare nella prima finestra utile, dopo test",
+     "Pianificare alla prossima fermata programmata",
+     "Misura compensativa e monitoraggio",
+     "Non applicabile: documentare"
+    ],
+    "giuste": [
+     "Misura compensativa e monitoraggio"
+    ],
+    "spiega": "Vulnerabilità grave su una HMI con sistema operativo fuori supporto: nessuna patch disponibile: Misura compensativa e monitoraggio."
+   },
+   {
+    "h": "Vulnerabilità critica sul server SCADA: il fornitore non ha ancora validato la patch per la versione in uso",
+    "tipo": "scelta",
+    "opzioni": [
+     "Applicare nella prima finestra utile, dopo test",
+     "Pianificare alla prossima fermata programmata",
+     "Misura compensativa e monitoraggio",
+     "Non applicabile: documentare"
+    ],
+    "giuste": [
+     "Misura compensativa e monitoraggio"
+    ],
+    "spiega": "Vulnerabilità critica sul server SCADA: il fornitore non ha ancora validato la patch per la versione in uso: Misura compensativa e monitoraggio."
+   },
+   {
+    "h": "Bollettino relativo a un modulo software che non è installato su nessun asset dell’inventario",
+    "tipo": "scelta",
+    "opzioni": [
+     "Applicare nella prima finestra utile, dopo test",
+     "Pianificare alla prossima fermata programmata",
+     "Misura compensativa e monitoraggio",
+     "Non applicabile: documentare"
+    ],
+    "giuste": [
+     "Non applicabile: documentare"
+    ],
+    "spiega": "Bollettino relativo a un modulo software che non è installato su nessun asset dell’inventario: Non applicabile: documentare."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s035",
+  "layout": "esercizio",
+  "kicker": "Sequenza operativa",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: ordina il processo di patch",
+  "intro": "Metti in ordine i passi del processo di gestione di una patch.",
+  "colonne": 1,
+  "campi": [
+   {
+    "h": "Verificare l’applicabilità sull’inventario",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "2"
+    ],
+    "spiega": "È il passo 2 di 7."
+   },
+   {
+    "h": "Provare la patch in ambiente di test",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "4"
+    ],
+    "spiega": "È il passo 4 di 7."
+   },
+   {
+    "h": "Installare e verificare il funzionamento",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "6"
+    ],
+    "spiega": "È il passo 6 di 7."
+   },
+   {
+    "h": "Ricevere il bollettino di sicurezza",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "1"
+    ],
+    "spiega": "È il passo 1 di 7."
+   },
+   {
+    "h": "Valutare rischio e priorità",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "3"
+    ],
+    "spiega": "È il passo 3 di 7."
+   },
+   {
+    "h": "Eseguire il backup e pianificare la finestra",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "5"
+    ],
+    "spiega": "È il passo 5 di 7."
+   },
+   {
+    "h": "Aggiornare inventario e registrazioni",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "7"
+    ],
+    "spiega": "È il passo 7 di 7."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m02_s036",
+  "layout": "chiusura",
+  "kicker": "Da ricordare",
+  "titolo": "Quattro idee da portare via",
+  "modNum": "02",
+  "punti": [
+   {
+    "h": "La patch è una modifica di processo",
+    "d": "Disponibilità e continuità contano quanto la correzione"
+   },
+   {
+    "h": "La priorità nasce dal contesto",
+    "d": "Esposizione, sfruttamento e criticità guidano la scelta"
+   },
+   {
+    "h": "Quattro esiti decisionali",
+    "d": "Rapida, fermata, compensative, non applicabile documentato"
+   },
+   {
+    "h": "Sicurezza dell’esecuzione",
+    "d": "Prova, backup, ritorno, verifica funzionale, tracciabilità"
+   }
+  ],
+  "prossimo": {
+   "modulo": "03",
+   "titolo": "Hardening, account e accesso remoto"
+  }
+ }
+]

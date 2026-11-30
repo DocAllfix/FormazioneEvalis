@@ -1,0 +1,1327 @@
+[
+ {
+  "id": "fadcyb01_m01_s001",
+  "layout": "apertura",
+  "kicker": "Modulo 1",
+  "titolo": "Le fondamenta della cybersecurity industriale",
+  "corsoLabel": "IEC 62443 · Fondamenti",
+  "eyebrow": "Modulo 1",
+  "sottotitolo": "In questo modulo iniziale costruirai il quadro di lettura essenziale: sistema IACS, differenza IT e OT, livelli architetturali, componenti tipici e criterio pratico per valutare misure davvero adatte all'impianto.",
+  "agenda": [
+   "Sistema IACS",
+   "IT e OT",
+   "Modello a livelli",
+   "Componenti industriali",
+   "Misure utili"
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s002",
+  "layout": "cards",
+  "kicker": "Obiettivi operativi",
+  "titolo": "Le capacità pratiche che costruirai",
+  "intro": "Il risultato atteso non è un vocabolario elegante, ma la capacità di leggere contesti industriali, distinguere priorità, collegare responsabilità e discutere scelte tecniche con precisione professionale.",
+  "cards": [
+   {
+    "h": "Descrivere un IACS",
+    "d": "Asset, persone, procedure, accessi e scambi dati"
+   },
+   {
+    "h": "Distinguere IT e OT",
+    "d": "Priorità, tempi e conseguenze operative diverse"
+   },
+   {
+    "h": "Orientarsi nella IEC 62443",
+    "d": "Ruoli distribuiti e responsabilità degli attori"
+   },
+   {
+    "h": "Ragionare per zone e condotti",
+    "d": "Segmentazione, comunicazioni consentite, esposizioni residue"
+   },
+   {
+    "h": "Leggere i requisiti",
+    "d": "Fondamentali e tecnici, senza perdere il senso operativo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s003",
+  "layout": "timeline",
+  "kicker": "Struttura del corso",
+  "titolo": "I sei moduli del percorso",
+  "intro": "La progressione va dalle basi ai riferimenti strutturati. Checkpoint bloccanti, esercizi guidati narrati e prova finale verificano comprensione, collegamenti e giudizio, non semplice memoria.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "1. Contesto industriale",
+    "d": "Le basi per leggere impianti e sistemi"
+   },
+   {
+    "t": "02",
+    "h": "2. Lessico essenziale",
+    "d": "Termini chiave usati con precisione"
+   },
+   {
+    "t": "03",
+    "h": "3. Architetture e ruoli",
+    "d": "Interazioni, priorità e responsabilità operative"
+   },
+   {
+    "t": "04",
+    "h": "4. Serie IEC 62443",
+    "d": "Riferimenti strutturati e attori coinvolti"
+   },
+   {
+    "t": "05",
+    "h": "5. Livelli e rischio",
+    "d": "Security level e scelte orientate dal contesto"
+   },
+   {
+    "t": "06",
+    "h": "6. Programma di sicurezza",
+    "d": "Impostazione coerente con la realtà operativa"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s004",
+  "layout": "evidenza",
+  "kicker": "Riferimento comune",
+  "titolo": "Perché la IEC 62443 conta davvero",
+  "eyebrow": "",
+  "testo": "Il valore della serie non è l'autorevolezza formale, ma la capacità di mettere ordine tra ruoli, progettazione, esercizio, accessi, manutenzione e miglioramento lungo tutto il ciclo di vita.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m01_s005",
+  "layout": "ciclo",
+  "kicker": "Metodo didattico",
+  "titolo": "Il caso di studio rende visibili i nodi",
+  "intro": "Esempi concreti ed esercizi guidati trasformano definizioni astratte in decisioni operative, mostrando come rischi tecnici e organizzativi si formino insieme dentro situazioni plausibili.",
+  "ciclo": false,
+  "centro": "Concetti in azione",
+  "nodi": [
+   {
+    "h": "Scenario realistico",
+    "d": "Ambiente immaginario, ma credibile"
+   },
+   {
+    "h": "Intreccio tecnico-organizzativo",
+    "d": "Oggetti, ruoli, autorizzazioni, tracciabilità"
+   },
+   {
+    "h": "Ragionamento guidato",
+    "d": "Pausa, risposta, spiegazione passo dopo passo"
+   },
+   {
+    "h": "Giudizio contestuale",
+    "d": "La misura giusta dipende dai vincoli reali"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s006",
+  "layout": "tabella",
+  "kicker": "Modulo 1",
+  "titolo": "La mappa del primo modulo",
+  "cols": [
+   "Tema",
+   "Perché conta"
+  ],
+  "righe": [
+   [
+    "Sistema IACS",
+    "Per leggere insieme asset, persone e procedure"
+   ],
+   [
+    "IT e OT",
+    "Per valutare misure con priorità corrette"
+   ],
+   [
+    "Modello Purdue",
+    "Per collocare funzioni, scambi e separazioni"
+   ],
+   [
+    "Componenti tipici",
+    "Per capire chi misura, decide, visualizza, archivia"
+   ],
+   [
+    "Esposizione OT",
+    "Per riconoscere cause, non solo effetti"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s007",
+  "layout": "definizione",
+  "kicker": "Concetto base",
+  "titolo": "Che cos'è un sistema IACS",
+  "eyebrow": "",
+  "definizione": "Insieme coordinato di persone, hardware, software e procedure che misura, decide, comanda, supervisiona e sostiene un processo industriale.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m01_s008",
+  "layout": "confronto",
+  "kicker": "Criterio di valutazione",
+  "titolo": "Apparato robusto o sistema governato",
+  "intro": "La sicurezza industriale non si giudica dal singolo componente. Conta come il componente è inserito: reti, credenziali, accessi remoti, modifiche e impatto sul processo fisico.",
+  "a": {
+   "h": "Guardare il singolo apparato",
+   "sub": "",
+   "punti": [
+    {
+     "d": "PLC moderno e ben configurato"
+    },
+    {
+     "d": "Giudizio basato su età o marca"
+    },
+    {
+     "d": "Focus sulla logica locale"
+    },
+    {
+     "d": "Trascurare pratiche e collegamenti"
+    }
+   ]
+  },
+  "b": {
+   "h": "Valutare l'intero sistema",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Raggiungibilità dalla rete"
+    },
+    {
+     "d": "Account, autorizzazioni, teleassistenza"
+    },
+    {
+     "d": "Modifiche durante la produzione"
+    },
+    {
+     "d": "Effetto reale su macchina e linea"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m01_s009",
+  "layout": "organigramma",
+  "kicker": "Ruoli e regole",
+  "titolo": "Persone e procedure sono sistema",
+  "intro": "In un IACS la tecnologia non basta. Ruoli chiari, decisioni coordinate e procedure di accesso o modifica determinano quanto l'impianto resti controllabile, tracciabile e sicuro nel lavoro quotidiano.",
+  "radice": {
+   "h": "Sistema IACS",
+   "d": "Tecnologia, ruoli e regole devono restare allineati"
+  },
+  "rami": [
+   {
+    "h": "Operatori",
+    "d": "Usano HMI e reagiscono agli allarmi",
+    "voci": []
+   },
+   {
+    "h": "Manutenzione e automazione",
+    "d": "Diagnosi, sostituzioni, parametri e logiche",
+    "voci": []
+   },
+   {
+    "h": "IT",
+    "d": "Account, backup, segmentazione e infrastrutture",
+    "voci": []
+   },
+   {
+    "h": "Fornitori esterni",
+    "d": "Assistenza, aggiornamenti e teleassistenza",
+    "voci": []
+   },
+   {
+    "h": "Procedure",
+    "d": "Accessi remoti, modifiche, registrazioni e chiusura sessioni",
+    "voci": []
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s010",
+  "layout": "cards",
+  "kicker": "Lessico",
+  "titolo": "IACS, OT e ICS: stesso perimetro operativo",
+  "intro": "Nel lavoro quotidiano i tre termini vengono spesso usati come sinonimi pratici. La distinzione utile, in questo corso, è una sola: indicano il mondo industriale che governa processi fisici reali.",
+  "cards": [
+   {
+    "h": "IACS",
+    "d": "Sistema coordinato di persone, hardware, software e procedure"
+   },
+   {
+    "h": "OT",
+    "d": "Tecnologie operative che monitorano o controllano il processo"
+   },
+   {
+    "h": "ICS",
+    "d": "Termine internazionale per i sistemi di controllo industriale"
+   },
+   {
+    "h": "Uso nel corso",
+    "d": "Stesso bersaglio concettuale, con sfumature di contesto"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s011",
+  "layout": "esercizio",
+  "kicker": "Priorità",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "In un impianto industriale, quale proprietà ha in genere la priorità più alta?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "La disponibilità del sistema, insieme all’integrità dei comandi",
+     "La riservatezza dei dati di processo",
+     "La velocità di installazione degli aggiornamenti",
+     "La compatibilità con i sistemi gestionali"
+    ],
+    "giuste": [
+     "La disponibilità del sistema, insieme all’integrità dei comandi"
+    ],
+    "spiega": "In OT un fermo o un comando alterato possono avere effetti fisici: disponibilità e integrità vengono prima della riservatezza."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s012",
+  "layout": "flusso",
+  "kicker": "Ciclo di vita",
+  "titolo": "Vita lunga e cambiamento ad alto impatto",
+  "intro": "In impianto il tempo conta anche fuori dal tempo reale. Le apparecchiature restano operative più a lungo, gli aggiornamenti richiedono cautela e un riavvio può essere inaccettabile nel momento sbagliato.",
+  "passi": [
+   {
+    "h": "Servizio pluriennale",
+    "d": "Controllori, pannelli e supervisione restano attivi per molti anni"
+   },
+   {
+    "h": "Aggiornamenti pianificati",
+    "d": "Dipendenze, validazioni e fermo rendono lente le patch"
+   },
+   {
+    "h": "Prove prima del rilascio",
+    "d": "Si valuta l'impatto su software, driver e comunicazioni"
+   },
+   {
+    "h": "Riavvio critico",
+    "d": "Un restart fuori finestra può fermare il processo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s013",
+  "layout": "cards",
+  "kicker": "Tempo reale",
+  "titolo": "Prestazioni che in OT diventano rischio",
+  "intro": "In ambiente industriale latenza, jitter e traffico anomalo non sono semplici fastidi prestazionali. Possono degradare il controllo, generare allarmi o interrompere comunicazioni necessarie al processo.",
+  "cards": [
+   {
+    "h": "Latenza",
+    "d": "Ritardi sui segnali compromettono risposta e sincronismi"
+   },
+   {
+    "h": "Jitter",
+    "d": "Variazioni imprevedibili destabilizzano comportamenti attesi"
+   },
+   {
+    "h": "Traffico inatteso",
+    "d": "Picchi e pacchetti anomali possono creare blocchi"
+   },
+   {
+    "h": "Scansioni aggressive",
+    "d": "Discovery standard può disturbare apparati industriali fragili"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s014",
+  "layout": "split",
+  "kicker": "Governance",
+  "titolo": "Collaborazione IT-OT con ruoli complementari",
+  "lead": "IT e OT non sono mondi incompatibili. La collaborazione funziona quando ciascuno decide sulle materie che conosce meglio, senza imporre all'altro modelli corretti in astratto ma sbagliati per il processo.",
+  "punti": [
+   {
+    "h": "Competenze IT",
+    "d": "Identità, segmentazione, backup, monitoraggio, accessi"
+   },
+   {
+    "h": "Competenze OT",
+    "d": "Processo, fermate, vincoli macchina, interdipendenze"
+   },
+   {
+    "h": "Decisioni condivise",
+    "d": "Ogni modifica d'impianto passa da chi conosce il campo"
+   },
+   {
+    "h": "Tavolo misto",
+    "d": "Connessioni esterne, finestre operative, priorità, misure compensative"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s015",
+  "layout": "piramide",
+  "kicker": "Mappa mentale",
+  "titolo": "Il modello a livelli ordina l'impianto",
+  "intro": "Il modello Purdue non fotografa ogni impianto reale. Serve a leggere l'architettura con una gerarchia chiara, dal processo fisico ai sistemi aziendali, e a capire perché non tutti i collegamenti hanno lo stesso senso.",
+  "livelli": [
+   {
+    "h": "Enterprise",
+    "d": "Sistemi aziendali, pianificazione, analisi, scambio con il business"
+   },
+   {
+    "h": "Gestione operativa",
+    "d": "Coordinamento della produzione e uso dei dati consolidati"
+   },
+   {
+    "h": "Supervisione",
+    "d": "Visualizzazione, comandi, allarmi, raccolta centralizzata"
+   },
+   {
+    "h": "Controllo",
+    "d": "Decisioni automatiche vicine alla macchina e al processo"
+   },
+   {
+    "h": "Processo fisico",
+    "d": "Sensori, attuatori e fenomeni reali da governare"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s016",
+  "layout": "flusso",
+  "kicker": "Livelli alti",
+  "titolo": "Enterprise, zona cuscinetto e livello operativo",
+  "intro": "I livelli alti sono lontani dal campo ma influenzano lo stabilimento. La chiave architetturale è governare gli scambi con un'area intermedia, evitando collegamenti diretti tra business e controllo.",
+  "passi": [
+   {
+    "h": "Livello enterprise",
+    "d": "ERP, posta e servizi gestionali sostengono il business"
+   },
+   {
+    "h": "Zona cuscinetto",
+    "d": "La DMZ industriale media scambi tra uffici e impianto"
+   },
+   {
+    "h": "Livello operativo",
+    "d": "MES, historian e pianificazione consolidano dati produttivi"
+   },
+   {
+    "h": "Regola di base",
+    "d": "Niente accessi diretti dall'enterprise ai livelli sensibili"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s017",
+  "layout": "cards",
+  "kicker": "Cuore operativo",
+  "titolo": "Supervisione e controllo hanno pesi diversi",
+  "intro": "Tra livello due e livello uno la distanza dal processo si accorcia. La supervisione rende visibile e governabile l'impianto; il controllo decide, ciclo dopo ciclo, che cosa il sistema farà davvero.",
+  "cards": [
+   {
+    "h": "Livello 2",
+    "d": "SCADA e HMI danno visibilità, allarmi e comandi"
+   },
+   {
+    "h": "Engineering workstation",
+    "d": "Configura, programma, carica logiche e fa diagnostica"
+   },
+   {
+    "h": "Livello 1",
+    "d": "PLC, RTU e DCS eseguono la logica di controllo"
+   },
+   {
+    "h": "Impatto operativo",
+    "d": "Più vicino al processo, più immediata la conseguenza"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s018",
+  "layout": "tabella",
+  "kicker": "Mappatura",
+  "titolo": "Collocare i componenti lungo i livelli",
+  "cols": [
+   "Componente",
+   "Livello",
+   "Perché"
+  ],
+  "righe": [
+   [
+    "Sensore di temperatura",
+    "0",
+    "Misura una grandezza del processo"
+   ],
+   [
+    "Valvola motorizzata",
+    "0",
+    "Produce un effetto fisico immediato"
+   ],
+   [
+    "PLC di linea",
+    "1",
+    "Esegue la logica di controllo"
+   ],
+   [
+    "SCADA o HMI",
+    "2",
+    "Supervisiona e invia comandi"
+   ],
+   [
+    "MES",
+    "3",
+    "Pianifica e coordina la produzione"
+   ],
+   [
+    "ERP aziendale",
+    "4",
+    "Appartiene al mondo enterprise"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s019",
+  "layout": "flusso",
+  "kicker": "Componenti base",
+  "titolo": "PLC, HMI e SCADA nella catena",
+  "intro": "PLC, HMI e SCADA non sono varianti dello stesso oggetto: formano una catena operativa in cui controllo, interfaccia e supervisione si sostengono a vicenda e concentrano poteri diversi sul processo.",
+  "passi": [
+   {
+    "h": "PLC",
+    "d": "Legge ingressi, esegue logica, attiva uscite"
+   },
+   {
+    "h": "HMI",
+    "d": "Mostra stati, allarmi e comandi autorizzati"
+   },
+   {
+    "h": "SCADA",
+    "d": "Centralizza dati, sinottici e supervisione"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s020",
+  "layout": "numeri",
+  "kicker": "Ruoli distinti",
+  "titolo": "Quattro componenti con funzioni specifiche",
+  "intro": "RTU, DCS, SIS e historian hanno missioni diverse e vanno riconosciuti subito: contesto operativo, integrazione, rapporto con la safety e valore informativo cambiano il modo in cui li gestisci.",
+  "numeri": [
+   {
+    "n": "RTU",
+    "h": "Telemisure e comandi su siti distribuiti",
+    "d": ""
+   },
+   {
+    "n": "DCS",
+    "h": "Controllo distribuito di processi continui complessi",
+    "d": ""
+   },
+   {
+    "n": "SIS",
+    "h": "Porta il processo in stato sicuro",
+    "d": ""
+   },
+   {
+    "n": "Historian",
+    "h": "Storico per analisi, qualità e ricostruzione",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s021",
+  "layout": "esercizio",
+  "kicker": "Componenti ponte",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Nel caso di studio, quale elemento rappresenta il rischio più immediato?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "Il router di teleassistenza nel quadro, che collega l’impianto all’esterno senza controllo",
+     "La presenza di due linee di produzione anziché una",
+     "L’uso di un historian per archiviare i dati",
+     "La presenza di un controllore di sicurezza dedicato"
+    ],
+    "giuste": [
+     "Il router di teleassistenza nel quadro, che collega l’impianto all’esterno senza controllo"
+    ],
+    "spiega": "Un accesso remoto non governato scavalca ogni separazione di rete ed è una delle vie d’ingresso più frequenti."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s022",
+  "layout": "ciclo",
+  "kicker": "Campo e rete",
+  "titolo": "Quattro componenti silenziosi del processo",
+  "intro": "Sensori, attuatori, azionamenti e reti industriali sembrano elementi silenziosi, ma sono il tessuto vivo del processo: collegano percezione, decisione, trasmissione e azione fisica.",
+  "ciclo": false,
+  "centro": "Decisione digitale e comportamento fisico",
+  "nodi": [
+   {
+    "h": "Sensori",
+    "d": "Misurano il reale: inizia qui la decisione"
+   },
+   {
+    "h": "Attuatori",
+    "d": "Trasformano il comando in azione sul campo"
+   },
+   {
+    "h": "Azionamenti",
+    "d": "Regolano dinamica, velocità e coppia dei motori"
+   },
+   {
+    "h": "Reti industriali",
+    "d": "Trasportano segnali, allarmi, valori e diagnostica"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s023",
+  "layout": "timeline",
+  "kicker": "Catena completa",
+  "titolo": "Dal campo al comando e oltre",
+  "intro": "Un solo dato fisico percorre una catena lunga: nasce sul campo, guida il controllo in tempo utile, diventa visibilità, storico e infine informazione gestionale.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Sensore",
+    "d": "Misura la temperatura del processo"
+   },
+   {
+    "t": "02",
+    "h": "PLC",
+    "d": "Confronta soglie, logiche e parametri"
+   },
+   {
+    "t": "03",
+    "h": "Attuatore o azionamento",
+    "d": "Corregge il comportamento della linea"
+   },
+   {
+    "t": "04",
+    "h": "HMI",
+    "d": "Rende visibile il valore all'operatore"
+   },
+   {
+    "t": "05",
+    "h": "SCADA",
+    "d": "Centralizza supervisione, allarmi e stati"
+   },
+   {
+    "t": "06",
+    "h": "Historian",
+    "d": "Storicizza l'andamento nel tempo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s024",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: componenti e livelli",
+  "intro": "Assegna ogni componente al livello del modello di riferimento in cui si colloca.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Sensore di temperatura dell’essiccatoio",
+    "tipo": "scelta",
+    "opzioni": [
+     "Livello 0 – Processo",
+     "Livello 1 – Controllo",
+     "Livello 2 – Supervisione",
+     "Livello 3 – Gestione operativa",
+     "Livello 4 – Enterprise"
+    ],
+    "giuste": [
+     "Livello 0 – Processo"
+    ],
+    "spiega": "Sensore di temperatura dell’essiccatoio: Livello 0 – Processo."
+   },
+   {
+    "h": "Valvola motorizzata di dosaggio",
+    "tipo": "scelta",
+    "opzioni": [
+     "Livello 0 – Processo",
+     "Livello 1 – Controllo",
+     "Livello 2 – Supervisione",
+     "Livello 3 – Gestione operativa",
+     "Livello 4 – Enterprise"
+    ],
+    "giuste": [
+     "Livello 0 – Processo"
+    ],
+    "spiega": "Valvola motorizzata di dosaggio: Livello 0 – Processo."
+   },
+   {
+    "h": "PLC della linea di confezionamento",
+    "tipo": "scelta",
+    "opzioni": [
+     "Livello 0 – Processo",
+     "Livello 1 – Controllo",
+     "Livello 2 – Supervisione",
+     "Livello 3 – Gestione operativa",
+     "Livello 4 – Enterprise"
+    ],
+    "giuste": [
+     "Livello 1 – Controllo"
+    ],
+    "spiega": "PLC della linea di confezionamento: Livello 1 – Controllo."
+   },
+   {
+    "h": "Server SCADA di stabilimento",
+    "tipo": "scelta",
+    "opzioni": [
+     "Livello 0 – Processo",
+     "Livello 1 – Controllo",
+     "Livello 2 – Supervisione",
+     "Livello 3 – Gestione operativa",
+     "Livello 4 – Enterprise"
+    ],
+    "giuste": [
+     "Livello 2 – Supervisione"
+    ],
+    "spiega": "Server SCADA di stabilimento: Livello 2 – Supervisione."
+   },
+   {
+    "h": "Pannello HMI a bordo linea",
+    "tipo": "scelta",
+    "opzioni": [
+     "Livello 0 – Processo",
+     "Livello 1 – Controllo",
+     "Livello 2 – Supervisione",
+     "Livello 3 – Gestione operativa",
+     "Livello 4 – Enterprise"
+    ],
+    "giuste": [
+     "Livello 2 – Supervisione"
+    ],
+    "spiega": "Pannello HMI a bordo linea: Livello 2 – Supervisione."
+   },
+   {
+    "h": "Sistema MES di pianificazione della produzione",
+    "tipo": "scelta",
+    "opzioni": [
+     "Livello 0 – Processo",
+     "Livello 1 – Controllo",
+     "Livello 2 – Supervisione",
+     "Livello 3 – Gestione operativa",
+     "Livello 4 – Enterprise"
+    ],
+    "giuste": [
+     "Livello 3 – Gestione operativa"
+    ],
+    "spiega": "Sistema MES di pianificazione della produzione: Livello 3 – Gestione operativa."
+   },
+   {
+    "h": "ERP aziendale",
+    "tipo": "scelta",
+    "opzioni": [
+     "Livello 0 – Processo",
+     "Livello 1 – Controllo",
+     "Livello 2 – Supervisione",
+     "Livello 3 – Gestione operativa",
+     "Livello 4 – Enterprise"
+    ],
+    "giuste": [
+     "Livello 4 – Enterprise"
+    ],
+    "spiega": "ERP aziendale: Livello 4 – Enterprise."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s025",
+  "layout": "numeri",
+  "kicker": "Metodo di lettura",
+  "titolo": "Cinque domande per leggere un componente",
+  "intro": "Il risultato da portare con sé non è un glossario di sigle, ma un metodo: osservare ogni componente per funzione, livello, accessi, comunicazioni e impatto.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Che funzione svolge davvero",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "A quale livello appartiene",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Chi può usarlo o modificarlo",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Con chi comunica",
+    "d": ""
+   },
+   {
+    "n": "5",
+    "h": "Che impatto ha sul processo",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s026",
+  "layout": "confronto",
+  "kicker": "Fine dell'isolamento",
+  "titolo": "Dall'isolamento alla convergenza esposta",
+  "intro": "L'OT oggi è meno isolato perché è più integrato: esigenze legittime di dati, supporto e coordinamento hanno moltiplicato collegamenti, utenti e servizi da governare con maggiore disciplina.",
+  "a": {
+   "h": "Spinte operative",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Dati di produzione più rapidi"
+    },
+    {
+     "d": "Supporto remoto alla manutenzione"
+    },
+    {
+     "d": "Tracciabilità, storici e qualità"
+    },
+    {
+     "d": "Integrazione con logistica e pianificazione"
+    }
+   ]
+  },
+  "b": {
+   "h": "Nuove esposizioni",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Più punti di contatto IT-OT"
+    },
+    {
+     "d": "Collegamenti aggiunti senza ridisegno"
+    },
+    {
+     "d": "Piccole concessioni che abolicono confini"
+    },
+    {
+     "d": "Percorso più corto tra enterprise e controllo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m01_s027",
+  "layout": "cards",
+  "kicker": "Cause concrete",
+  "titolo": "Tre fattori che ampliano l'esposizione",
+  "intro": "Dopo la convergenza, tre fattori aggravano l'esposizione reale: protocolli nati in contesti fidati, piattaforme che invecchiano a lungo e oggetti mobili che attraversano i confini.",
+  "cards": [
+   {
+    "h": "Protocolli storici",
+    "d": "Robusti sul piano funzionale, poveri di protezioni native"
+   },
+   {
+    "h": "Sistemi datati",
+    "d": "Aggiornamenti difficili, dipendenze vecchie, fermi costosi"
+   },
+   {
+    "h": "Supporti e portatili mobili",
+    "d": "Entrano fisicamente e bypassano molte difese di rete"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s028",
+  "layout": "evidenza",
+  "kicker": "Accessi remoti",
+  "titolo": "Il rischio è perdere governo operativo",
+  "eyebrow": "",
+  "testo": "La teleassistenza serve, ma senza richiesta formale, tracciamento e ruoli chiari può aggirare l'architettura locale e trasformare una comodità tecnica in perdita di governo operativo.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m01_s029",
+  "layout": "organigramma",
+  "kicker": "Casi storici",
+  "titolo": "Stuxnet e Ucraina cambiano la lettura OT",
+  "intro": "Questi due casi hanno cambiato la cultura OT: mostrano che il bersaglio può essere la logica del processo e che credenziali o accessi remoti possono tradursi in impatto sul servizio reale.",
+  "radice": {
+   "h": "Due lezioni permanenti",
+   "d": "L'impianto va letto per percorsi, identità e mezzi indiretti"
+  },
+  "rami": [
+   {
+    "h": "Stuxnet, 2010",
+    "d": "Il malware può colpire la logica del controllo",
+    "voci": [
+     "Conta il percorso fino al PLC",
+     "I supporti rimovibili restano critici",
+     "Integrità e disponibilità sono operative"
+    ]
+   },
+   {
+    "h": "Rete elettrica ucraina, 2015",
+    "d": "Credenziali e remoto diventano azione sul servizio",
+    "voci": [
+     "Un account tecnico ha effetti reali",
+     "L'accesso remoto abilita interventi a distanza",
+     "La continuità operativa entra nel bersaglio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s030",
+  "layout": "cards",
+  "kicker": "Altri due casi",
+  "titolo": "Triton e Colonial Pipeline: effetti incrociati",
+  "intro": "Triton e Colonial Pipeline allargano la lezione: non solo il controllo, ma anche le funzioni di protezione e il contesto IT possono incidere direttamente sulla continuità industriale.",
+  "cards": [
+   {
+    "h": "Triton o Trisis",
+    "d": "Anche il SIS può diventare bersaglio"
+   },
+   {
+    "h": "Rapporto safety-security",
+    "d": "Le funzioni protettive entrano nel rischio cyber"
+   },
+   {
+    "h": "Colonial Pipeline",
+    "d": "Un evento IT può fermare l'operatività industriale"
+   },
+   {
+    "h": "Messaggio comune",
+    "d": "Gli effetti superano i confini architetturali"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s031",
+  "layout": "flusso",
+  "kicker": "Lettura del sistema",
+  "titolo": "Un incidente serio è una catena",
+  "intro": "Gli incidenti che restano nella memoria non hanno la stessa tecnica, ma condividono una struttura ricorrente: una sequenza di debolezze che rende il sistema progressivamente più attraversabile.",
+  "passi": [
+   {
+    "h": "Debolezze isolate",
+    "d": "Credenziali condivise, remoto aperto, portatili senza regole"
+   },
+   {
+    "h": "Somma silenziosa",
+    "d": "Le scorciatoie sembrano normali finché si allineano"
+   },
+   {
+    "h": "Percorsi indiretti",
+    "d": "Rimovibili, engineering station, remoto, sistemi IT"
+   },
+   {
+    "h": "Esito operativo",
+    "d": "Si perde controllo, fiducia nei dati, continuità"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s032",
+  "layout": "piramide",
+  "kicker": "Conseguenze",
+  "titolo": "La catena delle conseguenze industriali",
+  "intro": "In OT il danno raramente resta digitale: da un accesso o da una modifica si può arrivare in pochi passaggi a fermo, qualità incerta, perdita di tracciabilità e impatto fisico.",
+  "livelli": [
+   {
+    "h": "Evento cyber",
+    "d": "Credenziale sottratta, accesso remoto, visibilità ridotta"
+   },
+   {
+    "h": "Alterazione del processo",
+    "d": "Comandi, parametri o dati non più affidabili"
+   },
+   {
+    "h": "Impatto operativo",
+    "d": "Fermo linea, arresto controllato, lotto alterato"
+   },
+   {
+    "h": "Ricadute estese",
+    "d": "Qualità, tracciabilità, organizzazione, fiducia nel prodotto"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s033",
+  "layout": "definizione",
+  "kicker": "Rischio fisico",
+  "titolo": "La coerenza informativa protegge persone e ambiente",
+  "eyebrow": "",
+  "definizione": "Ciò che il sistema fa davvero deve coincidere con ciò che operatori, allarmi e protezioni credono stia accadendo.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m01_s034",
+  "layout": "cards",
+  "kicker": "Impatto operativo",
+  "titolo": "Tre impatti su produzione, qualità e macchine",
+  "intro": "Molti eventi non diventano subito emergenze di safety, ma colpiscono dove l'impianto misura la propria tenuta quotidiana: disponibilità della linea, conformità del prodotto e salute delle macchine.",
+  "cards": [
+   {
+    "h": "Fermo produzione",
+    "d": "Lotti interrotti, reset, pulizia, test di ripartenza"
+   },
+   {
+    "h": "Qualità del prodotto",
+    "d": "Parametri alterati generano scarti e non conformità"
+   },
+   {
+    "h": "Danni alle macchine",
+    "d": "Sequenze errate causano usura, vibrazioni, guasti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s035",
+  "layout": "split",
+  "kicker": "Dopo il ripristino",
+  "titolo": "Obblighi, immagine e continuità del business",
+  "lead": "Dopo il ripristino resta una seconda ondata di impatti: prova documentale più difficile, fiducia dei clienti più fragile e una filiera che assorbe ritardi, dubbi e arretrati.",
+  "punti": [
+   {
+    "h": "Obblighi",
+    "d": "Dati dubbi complicano verifiche, tracciabilità, prove"
+   },
+   {
+    "h": "Clienti",
+    "d": "Ritardi e fuori specifica erodono fiducia"
+   },
+   {
+    "h": "Reputazione",
+    "d": "Il danno cresce quando emerge disordine"
+   },
+   {
+    "h": "Supply chain",
+    "d": "Fermo e qualità dubbia propagano arretrati"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s036",
+  "layout": "confronto",
+  "kicker": "Concetti chiave",
+  "titolo": "Safety e security sullo stesso impianto",
+  "intro": "Le due discipline hanno obiettivi e linguaggi diversi, ma insistono sullo stesso processo fisico: per questo in impianto vanno distinte con precisione e collegate senza vuoti.",
+  "a": {
+   "h": "Safety",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Guasti, errori, deviazioni di processo"
+    },
+    {
+     "d": "Mantenere o riportare condizioni sicure"
+    },
+    {
+     "d": "Guarda limiti, protezioni, arresti"
+    },
+    {
+     "d": "Focus: persone e ambiente"
+    }
+   ]
+  },
+  "b": {
+   "h": "Security",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Accessi impropri, alterazioni, manomissioni"
+    },
+    {
+     "d": "Impedire interferenze su dati e comandi"
+    },
+    {
+     "d": "Guarda identità, logiche, credenziali, supervisione"
+    },
+    {
+     "d": "Focus: integrità e controllo del sistema"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m01_s037",
+  "layout": "evidenza",
+  "kicker": "Rischio di processo",
+  "titolo": "Le cause digitali ampliano il rischio di processo",
+  "eyebrow": "",
+  "testo": "Quando il comportamento dell'impianto dipende anche da logiche, parametri, accessi e visibilità digitali, l'analisi del rischio non può fermarsi al guasto casuale: deve includere anche alterazioni, modifiche improprie e perdite di controllo informativo.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m01_s038",
+  "layout": "ciclo",
+  "kicker": "Scenario guidato",
+  "titolo": "L'incertezza sul controllo apre la catena",
+  "intro": "Nel caso proposto il punto decisivo non è il fermo macchina, ma la fiducia nel comportamento del sistema. Se allarmi, parametri e risposte non sono coerenti, ogni conseguenza successiva diventa più grave.",
+  "ciclo": false,
+  "centro": "Controllo affidabile?",
+  "nodi": [
+   {
+    "h": "Ingresso",
+    "d": "Accesso remoto concesso in fretta"
+   },
+   {
+    "h": "Alterazione",
+    "d": "Parametro, logica o configurazione"
+   },
+   {
+    "h": "Primo sintomo",
+    "d": "Allarmi che compaiono in ritardo"
+   },
+   {
+    "h": "Secondo sintomo",
+    "d": "Oscillazione crescente del processo"
+   },
+   {
+    "h": "Rami di impatto",
+    "d": "Qualità, produzione, macchina, safety"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s039",
+  "layout": "organigramma",
+  "kicker": "Caso di studio",
+  "titolo": "La mappa iniziale del Pastificio Matese",
+  "intro": "Il caso serve a riconoscere un sistema industriale plausibile: componenti di linea, supervisione, nodi di modifica, livelli informativi e accesso remoto convivono nello stesso stabilimento e rendono leggibili flussi, ruoli ed esposizioni tipiche.",
+  "radice": {
+   "h": "Pastificio Matese S.r.l.",
+   "d": "Azienda di fantasia costruita per essere realistica"
+  },
+  "rami": [
+   {
+    "h": "Linee",
+    "d": "Due produzioni più confezionamento",
+    "voci": [
+     "PLC dedicati",
+     "HMI di linea",
+     "Azionamenti locali"
+    ]
+   },
+   {
+    "h": "Essiccatoio",
+    "d": "Sezione più sensibile del processo",
+    "voci": [
+     "Controllore di sicurezza",
+     "Qualità e protezione"
+    ]
+   },
+   {
+    "h": "Supervisione",
+    "d": "Visibilità e modifiche tecniche",
+    "voci": [
+     "Server SCADA",
+     "Workstation di ingegneria"
+    ]
+   },
+   {
+    "h": "Livello gestionale",
+    "d": "Continuità informativa con l'azienda",
+    "voci": [
+     "Historian",
+     "MES",
+     "ERP"
+    ]
+   },
+   {
+    "h": "Accesso esterno",
+    "d": "Supporto rapido da governare",
+    "voci": [
+     "Router nel quadro",
+     "Teleassistenza costruttore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s040",
+  "layout": "tabella",
+  "kicker": "Priorità iniziale",
+  "titolo": "Il router remoto è la priorità iniziale",
+  "cols": [
+   "Criticità",
+   "Effetto chiave",
+   "Perché non viene prima o dopo"
+  ],
+  "righe": [
+   [
+    "Rete unica uffici-impianto",
+    "Riduce la distanza tra livelli",
+    "Conta molto, ma dipende dai flussi raggiungibili"
+   ],
+   [
+    "Account condivisi",
+    "Perdita di tracciabilità",
+    "Gravi, ma non aprono da soli una porta"
+   ],
+   [
+    "Inventario assente",
+    "Decisioni lente e incerte",
+    "È strutturale, non un accesso immediato"
+   ],
+   [
+    "Router di teleassistenza",
+    "Corridoio diretto dall'esterno",
+    "Rende subito sfruttabili le altre debolezze"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s041",
+  "layout": "cards",
+  "kicker": "Lettura architetturale",
+  "titolo": "Come leggere davvero l'architettura OT",
+  "intro": "L'architettura smette di essere un elenco di apparati quando distingui dove nascono misure, dove diventano comandi, dove si osserva il processo, dove si conserva la memoria e da quali punti lo si può modificare.",
+  "cards": [
+   {
+    "h": "Campo e PLC",
+    "d": "Misure reali, attuazioni, logica di controllo"
+   },
+   {
+    "h": "Essiccatoio",
+    "d": "Nodo critico con controllore di sicurezza"
+   },
+   {
+    "h": "SCADA",
+    "d": "Centralizza visibilità e allarmi di stabilimento"
+   },
+   {
+    "h": "Engineering e livelli alti",
+    "d": "Modificano, archiviano e collegano all'ERP"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s042",
+  "layout": "flusso",
+  "kicker": "Flussi e confini",
+  "titolo": "Dove passano dati e comandi",
+  "intro": "Seguire i flussi chiarisce subito il problema della rete unica: un percorso che dovrebbe attraversare livelli distinti diventa una vicinanza eccessiva, con confini deboli tra lettura, scrittura e accesso remoto.",
+  "passi": [
+   {
+    "h": "Origine",
+    "d": "Il dato nasce su linea e PLC"
+   },
+   {
+    "h": "Supervisione",
+    "d": "SCADA raccoglie e rende visibile"
+   },
+   {
+    "h": "Continuità informativa",
+    "d": "Historian conserva, MES riassume"
+   },
+   {
+    "h": "Uso aziendale",
+    "d": "ERP riceve dati per pianificazione e consuntivi"
+   },
+   {
+    "h": "Punto critico",
+    "d": "Rete unica e remoto accorciano troppo i percorsi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s043",
+  "layout": "punti",
+  "kicker": "Organizzazione operativa",
+  "titolo": "Le abitudini diventano rischio operativo",
+  "intro": "Nel caso Matese le fragilità non stanno solo nella tecnologia. Pratiche quotidiane, ruoli poco chiariti e pressione a ripartire trasformano scorciatoie normali in perdita di controllo su sistemi che governano il processo.",
+  "punti": [
+   {
+    "h": "Account condivisi",
+    "d": "Niente tracciabilità sulle modifiche critiche"
+   },
+   {
+    "h": "Inventario incompleto",
+    "d": "Si decide ricostruendo il terreno"
+   },
+   {
+    "h": "Pressione produttiva",
+    "d": "La soluzione rapida sembra sempre razionale"
+   },
+   {
+    "h": "Interventi in emergenza",
+    "d": "Versioni, autorizzazioni e perimetro sfumano"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s044",
+  "layout": "numeri",
+  "kicker": "Piano d'azione",
+  "titolo": "Cinque mosse iniziali per Matese",
+  "intro": "La sequenza conta più della quantità di interventi. Prima vanno ridotti i rischi più urgenti senza destabilizzare la produzione; solo dopo ha senso allargare il lavoro a misure più estese e invasive.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Governare la teleassistenza",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Inventario minimo dei punti critici",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Identità individuali sui nodi sensibili",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Ricostruire i flussi necessari",
+    "d": ""
+   },
+   {
+    "n": "5",
+    "h": "Evitare cambiamenti massivi all'inizio",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m01_s045",
+  "layout": "chiusura",
+  "kicker": "Sintesi del modulo",
+  "titolo": "Quattro idee chiave dal caso Matese",
+  "modNum": "01",
+  "punti": [
+   {
+    "h": "Il rischio è combinato",
+    "d": "Architettura, accessi e pratiche si sommano"
+   },
+   {
+    "h": "La priorità va ordinata",
+    "d": "Teleassistenza prima delle altre correzioni"
+   },
+   {
+    "h": "Metodo prima della fretta",
+    "d": "Inventario, identità e flussi guidano le misure"
+   },
+   {
+    "h": "Tecnica e organizzazione coincidono",
+    "d": "In OT si governano insieme"
+   }
+  ],
+  "prossimo": {
+   "modulo": "02",
+   "titolo": "La serie IEC 62443: struttura e ruoli"
+  }
+ }
+]

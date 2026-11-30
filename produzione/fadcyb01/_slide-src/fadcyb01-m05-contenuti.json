@@ -1,0 +1,1331 @@
+[
+ {
+  "id": "fadcyb01_m05_s001",
+  "layout": "apertura",
+  "kicker": "Modulo 5",
+  "titolo": "Dal rischio ai requisiti di cybersecurity",
+  "corsoLabel": "IEC 62443 · Fondamenti",
+  "eyebrow": "Modulo 5",
+  "sottotitolo": "In questo modulo il rischio diventa il filo conduttore che trasforma timori generici e tecnologie isolate in scelte motivate, priorità condivise e requisiti utili alla progettazione di un sistema OT reale.",
+  "agenda": [
+   "Partire dal rischio",
+   "Sette passi IEC 62443-3-2",
+   "Perimetro e stima iniziale",
+   "Zone, condotti, soglia",
+   "Specifica finale"
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s002",
+  "layout": "confronto",
+  "kicker": "Criterio di scelta",
+  "titolo": "Misure efficaci solo se proporzionate",
+  "intro": "In OT ogni controllo modifica costi, tempi, procedure e operatività. La misura giusta non è la più pesante in assoluto, ma quella coerente con il rischio che deve ridurre.",
+  "a": {
+   "h": "Rischio basso, misura pesante",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Complica il lavoro quotidiano"
+    },
+    {
+     "d": "Aggiunge attrito senza beneficio equivalente"
+    },
+    {
+     "d": "Disperde budget e attenzione"
+    },
+    {
+     "d": "Può far aggirare regole utili"
+    }
+   ]
+  },
+  "b": {
+   "h": "Rischio alto, misura leggera",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Lascia intatto il problema reale"
+    },
+    {
+     "d": "Crea un'illusione di controllo"
+    },
+    {
+     "d": "Espone continuità e processo"
+    },
+    {
+     "d": "Rende fragile la teleassistenza critica"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m05_s003",
+  "layout": "definizione",
+  "kicker": "Definizione operativa",
+  "titolo": "Il rischio combina esposizione e impatto",
+  "eyebrow": "",
+  "definizione": "Possibilità che una minaccia sfrutti una vulnerabilità e produca conseguenze rilevanti. Guardare solo probabilità o solo danno porta a valutazioni distorte.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m05_s004",
+  "layout": "cards",
+  "kicker": "Scomposizione del rischio",
+  "titolo": "Tre elementi distinti del rischio",
+  "intro": "Separare minaccia, vulnerabilità e conseguenza evita discussioni confuse e aiuta a scegliere contromisure mirate. In OT il danno vero si misura sul processo, non soltanto sul componente informatico.",
+  "cards": [
+   {
+    "h": "Minaccia",
+    "d": "Chi o che cosa può causare il danno"
+   },
+   {
+    "h": "Vulnerabilità",
+    "d": "La debolezza che rende il sistema sfruttabile"
+   },
+   {
+    "h": "Conseguenza",
+    "d": "L'effetto finale su processo, persone, ambiente"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s005",
+  "layout": "tabella",
+  "kicker": "Valutazione condivisa",
+  "titolo": "Le conseguenze si leggono sul processo",
+  "cols": [
+   "Ruolo",
+   "Che cosa chiarisce"
+  ],
+  "righe": [
+   [
+    "Manutenzione",
+    "Tempi di sostituzione, recupero e riavvio"
+   ],
+   [
+    "Produzione",
+    "Peso reale di fermo, deviazioni e lotti"
+   ],
+   [
+    "Qualità",
+    "Scarti, rilavorazioni e perdita di tracciabilità"
+   ],
+   [
+    "Sicurezza di processo",
+    "Effetti su persone, ambiente e fermate cautelative"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s006",
+  "layout": "flusso",
+  "kicker": "IEC 62443-3-2",
+  "titolo": "I sette passi di IEC 62443-3-2",
+  "intro": "La norma organizza il lavoro come una catena logica: dal sistema reale e dal suo rischio fino a una specifica approvata che può guidare la progettazione senza scorciatoie tecnologiche.",
+  "passi": [
+   {
+    "h": "1. Sistema in esame",
+    "d": "Definire il perimetro da valutare"
+   },
+   {
+    "h": "2. Valutazione iniziale",
+    "d": "Stimare il rischio di partenza"
+   },
+   {
+    "h": "3. Zone e condotti",
+    "d": "Strutturare asset e collegamenti"
+   },
+   {
+    "h": "4. Confronto con la soglia",
+    "d": "Misurare il rischio tollerabile"
+   },
+   {
+    "h": "5. Valutazione dettagliata",
+    "d": "Approfondire dove il rischio supera la soglia"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s007",
+  "layout": "numeri",
+  "kicker": "Fondamenta del processo",
+  "titolo": "I tre passi che danno struttura",
+  "intro": "Perimetro, stima iniziale e segmentazione concettuale sono le basi del percorso. Se questi passaggi sono vaghi o invertiti, anche requisiti e contromisure diventano deboli o poco pertinenti.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Identificare il sistema in esame",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Stimare il rischio iniziale",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Suddividere in zone e condotti",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s008",
+  "layout": "confronto",
+  "kicker": "Punto di decisione",
+  "titolo": "La soglia che decide l'approfondimento",
+  "intro": "Dopo perimetro, stima iniziale e segmentazione, il processo chiede una scelta netta: il rischio osservato per quella zona o quel condotto è tollerabile oppure richiede analisi più dettagliata.",
+  "a": {
+   "h": "Entro il rischio tollerabile",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Rischio ritenuto accettabile"
+    },
+    {
+     "d": "Nessun approfondimento eccessivo"
+    },
+    {
+     "d": "Si procede verso i requisiti"
+    }
+   ]
+  },
+  "b": {
+   "h": "Oltre il rischio tollerabile",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Si apre la valutazione dettagliata"
+    },
+    {
+     "d": "Si analizzano minacce e vulnerabilità"
+    },
+    {
+     "d": "Si stima il rischio residuo mirato"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m05_s009",
+  "layout": "organigramma",
+  "kicker": "Esito della valutazione",
+  "titolo": "L'analisi diventa specifica approvata",
+  "intro": "Il processo produce un output utilizzabile: requisiti chiari, ipotesi esplicite, vincoli dichiarati e approvazione dell'asset owner. Solo così l'analisi del rischio entra davvero nella progettazione e nella responsabilità decisionale.",
+  "radice": {
+   "h": "Specifica di cybersecurity",
+   "d": "Base operativa per il progetto"
+  },
+  "rami": [
+   {
+    "h": "Requisiti",
+    "d": "Obiettivi coerenti con il rischio",
+    "voci": [
+     "Separazioni necessarie",
+     "Accessi da governare"
+    ]
+   },
+   {
+    "h": "Ipotesi",
+    "d": "Presupposti della valutazione",
+    "voci": [
+     "Condizioni date per valide"
+    ]
+   },
+   {
+    "h": "Vincoli",
+    "d": "Limiti tecnici e produttivi",
+    "voci": [
+     "Condizioni che il progetto deve rispettare"
+    ]
+   },
+   {
+    "h": "Asset owner",
+    "d": "Approva rischio, requisiti e compromessi",
+    "voci": [
+     "La decisione non si delega al fornitore"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s010",
+  "layout": "split",
+  "kicker": "Passi iniziali",
+  "titolo": "Perimetro chiaro e rischio non mitigato",
+  "lead": "I primi due passi impostano l'intera analisi: prima delimiti con rigore ciò che stai valutando, poi stimi il rischio iniziale senza dare per scontate le difese già presenti.",
+  "punti": [
+   {
+    "h": "Sistema in esame",
+    "d": "Asset, reti, accessi, connessioni esterne"
+   },
+   {
+    "h": "Base informativa affidabile",
+    "d": "Schemi, inventario, flussi, ruoli"
+   },
+   {
+    "h": "Caso peggiore",
+    "d": "Rischio iniziale senza fidarsi dei controlli"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s011",
+  "layout": "definizione",
+  "kicker": "Passo 1",
+  "titolo": "Il sistema in esame ha confini reali",
+  "eyebrow": "",
+  "definizione": "Perimetro concreto di asset, reti, accessi e interazioni rilevanti; se è incerto, ogni conclusione successiva diventa discutibile.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m05_s012",
+  "layout": "ciclo",
+  "kicker": "Informazioni minime",
+  "titolo": "Cinque viste per capire il sistema",
+  "intro": "Dopo il perimetro, servono dati affidabili. Ogni informazione raccolta riduce un'incertezza analitica e rende visibili collegamenti, funzioni, privilegi e dipendenze che pesano davvero sul rischio.",
+  "ciclo": false,
+  "centro": "Sistema reale",
+  "nodi": [
+   {
+    "h": "Schemi di rete",
+    "d": "Collegamenti, apparati, interfacce esterne"
+   },
+   {
+    "h": "Inventario asset",
+    "d": "Funzione, ruolo, gestione, raggiungibilità"
+   },
+   {
+    "h": "Flussi di dati",
+    "d": "Direzione, frequenza, scopo, privilegi"
+   },
+   {
+    "h": "Accessi e connessioni",
+    "d": "Remoti, temporanei, eccezionali"
+   },
+   {
+    "h": "Ruoli e dipendenze",
+    "d": "Chi amministra, modifica o supporta"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s013",
+  "layout": "esercizio",
+  "kicker": "Passo 2",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Come va stimato il rischio nella valutazione iniziale?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "Nel caso peggiore, senza considerare le misure di sicurezza informatica esistenti",
+     "Considerando tutte le misure già installate",
+     "Solo per gli asset di livello enterprise",
+     "Solo dopo aver completato la valutazione dettagliata"
+    ],
+    "giuste": [
+     "Nel caso peggiore, senza considerare le misure di sicurezza informatica esistenti"
+    ],
+    "spiega": "La valutazione iniziale ragiona sul rischio non mitigato: serve a decidere priorità e livelli obiettivo."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s014",
+  "layout": "piramide",
+  "kicker": "Struttura del sistema",
+  "titolo": "Zone e condotti guidano la progettazione",
+  "intro": "La segmentazione qui nasce come modello del sistema, non come elenco di apparati. Prima rendi leggibili gruppi e varchi, poi decidi dove applicare misure coerenti ed efficaci.",
+  "livelli": [
+   {
+    "h": "Controlli coerenti",
+    "d": "Isolare, filtrare, monitorare dove serve"
+   },
+   {
+    "h": "Condotti",
+    "d": "Percorsi di comunicazione da presidiare"
+   },
+   {
+    "h": "Zone",
+    "d": "Asset raggruppati per funzione, criticità, accesso"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s015",
+  "layout": "punti",
+  "kicker": "Criteri di separazione",
+  "titolo": "I cinque criteri per disegnare le zone",
+  "intro": "Per tracciare confini sensati conviene partire da criteri ricorrenti. Separano ambienti con esposizioni, conseguenze operative e modalità di accesso diverse, evitando segmentazioni solo apparenti.",
+  "punti": [
+   {
+    "h": "Aziendale vs controllo",
+    "d": "Profili operativi ed esposizioni diverse"
+   },
+   {
+    "h": "Sistemi safety",
+    "d": "Impatti sulle persone da trattare a parte"
+   },
+   {
+    "h": "Dispositivi temporanei",
+    "d": "Portatili e diagnostica con rischio mobile"
+   },
+   {
+    "h": "Comunicazioni wireless",
+    "d": "Accesso radio da presidiare separatamente"
+   },
+   {
+    "h": "Asset via reti esterne",
+    "d": "Percorsi non fidati da isolare"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s016",
+  "layout": "punti",
+  "kicker": "Documentazione operativa",
+  "titolo": "Le sei informazioni per zone e condotti",
+  "intro": "La mappa diventa utile solo quando ogni zona e ogni condotto sono descritti in modo riutilizzabile. Queste informazioni evitano equivoci e rendono più chiaro dove intervenire e perché.",
+  "punti": [
+   {
+    "h": "Nome",
+    "d": "Chiaro per chi lavora sull'impianto"
+   },
+   {
+    "h": "Confini",
+    "d": "Che cosa entra e che cosa resta fuori"
+   },
+   {
+    "h": "Asset coinvolti",
+    "d": "Tipi di componenti e sistemi inclusi"
+   },
+   {
+    "h": "Responsabile",
+    "d": "Chi governa scelte e autorizzazioni"
+   },
+   {
+    "h": "Punti di accesso",
+    "d": "Dove la zona può essere raggiunta"
+   },
+   {
+    "h": "Livello obiettivo",
+    "d": "Protezione attesa per quella parte"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s017",
+  "layout": "ciclo",
+  "kicker": "Esempi applicativi",
+  "titolo": "Cinque zone tipiche in un impianto",
+  "intro": "La suddivisione diventa concreta quando la colleghi a funzioni ricorrenti: controllo di linea, supervisione, safety, engineering e aree cuscinetto verso ambienti con esposizione diversa.",
+  "ciclo": false,
+  "centro": "Impianto medio",
+  "nodi": [
+   {
+    "h": "Zona di linea",
+    "d": "PLC, HMI, controllo locale"
+   },
+   {
+    "h": "Zona di supervisione",
+    "d": "SCADA, storico, postazioni centrali"
+   },
+   {
+    "h": "Zona safety",
+    "d": "Funzioni dedicate alla sicurezza persone"
+   },
+   {
+    "h": "Engineering e manutenzione",
+    "d": "Logiche, configurazioni, diagnostica profonda"
+   },
+   {
+    "h": "Servizi intermedi",
+    "d": "DMZ e scambi con livelli superiori"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s018",
+  "layout": "definizione",
+  "kicker": "Condotti",
+  "titolo": "Il condotto è un varco governato",
+  "eyebrow": "",
+  "definizione": "Percorso riconosciuto tra due zone, definito da funzione, servizi, controlli e regole di accesso; se è troppo permissivo, indebolisce la separazione.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb01_m05_s019",
+  "layout": "cards",
+  "kicker": "Passo 3",
+  "titolo": "Cinque errori nelle zone e nei condotti",
+  "intro": "La suddivisione utile non è né grossolana né iperframmentata: funziona quando rende leggibili rischio, funzione, varchi reali ed eccezioni operative, con responsabilità chiaramente assegnate.",
+  "cards": [
+   {
+    "h": "Macrozone indistinte",
+    "d": "Confini facili, rischio poco leggibile"
+   },
+   {
+    "h": "Microzone eccessive",
+    "d": "Precisione alta, gestione difficile"
+   },
+   {
+    "h": "Solo topologia",
+    "d": "Cavi e switch senza funzione"
+   },
+   {
+    "h": "Eccezioni invisibili",
+    "d": "Temporanei e deroghe cambiano i passaggi"
+   },
+   {
+    "h": "Responsabilità assenti",
+    "d": "Accessi e modifiche senza governo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s020",
+  "layout": "flusso",
+  "kicker": "Passo 3",
+  "titolo": "Zone e condotti preparano i livelli obiettivo",
+  "intro": "La suddivisione non serve a etichettare l'impianto: crea unità sensate di analisi, rende confrontabile il rischio e trasforma richieste generiche in scelte progettuali motivate.",
+  "passi": [
+   {
+    "h": "Confini utili",
+    "d": "Zone e condotti con accessi e responsabilità"
+   },
+   {
+    "h": "Confronto del rischio",
+    "d": "Iniziale contro tollerabile, parte per parte"
+   },
+   {
+    "h": "Orientamento obiettivo",
+    "d": "Direzione di protezione per ogni area"
+   },
+   {
+    "h": "Base documentale",
+    "d": "Motivazioni, priorità, requisiti futuri"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s021",
+  "layout": "confronto",
+  "kicker": "Passi 4-5",
+  "titolo": "Il confronto decide dove approfondire",
+  "intro": "Qui la valutazione diventa decisione: per ogni zona e condotto devi capire se l'esposizione è accettabile oppure richiede analisi più fini e misure ulteriori.",
+  "a": {
+   "h": "Sotto il rischio tollerabile",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Comprensione iniziale sufficiente"
+    },
+    {
+     "d": "Trattamento graduale delle misure"
+    },
+    {
+     "d": "Risorse concentrate altrove"
+    }
+   ]
+  },
+  "b": {
+   "h": "Oltre il rischio tollerabile",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Serve valutazione dettagliata"
+    },
+    {
+     "d": "Nuove misure da considerare"
+    },
+    {
+     "d": "Priorità esplicite tra funzioni"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m05_s022",
+  "layout": "numeri",
+  "kicker": "Passo 5",
+  "titolo": "Quattro fuochi della valutazione dettagliata",
+  "intro": "Quando una zona o un condotto superano la soglia, l'approfondimento trasforma un allarme generico in un ragionamento utile alla progettazione, legando evento, debolezza ed effetto atteso.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Minacce credibili nel contesto",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Vulnerabilità realmente sfruttabili",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Conseguenze plausibili e rilevanti",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Probabilità non mitigata",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s023",
+  "layout": "split",
+  "kicker": "Passo 5",
+  "titolo": "Obiettivo, contromisure, rischio residuo",
+  "lead": "Dopo l'analisi fine, il profilo di rischio va tradotto in un obiettivo di protezione, verificato sulle difese esistenti e riportato a un livello residuo realmente credibile.",
+  "punti": [
+   {
+    "h": "Livello obiettivo",
+    "d": "Intensità di difesa coerente con criticità"
+   },
+   {
+    "h": "Contromisure esistenti",
+    "d": "Valgono solo se efficaci e governate"
+   },
+   {
+    "h": "Rischio residuo",
+    "d": "Ciò che resta dopo la rivalutazione"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s024",
+  "layout": "tabella",
+  "kicker": "Qualità dell'analisi",
+  "titolo": "Quattro verifiche contro gli errori ricorrenti",
+  "cols": [
+   "Insidia",
+   "Correzione utile"
+  ],
+  "righe": [
+   [
+    "Soglia usata come formalità",
+    "Il rischio tollerabile deve guidare la scelta"
+   ],
+   [
+    "Analisi solo tecnica",
+    "Coinvolgere chi conosce davvero l'impianto"
+   ],
+   [
+    "Liste scollegate",
+    "Legare minaccia, vulnerabilità e conseguenza"
+   ],
+   [
+    "Dettaglio infinito",
+    "Fermarsi quando la decisione è praticabile"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s025",
+  "layout": "tabella",
+  "kicker": "Strumento",
+  "titolo": "La matrice 3x3 dell'esempio",
+  "cols": [
+   "Probabilità \\ Conseguenza",
+   "Lieve",
+   "Seria",
+   "Grave"
+  ],
+  "righe": [
+   [
+    "Alta",
+    "Medio",
+    "Alto",
+    "Alto"
+   ],
+   [
+    "Media",
+    "Basso",
+    "Medio",
+    "Alto"
+   ],
+   [
+    "Bassa",
+    "Basso",
+    "Basso",
+    "Medio"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s026",
+  "layout": "confronto",
+  "kicker": "Lettura della matrice",
+  "titolo": "Come interpretare bene i due assi",
+  "intro": "Il valore della matrice dipende dalla coerenza delle scale: se conseguenza e probabilità vengono lette in modo diverso dalle funzioni coinvolte, la stessa situazione produce classificazioni incoerenti.",
+  "a": {
+   "h": "Conseguenza",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Lieve: effetto contenuto e recuperabile"
+    },
+    {
+     "d": "Seria: fermo o impatto operativo rilevante"
+    },
+    {
+     "d": "Grave: persone, ambiente, continuità, qualità"
+    }
+   ]
+  },
+  "b": {
+   "h": "Probabilità",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Alta: percorso plausibile e facile"
+    },
+    {
+     "d": "Media: scenario credibile, non immediato"
+    },
+    {
+     "d": "Bassa: possibile, ma meno verosimile"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m05_s027",
+  "layout": "cards",
+  "kicker": "Esercizio",
+  "titolo": "Tre scenari letti con la matrice",
+  "intro": "La matrice serve quando obbliga a esplicitare il ragionamento. Negli scenari seguenti la classe finale nasce dall'incrocio tra esposizione concreta, qualità dei controlli e impatto atteso.",
+  "cards": [
+   {
+    "h": "Teleassistenza aperta",
+    "d": "Media × grave: rischio alto"
+   },
+   {
+    "h": "SCADA già separato",
+    "d": "Media × seria: medio; bassa × seria: basso"
+   },
+   {
+    "h": "Flusso di sola lettura",
+    "d": "Media × lieve: rischio basso"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s028",
+  "layout": "evidenza",
+  "kicker": "Matrice di rischio",
+  "titolo": "Tre limiti e una soglia decisiva",
+  "eyebrow": "",
+  "testo": "La matrice aiuta a ordinare il giudizio, ma non sostituisce la conoscenza dell’impianto. Diventa utile solo se gli ingressi sono solidi e se la classe finale viene letta insieme alla soglia di rischio tollerabile.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m05_s029",
+  "layout": "organigramma",
+  "kicker": "Passo sei",
+  "titolo": "La specifica che rende il progetto praticabile",
+  "intro": "La specifica dei requisiti di cybersecurity trasforma l’analisi in indicazioni stabili per progettazione, integrazione e approvazione. Funziona quando rende espliciti struttura del sistema, differenze tra aree, contesto operativo e vincoli assunti.",
+  "radice": {
+   "h": "Specifica dei requisiti",
+   "d": "Riferimento operativo per il progetto"
+  },
+  "rami": [
+   {
+    "h": "Mappa del sistema",
+    "d": "Perimetro, zone e condotti comprensibili",
+    "voci": [
+     "Asset inclusi",
+     "Aree distinte",
+     "Collegamenti tra aree"
+    ]
+   },
+   {
+    "h": "Caratteristiche e livelli",
+    "d": "Ogni zona e condotto con protezione attesa",
+    "voci": [
+     "Funzione e confini",
+     "Modalità di accesso",
+     "Responsabilità",
+     "Livelli obiettivo"
+    ]
+   },
+   {
+    "h": "Contesto reale",
+    "d": "Ambiente operativo e ambiente di minaccia",
+    "voci": [
+     "Continuità e fermate",
+     "Manutenzione esterna",
+     "Stazioni condivise",
+     "Scenari rilevanti"
+    ]
+   },
+   {
+    "h": "Ipotesi e vincoli",
+    "d": "Condizioni esplicite da non perdere nel progetto",
+    "voci": [
+     "Assunzioni dichiarate",
+     "Limiti tecnici",
+     "Dipendenze",
+     "Condizioni di esercizio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s030",
+  "layout": "piramide",
+  "kicker": "Passo sette",
+  "titolo": "La specifica dentro il governo del rischio",
+  "intro": "La specifica non è completa finché non integra il quadro decisionale dell’organizzazione. Politiche, soglia di tollerabilità e requisiti esterni portano il documento fuori dalla sola tecnica e lo preparano alla decisione dell’asset owner.",
+  "livelli": [
+   {
+    "h": "Approvazione dell’asset owner",
+    "d": "Decisione esplicita sul rischio del sistema"
+   },
+   {
+    "h": "Confini decisionali",
+    "d": "Rischio tollerabile e obblighi applicabili"
+   },
+   {
+    "h": "Coerenza organizzativa",
+    "d": "Politiche di sicurezza da rispettare"
+   },
+   {
+    "h": "Base tecnica",
+    "d": "Sistema, zone, condotti, livelli obiettivo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s031",
+  "layout": "confronto",
+  "kicker": "Passo sei",
+  "titolo": "Specifica generica o specifica utile",
+  "intro": "La differenza sta nel legame tra richiesta e rischio compreso. Una formulazione vaga lascia al fornitore l’interpretazione; una formulazione precisa orienta progetto, integrazione, budget e approvazione.",
+  "a": {
+   "h": "Formula generica",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Proteggere meglio la rete"
+    },
+    {
+     "d": "Aumentare la sicurezza degli accessi"
+    },
+    {
+     "d": "Migliorare il controllo delle modifiche"
+    },
+    {
+     "d": "Perimetro e priorità restano impliciti"
+    }
+   ]
+  },
+  "b": {
+   "h": "Specifica utile",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Separare supervisione e zone di linea"
+    },
+    {
+     "d": "Mediare il condotto di teleassistenza"
+    },
+    {
+     "d": "Accessi engineering nominativi"
+    },
+    {
+     "d": "Livelli obiettivo e vincoli espliciti"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m05_s032",
+  "layout": "numeri",
+  "kicker": "Contenuti minimi",
+  "titolo": "Quattro elementi minimi della specifica",
+  "intro": "Per essere leggibile e utilizzabile, la specifica deve fissare pochi elementi essenziali ma non negoziabili. Se manca questa base, i requisiti successivi perdono ancoraggio rispetto al sistema reale.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Sistema in esame ben descritto",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Schemi di zone e condotti",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Caratteristiche di zone e condotti",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Livelli obiettivo espliciti",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s033",
+  "layout": "split",
+  "kicker": "Contesto del sistema",
+  "titolo": "Due ambienti cambiano le scelte",
+  "lead": "Una specifica completa non descrive solo l’architettura. Deve chiarire in quali condizioni l’impianto opera e quali scenari avversi hanno davvero senso, così che le misure restino efficaci e credibili nell’esercizio.",
+  "punti": [
+   {
+    "h": "Ambiente operativo",
+    "d": "Ritmi, fermate, manutenzione, continuità, vincoli strutturali"
+   },
+   {
+    "h": "Ambiente di minaccia",
+    "d": "Errori, malware, accessi esterni, abuso di credenziali rilevanti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s034",
+  "layout": "esercizio",
+  "kicker": "Quadro decisionale",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Chi approva la specifica dei requisiti di cybersecurity?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "I responsabili dell’asset owner",
+     "Il fornitore dei PLC",
+     "L’integratore, in autonomia",
+     "Il produttore dei firewall"
+    ],
+    "giuste": [
+     "I responsabili dell’asset owner"
+    ],
+    "spiega": "L’approvazione è una decisione sul rischio e spetta a chi ne risponde."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s035",
+  "layout": "tabella",
+  "kicker": "Approvazione finale",
+  "titolo": "Chi deve verificare che cosa",
+  "cols": [
+   "Ruolo",
+   "Che cosa deve verificare"
+  ],
+  "righe": [
+   [
+    "Produzione",
+    "Impatti sul processo e continuità operativa"
+   ],
+   [
+    "Manutenzione",
+    "Effetti su esercizio e interventi"
+   ],
+   [
+    "Automazione e infrastruttura",
+    "Coerenza tecnica delle scelte"
+   ],
+   [
+    "Direzione",
+    "Costi, priorità, responsabilità residue"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s036",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: ordina i passi della valutazione",
+  "intro": "Metti in ordine i sette passi del processo della parte 3-2, dal primo all’ultimo.",
+  "colonne": 1,
+  "campi": [
+   {
+    "h": "Eseguire la valutazione iniziale del rischio",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "2"
+    ],
+    "spiega": "È il passo 2 di 7."
+   },
+   {
+    "h": "Confrontare il rischio iniziale con quello tollerabile",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "4"
+    ],
+    "spiega": "È il passo 4 di 7."
+   },
+   {
+    "h": "Documentare requisiti, ipotesi e vincoli",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "6"
+    ],
+    "spiega": "È il passo 6 di 7."
+   },
+   {
+    "h": "Identificare il sistema in esame",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "1"
+    ],
+    "spiega": "È il passo 1 di 7."
+   },
+   {
+    "h": "Suddividere il sistema in zone e condotti",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "3"
+    ],
+    "spiega": "È il passo 3 di 7."
+   },
+   {
+    "h": "Eseguire la valutazione dettagliata del rischio",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "5"
+    ],
+    "spiega": "È il passo 5 di 7."
+   },
+   {
+    "h": "Ottenere l’approvazione dell’asset owner",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "giuste": [
+     "7"
+    ],
+    "spiega": "È il passo 7 di 7."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s037",
+  "layout": "organigramma",
+  "kicker": "Caso applicativo",
+  "titolo": "Il perimetro utile del Pastificio Matese",
+  "intro": "Il caso mostra che il sistema non va letto come una rete unica: quattro parti producono conseguenze diverse, ma convergono su un obiettivo comune di protezione.",
+  "radice": {
+   "h": "Sistema in esame",
+   "d": "parti che influenzano produzione, sicurezza e accessi esterni"
+  },
+  "rami": [
+   {
+    "h": "Zone di linea",
+    "d": "dove agiscono le logiche PLC",
+    "voci": [
+     "modifica indebita della logica",
+     "SL 2 come obiettivo"
+    ]
+   },
+   {
+    "h": "Zona safety",
+    "d": "funzioni protettive dell'essiccatoio",
+    "voci": [
+     "sicurezza delle persone",
+     "SL 2 come obiettivo"
+    ]
+   },
+   {
+    "h": "Teleassistenza",
+    "d": "collegamento esterno verso l'interno",
+    "voci": [
+     "accesso remoto da governare",
+     "SL 2 come obiettivo"
+    ]
+   },
+   {
+    "h": "Supervisione",
+    "d": "SCADA per visibilità e operatività",
+    "voci": [
+     "rischio ransomware",
+     "SL 2 come obiettivo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s038",
+  "layout": "tabella",
+  "kicker": "Due aree critiche",
+  "titolo": "Linea e safety: stesso livello, rischi diversi",
+  "cols": [
+   "Area",
+   "Scenario",
+   "Rischio iniziale",
+   "Misure chiave"
+  ],
+  "righe": [
+   [
+    "Zone di linea",
+    "Modifica logica PLC",
+    "Alto",
+    "Segmentazione; account nominativi; controllo modifiche"
+   ],
+   [
+    "Zona safety",
+    "Disattivazione funzione essiccatoio",
+    "Alto",
+    "Zona separata; accesso fisico ristretto; accesso logico ristretto"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s039",
+  "layout": "confronto",
+  "kicker": "Due vie di riduzione",
+  "titolo": "Teleassistenza e supervisione non si proteggono allo stesso modo",
+  "intro": "I due scenari convivono nello stesso sito, ma chiedono logiche diverse: da un lato controllo del varco remoto, dall'altro tenuta operativa della supervisione.",
+  "a": {
+   "h": "Teleassistenza",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Accesso esterno non controllato"
+    },
+    {
+     "d": "Rischio iniziale alto"
+    },
+    {
+     "d": "DMZ come punto di mediazione"
+    },
+    {
+     "d": "MFA e sessioni a tempo"
+    }
+   ]
+  },
+  "b": {
+   "h": "Supervisione",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Ransomware su SCADA"
+    },
+    {
+     "d": "Rischio iniziale medio"
+    },
+    {
+     "d": "Perdita di visibilità operativa"
+    },
+    {
+     "d": "Priorità a disponibilità e ripristino"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb01_m05_s040",
+  "layout": "numeri",
+  "kicker": "Riepilogo finale",
+  "titolo": "Il metodo in quattro ancore",
+  "intro": "Prima del checkpoint, il percorso si può fissare in pochi riferimenti stabili: sequenza del metodo, casi letti per scenario, specifica come uscita e responsabilità finale sul rischio.",
+  "numeri": [
+   {
+    "n": "7",
+    "h": "passi dal sistema in esame all'approvazione",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "scenari del caso con priorità distinte",
+    "d": ""
+   },
+   {
+    "n": "1",
+    "h": "specifica come ingresso alla progettazione",
+    "d": ""
+   },
+   {
+    "n": "1",
+    "h": "decisore finale: asset owner",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s041",
+  "layout": "cards",
+  "kicker": "Sistema in esame",
+  "titolo": "Il perimetro giusto rende credibile il rischio",
+  "intro": "Nel Pastificio Matese, la qualità delle decisioni nasce prima delle contromisure: dal confine scelto, dal tavolo di valutazione e dal modo in cui si stima il rischio iniziale.",
+  "cards": [
+   {
+    "h": "Perimetro utile",
+    "d": "linee sensibili, SCADA, safety, teleassistenza"
+   },
+   {
+    "h": "Tavolo multidisciplinare",
+    "d": "produzione, manutenzione, rete, direzione"
+   },
+   {
+    "h": "Caso peggiore",
+    "d": "senza affidarsi alle misure già presenti"
+   },
+   {
+    "h": "Scale condivise",
+    "d": "gravità lette anche con occhi operativi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s042",
+  "layout": "evidenza",
+  "kicker": "Zone e condotti",
+  "titolo": "Dove il rischio smette di sembrare uniforme",
+  "eyebrow": "",
+  "testo": "Separare il sistema in unità sensate fa emergere ciò che una rete indistinta nasconde: impatti diversi, soglie superate e necessità di aprire la valutazione dettagliata del rischio.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb01_m05_s043",
+  "layout": "cards",
+  "kicker": "Scenari a confronto",
+  "titolo": "Teleassistenza e supervisione chiedono leve diverse",
+  "intro": "Nel Pastificio Matese, l'obiettivo può restare SL 2, ma cambia la strada: il varco remoto va disciplinato, la supervisione va resa più governabile in caso di attacco.",
+  "cards": [
+   {
+    "h": "Teleassistenza",
+    "d": "collegamento esterno, rischio iniziale alto"
+   },
+   {
+    "h": "Tre esigenze",
+    "d": "niente accesso diretto, identità robusta, tempo limitato"
+   },
+   {
+    "h": "Supervisione",
+    "d": "SCADA colpibile da ransomware, rischio medio"
+   },
+   {
+    "h": "Focus operativo",
+    "d": "preservare controllo, lettura stati, continuità"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s044",
+  "layout": "flusso",
+  "kicker": "Dalla valutazione al progetto",
+  "titolo": "La specifica collega analisi, progetto e decisione",
+  "intro": "Quando il caso viene tradotto in specifica, il lavoro smette di essere solo diagnostico: diventa base leggibile per integrazione tecnica, priorità progettuali e approvazione del rischio.",
+  "passi": [
+   {
+    "h": "Perimetro e confini",
+    "d": "zone, condotti, accessi rilevanti"
+   },
+   {
+    "h": "Contesto esplicitato",
+    "d": "ambiente operativo e ambiente di minaccia"
+   },
+   {
+    "h": "Requisiti motivati",
+    "d": "livelli obiettivo e misure richieste"
+   },
+   {
+    "h": "Decisione finale",
+    "d": "approvano i responsabili dell'asset owner"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb01_m05_s045",
+  "layout": "chiusura",
+  "kicker": "Checkpoint",
+  "titolo": "Quattro riconoscimenti da portare al checkpoint",
+  "modNum": "05",
+  "punti": [
+   {
+    "h": "Partire dal rischio",
+    "d": "misure utili solo se proporzionate al processo"
+   },
+   {
+    "h": "Stimare il rischio iniziale",
+    "d": "nel caso peggiore, senza fidarsi del già esistente"
+   },
+   {
+    "h": "Usare zone e condotti",
+    "d": "per applicare soglie e dettaglio dove serve"
+   },
+   {
+    "h": "Ricordare chi approva",
+    "d": "la specifica spetta ai responsabili dell'asset owner"
+   }
+  ],
+  "prossimo": {
+   "modulo": "06",
+   "titolo": "Programma di sicurezza e quadro normativo"
+  }
+ }
+]

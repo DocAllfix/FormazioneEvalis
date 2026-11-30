@@ -1,0 +1,1117 @@
+[
+ {
+  "id": "fadcyb02_m05_s001",
+  "layout": "apertura",
+  "kicker": "Modulo 05",
+  "titolo": "La risposta OT si prepara prima",
+  "corsoLabel": "IEC 62443 · Esercizio e manutenzione OT",
+  "eyebrow": "Modulo 05",
+  "sottotitolo": "In OT la gestione dell’incidente non inizia con l’allarme: richiede ruoli, criteri e stato sicuro del processo già definiti, perché sotto pressione persone e impianto tollerano male l’improvvisazione.",
+  "agenda": [
+   "Preparazione preventiva",
+   "Squadra e contatti",
+   "Sequenza di risposta",
+   "Contenimento in impianto",
+   "Ripristino e ritorno"
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s002",
+  "layout": "cards",
+  "kicker": "Piano di risposta",
+  "titolo": "Le quattro basi del piano scritto",
+  "intro": "Un piano utile sotto pressione traduce intenzioni generiche in azioni coordinabili: deve guidare rapidamente decisioni e chiamate, senza diventare un documento lungo e inutilizzabile nel momento critico.",
+  "cards": [
+   {
+    "h": "Ruoli",
+    "d": "Chi apre, valuta, autorizza e comunica"
+   },
+   {
+    "h": "Contatti",
+    "d": "Riferimenti interni, fornitori e reperibilità"
+   },
+   {
+    "h": "Criteri di decisione",
+    "d": "Escalation, isolamento, fermo, supporto esterno"
+   },
+   {
+    "h": "Documentazione operativa",
+    "d": "Configurazioni, registri, priorità, passi minimi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s003",
+  "layout": "split",
+  "kicker": "Preparazione operativa",
+  "titolo": "Quattro pilastri della preparazione OT",
+  "lead": "Il piano funziona solo se è sostenuto da una squadra interfunzionale, contatti esterni pronti, prove periodiche e una definizione condivisa dello stato sicuro per ogni linea o processo.",
+  "punti": [
+   {
+    "h": "Squadra interfunzionale",
+    "d": "Produzione, manutenzione, OT, IT, direzione"
+   },
+   {
+    "h": "Contatti esterni pronti",
+    "d": "Chi chiamare, quando, con quale priorità"
+   },
+   {
+    "h": "Esercitazioni realistiche",
+    "d": "Provare scenari credibili, far emergere frizioni"
+   },
+   {
+    "h": "Stato sicuro del processo",
+    "d": "Chiarire prima come fermare senza danni"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s004",
+  "layout": "flusso",
+  "kicker": "Metodo di risposta",
+  "titolo": "La sequenza operativa della risposta",
+  "intro": "Una sequenza stabile evita due errori tipici: intervenire senza capire e riavviare troppo presto. In OT serve ordine, perché ogni scelta tecnica può avere effetti diretti su processo, qualità e sicurezza.",
+  "passi": [
+   {
+    "h": "Rilevare e registrare",
+    "d": "Trasformare il segnale in fatto osservabile"
+   },
+   {
+    "h": "Valutare e classificare",
+    "d": "Stimare impatto, perimetro, urgenza"
+   },
+   {
+    "h": "Contenere",
+    "d": "Stabilizzare senza creare nuovi rischi"
+   },
+   {
+    "h": "Eliminare la causa",
+    "d": "Dopo avere acquisito le evidenze"
+   },
+   {
+    "h": "Ripristinare e riavviare",
+    "d": "Solo da copie verificate"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s005",
+  "layout": "tabella",
+  "kicker": "Prime fasi",
+  "titolo": "Dall’anomalia alla severità operativa",
+  "cols": [
+   "Fase",
+   "Che cosa fissare",
+   "Domande chiave"
+  ],
+  "righe": [
+   [
+    "Rilevare",
+    "Segnale anomalo osservabile",
+    "Che cosa non torna"
+   ],
+   [
+    "Registrare",
+    "Fatti essenziali subito",
+    "Ora, asset, sintomi, azioni"
+   ],
+   [
+    "Valutare",
+    "Natura e perimetro",
+    "Guasto, errore, anomalia o incidente"
+   ],
+   [
+    "Classificare",
+    "Severità operativa",
+    "Impatto, urgenza, escalation"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s006",
+  "layout": "ciclo",
+  "kicker": "Parte operativa",
+  "titolo": "Quattro fasi dopo la classificazione",
+  "intro": "Nella risposta avanzata il metodo deve restare saldo: prima stabilizzare, poi rimuovere la causa senza perdere tracce, ripartire solo da copie affidabili e chiudere il ciclo imparando dall’accaduto.",
+  "ciclo": true,
+  "centro": "Disciplina operativa",
+  "nodi": [
+   {
+    "h": "Contenere",
+    "d": "Fermare propagazione, mantenere controllo"
+   },
+   {
+    "h": "Eliminare",
+    "d": "Rimuovere la causa dopo acquisizione"
+   },
+   {
+    "h": "Ripristinare",
+    "d": "Copie verificate, rientro graduale"
+   },
+   {
+    "h": "Imparare",
+    "d": "Aggiornare piano, accessi, backup, formazione"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s007",
+  "layout": "definizione",
+  "kicker": "Contenimento OT",
+  "titolo": "Il contenimento parte da persone e processo",
+  "eyebrow": "",
+  "definizione": "Separare la zona colpita mantenendo il controllo locale necessario a portare la linea in stato sicuro, senza tagli indiscriminati né fermate non governate.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb02_m05_s008",
+  "layout": "esercizio",
+  "kicker": "Scelte in impianto",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Sono le 03:50. Sulla HMI della linea 1 compare una richiesta di riscatto. La linea è in marcia e i PLC funzionano regolarmente. Qual è la prima azione corretta?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "Isolare la zona colpita al condotto e, con la produzione, portare la linea in stato sicuro secondo le procedure di esercizio",
+     "Togliere subito alimentazione a tutti i PLC dello stabilimento",
+     "Reinstallare immediatamente la HMI per riprendere la produzione",
+     "Pagare il riscatto per recuperare la HMI il prima possibile"
+    ],
+    "giuste": [
+     "Isolare la zona colpita al condotto e, con la produzione, portare la linea in stato sicuro secondo le procedure di esercizio"
+    ],
+    "spiega": "Contenere senza creare pericoli, mantenere il controllo locale, preservare le evidenze: poi si passa a eliminazione e ripristino."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s009",
+  "layout": "evidenza",
+  "kicker": "Evidenze e governance",
+  "titolo": "Prima acquisire, poi intervenire",
+  "eyebrow": "",
+  "testo": "Sotto pressione è facile scegliere azioni che danno sollievo immediato ma distruggono informazioni decisive. In OT le tracce sono spesso poche: preservarle serve a capire perimetro, causa e qualità delle scelte successive.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m05_s010",
+  "layout": "timeline",
+  "kicker": "Scenario OT",
+  "titolo": "Contenimento ordinato di una compromissione in linea",
+  "intro": "In uno scenario reale, la qualità della risposta non dipende dalla velocità cieca ma dalla sequenza corretta: segnalare, valutare, isolare senza improvvisare, preservare evidenze e rinviare il ripristino a un contesto stabilizzato.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Segnalazione immediata",
+    "d": "Operatore avvisa capoturno e referente tecnico"
+   },
+   {
+    "t": "02",
+    "h": "Registrazione iniziale",
+    "d": "Ora, asset, sintomo visibile, stato linea"
+   },
+   {
+    "t": "03",
+    "h": "Valutazione dell'impatto",
+    "d": "HMI colpita, PLC operativi, linea in marcia"
+   },
+   {
+    "t": "04",
+    "h": "Isolamento autorizzato",
+    "d": "Chiusura selettiva comunicazioni, stato sicuro guidato"
+   },
+   {
+    "t": "05",
+    "h": "Evidenze prima del ripristino",
+    "d": "Schermate, registri, orari, account; niente reinstallazioni"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s011",
+  "layout": "numeri",
+  "kicker": "Contenimento OT",
+  "titolo": "Le tre verifiche del contenimento OT",
+  "intro": "In impianto il contenimento deve fermare la propagazione senza creare un secondo incidente. Per questo la decisione corretta nasce da tre verifiche quasi simultanee, non da una reazione impulsiva sulla sola componente digitale.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Sicurezza delle persone in area",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Stato reale del processo",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Perimetro digitale coinvolto",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s012",
+  "layout": "organigramma",
+  "kicker": "Notifiche",
+  "titolo": "La catena operativa della notifica",
+  "intro": "La notifica non nasce alla fine dell'incidente. Funziona quando fatti, ruoli e autorizzazioni sono chiari fin dall'inizio, così da evitare ritardi, messaggi incoerenti e responsabilità lasciate nel vago.",
+  "radice": {
+   "h": "Notifica affidabile",
+   "d": "Fatti registrati, ruoli chiari, invio coordinato"
+  },
+  "rami": [
+   {
+    "h": "Raccolta dei fatti",
+    "d": "Base informativa iniziale",
+    "voci": [
+     "Orari",
+     "Sistemi coinvolti",
+     "Impatti osservati"
+    ]
+   },
+   {
+    "h": "Valutazione della rilevanza",
+    "d": "Verifica delle condizioni previste",
+    "voci": [
+     "Soglia evento",
+     "Perimetro",
+     "Conseguenze"
+    ]
+   },
+   {
+    "h": "Autorizzazione del contenuto",
+    "d": "Una responsabilità definita",
+    "voci": [
+     "Allineamento interno",
+     "Messaggio coerente"
+    ]
+   },
+   {
+    "h": "Invio verso l'esterno",
+    "d": "Canale e referente corretti",
+    "voci": [
+     "Autorità nazionale",
+     "Aggiornamenti successivi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s013",
+  "layout": "cards",
+  "kicker": "Rilevanza incidente",
+  "titolo": "Le quattro domande sulla rilevanza",
+  "intro": "Per capire presto se un evento potrebbe richiedere una notifica serve un criterio operativo. Queste quattro domande aiutano il team a non minimizzare troppo, né ad alzare il livello senza elementi sufficienti.",
+  "cards": [
+   {
+    "h": "Impatto operativo",
+    "d": "Continuità o servizio risultano compromessi"
+   },
+   {
+    "h": "Perimetro colpito",
+    "d": "Una postazione o più asset coordinati"
+   },
+   {
+    "h": "Indizi di propagazione",
+    "d": "Credenziali, accessi remoti, perdita di visibilità"
+   },
+   {
+    "h": "Effetti estesi",
+    "d": "Produzione, qualità, fermo, capacità di controllo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s014",
+  "layout": "split",
+  "kicker": "Perimetro comunicazioni",
+  "titolo": "Le notifiche OT non si fermano a NIS 2",
+  "lead": "Un incidente industriale può aprire fronti diversi nello stesso momento. Limitarsi alla sola disciplina NIS 2 espone a ritardi e vuoti decisionali, proprio quando servono una mappa completa e un coordinamento interno chiaro.",
+  "punti": [
+   {
+    "h": "Dati personali",
+    "d": "Account nominativi, registri accesso, turni, credenziali"
+   },
+   {
+    "h": "Rapporti contrattuali",
+    "d": "Clienti, partner, fornitori con obblighi di comunicazione"
+   },
+   {
+    "h": "Coperture assicurative",
+    "d": "Possibili comunicazioni da prevedere nel piano"
+   },
+   {
+    "h": "Coordinamento interno",
+    "d": "Tecnico, legale, commerciale, privacy allineati"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s015",
+  "layout": "tabella",
+  "kicker": "Piano vivo",
+  "titolo": "Le tre pratiche del piano di notifica",
+  "cols": [
+   "Pratica",
+   "Cosa garantisce"
+  ],
+  "righe": [
+   [
+    "Responsabile e riferimenti aggiornati",
+    "Contatti, norme, contratti ancora validi"
+   ],
+   [
+    "Traccia minima già pronta",
+    "Fatti essenziali raccolti senza omissioni"
+   ],
+   [
+    "Prove realistiche in esercitazione",
+    "Decisioni e messaggi testati sotto pressione"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s016",
+  "layout": "confronto",
+  "kicker": "Backup OT",
+  "titolo": "Copie presenti non equivalgono a ripristino",
+  "intro": "Tra possedere backup e avere una capacità reale di recupero c'è una differenza decisiva. In OT conta ciò che permette di ricostruire controllo, supervisione e connettività coerenti con il processo fisico reale.",
+  "a": {
+   "h": "Avere delle copie",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Job completati e indicatori verdi"
+    },
+    {
+     "d": "Focus sui soli server centrali"
+    },
+    {
+     "d": "Versioni non allineate all'impianto"
+    },
+    {
+     "d": "Ripristino mai provato davvero"
+    }
+   ]
+  },
+  "b": {
+   "h": "Avere capacità reale",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Progetti PLC e configurazioni HMI"
+    },
+    {
+     "d": "SCADA, switch e firewall industriali"
+    },
+    {
+     "d": "Copie dopo ogni modifica significativa"
+    },
+    {
+     "d": "Recupero coerente col processo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m05_s017",
+  "layout": "ciclo",
+  "kicker": "Resilienza del backup",
+  "titolo": "Le tre difese che salvano il backup",
+  "intro": "Il problema non è solo creare copie, ma farle sopravvivere all'incidente. Tre misure molto pratiche riducono il rischio che l'ultima difesa cada insieme ai sistemi già compromessi.",
+  "ciclo": false,
+  "centro": "Backup che sopravvive",
+  "nodi": [
+   {
+    "h": "Copia scollegata o non modificabile",
+    "d": "Resiste meglio a cifratura e alterazioni"
+   },
+   {
+    "h": "Copia fuori sede",
+    "d": "Aggiunge resilienza logistica al recupero"
+   },
+   {
+    "h": "Credenziali dedicate",
+    "d": "Separano il backup dagli account quotidiani"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s018",
+  "layout": "numeri",
+  "kicker": "Prova di ripristino",
+  "titolo": "Le tre verifiche del ripristino",
+  "intro": "La fiducia nei backup nasce da prove periodiche con esito registrato. Solo testando davvero si distingue una copia formalmente eseguita da un ripristino che funziona nel contesto operativo atteso.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Copia leggibile e completa",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Persone sanno trovarla e usarla",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Risultato coerente col sistema atteso",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s019",
+  "layout": "flusso",
+  "kicker": "Ripristino",
+  "titolo": "Ripristino prudente dopo il contenimento",
+  "intro": "Quando l'espansione è fermata, il rischio maggiore è la fretta: il ritorno in servizio regge solo se copia, ambiente e riattivazione vengono gestiti con una sequenza disciplinata.",
+  "passi": [
+   {
+    "h": "Scegliere la copia",
+    "d": "Verificata e anteriore alla compromissione"
+   },
+   {
+    "h": "Mettere in sicurezza il contesto",
+    "d": "Cause chiuse, isolamento mantenuto dove serve"
+   },
+   {
+    "h": "Ripristinare l'essenziale",
+    "d": "Componenti critici da copie affidabili"
+   },
+   {
+    "h": "Riattivare con gradualità",
+    "d": "Credenziali riviste, collegamenti uno alla volta"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s020",
+  "layout": "evidenza",
+  "kicker": "Obiettivi",
+  "titolo": "RTO e RPO nascono sul processo",
+  "eyebrow": "",
+  "testo": "Tornare operativi non significa la stessa cosa per ogni linea: servono due obiettivi concreti, definiti insieme alla produzione e coerenti con la realtà del processo.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m05_s021",
+  "layout": "confronto",
+  "kicker": "Distinzione chiave",
+  "titolo": "Tempo e punto di ripristino a confronto",
+  "intro": "Le due misure non si muovono sempre insieme: una riguarda il fermo massimo accettabile, l'altra quanto passato puoi permetterti di perdere senza compromettere il riavvio.",
+  "a": {
+   "h": "Tempo di ripristino",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Entro quanto tornare operativi"
+    },
+    {
+     "d": "Misura indisponibilità massima"
+    },
+    {
+     "d": "Pesa su consegne, turni, qualità"
+    }
+   ]
+  },
+  "b": {
+   "h": "Punto di ripristino",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Da quanto indietro ripartire"
+    },
+    {
+     "d": "Misura perdita accettabile"
+    },
+    {
+     "d": "Pesa su logiche, ricette, configurazioni"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m05_s022",
+  "layout": "organigramma",
+  "kicker": "Coinvolgimento",
+  "titolo": "Gli obiettivi si fissano linea per linea",
+  "intro": "RTO e RPO utili non nascono da una tabella isolata: servono prospettive diverse, perché nello stesso stabilimento linee e sistemi possono avere pesi operativi molto differenti.",
+  "radice": {
+   "h": "Obiettivi di ripristino",
+   "d": "Sintesi di esigenze operative, tecniche e di business"
+  },
+  "rami": [
+   {
+    "h": "Produzione",
+    "d": "Flusso reale, colli di bottiglia, ordini",
+    "voci": []
+   },
+   {
+    "h": "Manutenzione",
+    "d": "Riarmo, limiti macchina, sequenze",
+    "voci": []
+   },
+   {
+    "h": "OT",
+    "d": "Architettura, dipendenze, copie disponibili",
+    "voci": []
+   },
+   {
+    "h": "IT",
+    "d": "Identità, servizi condivisi, infrastruttura",
+    "voci": []
+   },
+   {
+    "h": "Direzione",
+    "d": "Priorità economiche e continuità",
+    "voci": []
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s023",
+  "layout": "punti",
+  "kicker": "Preparazione",
+  "titolo": "Gli obiettivi valgono se cambiano la preparazione",
+  "intro": "RTO e RPO hanno valore solo se modificano davvero backup, accessibilità, priorità e prove: altrimenti restano aspettative dichiarate ma non sostenute quando il fermo corre.",
+  "punti": [
+   {
+    "h": "Copie coerenti",
+    "d": "Salvare subito le modifiche davvero critiche"
+   },
+   {
+    "h": "Recupero rapido",
+    "d": "Sapere dove sono le copie e come usarle"
+   },
+   {
+    "h": "Documentazione essenziale",
+    "d": "Versione, dipendenze, procedura, contatti"
+   },
+   {
+    "h": "Prove e priorità",
+    "d": "Più frequenti sui sistemi più urgenti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s024",
+  "layout": "timeline",
+  "kicker": "Scelta della copia",
+  "titolo": "Cronologia credibile, poi ordine funzionale",
+  "intro": "La copia giusta non coincide sempre con l'ultima disponibile: prima ricostruisci la finestra della compromissione, poi rimetti in servizio i sistemi secondo catene funzionali.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Primo sintomo visibile",
+    "d": "Richiesta di riscatto sulla HMI alle 3:50"
+   },
+   {
+    "t": "02",
+    "h": "Segnali precedenti",
+    "d": "Comportamenti anomali dal tardo pomeriggio"
+   },
+   {
+    "t": "03",
+    "h": "Copia più affidabile",
+    "d": "Meglio il giorno precedente che mezzanotte"
+   },
+   {
+    "t": "04",
+    "h": "Sequenza di ritorno",
+    "d": "Prima ciò che abilita il recupero controllato"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s025",
+  "layout": "split",
+  "kicker": "Riaggancio sicuro",
+  "titolo": "Prima del riaggancio: hardening e patch",
+  "lead": "Un asset ripristinato non è ancora pronto al ritorno completo in rete: prima va riportato a una condizione di esposizione ragionevole, senza riaprire le stesse debolezze.",
+  "punti": [
+   {
+    "h": "Hardening",
+    "d": "Ridurre superficie esposta e accessi non necessari"
+   },
+   {
+    "h": "Patch",
+    "d": "Applicare correzioni pianificate e compatibili"
+   },
+   {
+    "h": "Soglia minima",
+    "d": "Ricollegare solo asset davvero ripuliti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s026",
+  "layout": "cards",
+  "kicker": "Credenziali",
+  "titolo": "Credenziali sospette: perimetro, cambio, riapertura",
+  "intro": "Dopo il ripristino tecnico, le credenziali potenzialmente esposte vanno trattate come un problema di relazioni tra sistemi, non come un semplice cambio password su un singolo account.",
+  "cards": [
+   {
+    "h": "Perimetro di rischio",
+    "d": "Locali, condivise, servizio, amministrative"
+   },
+   {
+    "h": "Stessa credenziale, stesso rischio",
+    "d": "Una password riusata espone più asset"
+   },
+   {
+    "h": "Cambio guidato",
+    "d": "Priorità, dipendenze, ordine d'intervento"
+   },
+   {
+    "h": "Accessi remoti",
+    "d": "Riapertura solo con credenziali rinnovate"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s027",
+  "layout": "flusso",
+  "kicker": "Riavvio controllato",
+  "titolo": "Riaprire i condotti con gradualità",
+  "intro": "L'ultimo passaggio decide la qualità del riavvio: le comunicazioni rientrano per passi successivi, accompagnate da monitoraggio rafforzato, così ogni anomalia resta leggibile e isolabile.",
+  "passi": [
+   {
+    "h": "Riaprire l'indispensabile",
+    "d": "Funzionamento locale e supervisione minima"
+   },
+   {
+    "h": "Monitorare intensamente",
+    "d": "Allarmi, registri, traffico, tentativi d'accesso"
+   },
+   {
+    "h": "Estendere solo se stabile",
+    "d": "Dati centrali, supporto, servizi meno critici"
+   },
+   {
+    "h": "Leggere il cambiamento",
+    "d": "Ogni riattivazione ha un contesto chiaro"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s028",
+  "layout": "confronto",
+  "kicker": "Validazione operativa",
+  "titolo": "Disponibilità tecnica non basta al riavvio",
+  "intro": "Sistemi di nuovo accesi non equivalgono a linea affidabile. Il riavvio si conclude solo quando il processo reale è stato osservato, giudicato stabile e validato da chi conduce l'esercizio in impianto.",
+  "a": {
+   "h": "Disponibilità tecnica",
+   "sub": "",
+   "punti": [
+    {
+     "d": "HMI e supervisione rispondono"
+    },
+    {
+     "d": "PLC carico e comunicante"
+    },
+    {
+     "d": "Collegamenti essenziali riaperti"
+    },
+    {
+     "d": "Componenti digitali di nuovo accesi"
+    }
+   ]
+  },
+  "b": {
+   "h": "Affidabilità operativa",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Sequenze coerenti con l'esercizio"
+    },
+    {
+     "d": "Allarmi e ricette corretti"
+    },
+    {
+     "d": "Ritmo linea stabile e sicuro"
+    },
+    {
+     "d": "Validazione con produzione, manutenzione, OT"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m05_s029",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: ordina le fasi della risposta",
+  "intro": "Metti in ordine le fasi della risposta a un incidente.",
+  "colonne": 1,
+  "campi": [
+   {
+    "h": "Valutare e classificare l’incidente",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "giuste": [
+     "2"
+    ],
+    "spiega": "È il passo 2 di 6."
+   },
+   {
+    "h": "Eliminare la causa, dopo aver acquisito le evidenze",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "giuste": [
+     "4"
+    ],
+    "spiega": "È il passo 4 di 6."
+   },
+   {
+    "h": "Analizzare l’accaduto e aggiornare le procedure",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "giuste": [
+     "6"
+    ],
+    "spiega": "È il passo 6 di 6."
+   },
+   {
+    "h": "Rilevare e registrare l’evento",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "giuste": [
+     "1"
+    ],
+    "spiega": "È il passo 1 di 6."
+   },
+   {
+    "h": "Contenere, isolando zona o asset coinvolti",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "giuste": [
+     "3"
+    ],
+    "spiega": "È il passo 3 di 6."
+   },
+   {
+    "h": "Ripristinare da backup verificati e riavviare in modo controllato",
+    "tipo": "scelta",
+    "opzioni": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "giuste": [
+     "5"
+    ],
+    "spiega": "È il passo 5 di 6."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s030",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: verifica il piano di backup",
+  "intro": "Stai rivedendo il piano di backup del Pastificio Matese. Seleziona solo le pratiche corrette.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Copia dei progetti dei PLC dopo ogni modifica alle logiche",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Una copia scollegata dalla rete o non modificabile",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Una copia conservata fuori sede",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Prova di ripristino periodica, con esito registrato",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Copie salvate solo sul server SCADA che si vuole proteggere",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "Sistema di backup accessibile con le credenziali di amministrazione di uso quotidiano",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "Ripristino mai provato, perché le copie risultano completate",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s031",
+  "layout": "confronto",
+  "kicker": "Piano di riavvio",
+  "titolo": "Operatività minima sicura e piena normalità",
+  "intro": "Tempo e Punto di ripristino valgono poco se non diventano una sequenza concreta di riattivazione. La scelta cruciale è separare ciò che serve per ripartire in modo sicuro da ciò che può tornare dopo.",
+  "a": {
+   "h": "Operatività minima sicura",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Controllo base del processo"
+    },
+    {
+     "d": "Visibilità minima per gli operatori"
+    },
+    {
+     "d": "Fermata governata in caso d'anomalia"
+    },
+    {
+     "d": "Qualità prodotto verificabile"
+    }
+   ]
+  },
+  "b": {
+   "h": "Piena normalità",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Flussi secondari riattivati"
+    },
+    {
+     "d": "Reportistica completa disponibile"
+    },
+    {
+     "d": "Servizi di supporto ripristinati"
+    },
+    {
+     "d": "Accessi non indispensabili riaperti"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m05_s032",
+  "layout": "evidenza",
+  "kicker": "Decisione di riavvio",
+  "titolo": "Cinque evidenze per autorizzare il riavvio",
+  "eyebrow": "",
+  "testo": "Dire sì al riavvio non è un'impressione tecnica: è una decisione di rischio presa su evidenze condivise, con ruoli chiari e una breve verifica strutturata tra le funzioni coinvolte.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m05_s033",
+  "layout": "piramide",
+  "kicker": "Riavvio progressivo",
+  "titolo": "Tre livelli di servizio per il riavvio",
+  "intro": "Il ritorno immediato alla normalità completa aumenta il rischio residuo. Preparare livelli di servizio consente di produrre prima in modo controllato e riaprire dopo, con ordine, il resto dell'ambiente.",
+  "livelli": [
+   {
+    "h": "Livello 3 — Piena normalità",
+    "d": "Reportistica completa, accessi remoti e integrazioni"
+   },
+   {
+    "h": "Livello 2 — Funzioni di supporto",
+    "d": "Raccolta dati ampia e servizi non essenziali"
+   },
+   {
+    "h": "Livello 1 — Operatività minima sicura",
+    "d": "Controllo processo, allarmi chiave, ricetta corretta, fermata governata"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s034",
+  "layout": "ciclo",
+  "kicker": "Post-riavvio",
+  "titolo": "Monitoraggio rafforzato nelle prime ore",
+  "intro": "Le prime ore dopo la ripartenza restano fragili. Il monitoraggio deve essere più intenso del normale e sopravvivere anche al cambio turno, altrimenti la memoria dell'incidente si dissolve troppo presto.",
+  "ciclo": false,
+  "centro": "Monitoraggio rafforzato",
+  "nodi": [
+   {
+    "h": "Allarmi tecnici",
+    "d": "Frequenza, ricorrenze, deviazioni inattese"
+   },
+   {
+    "h": "Accessi e log",
+    "d": "Tentativi rifiutati, utenti inattesi, messaggi di sistema"
+   },
+   {
+    "h": "Traffico e comunicazioni",
+    "d": "Anomalie dopo la riapertura dei condotti"
+   },
+   {
+    "h": "HMI e PLC",
+    "d": "Stabilità, tempi di risposta, piccoli scarti"
+   },
+   {
+    "h": "Prodotto e sequenze",
+    "d": "Qualità, sincronizzazioni, ritmo di linea"
+   },
+   {
+    "h": "Cambio turno presidiato",
+    "d": "Cosa è stato ripristinato e cosa resta chiuso"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s035",
+  "layout": "tabella",
+  "kicker": "Miglioramento",
+  "titolo": "L'analisi finale diventa miglioramento concreto",
+  "cols": [
+   "Area",
+   "Domanda chiave",
+   "Correzione attesa"
+  ],
+  "righe": [
+   [
+    "Cronologia",
+    "Fatti, orari e passaggi reggono?",
+    "Lezioni basate su evidenze"
+   ],
+   [
+    "Obiettivi di ripristino",
+    "Tempi e copie erano realistici?",
+    "Tempo e Punto di ripristino riallineati"
+   ],
+   [
+    "Piano di risposta",
+    "Ruoli, notifiche, consegne erano chiari?",
+    "Procedure e contatti aggiornati"
+   ],
+   [
+    "Debolezze emerse",
+    "Credenziali, backup, rete dove hanno ceduto?",
+    "Azioni tecniche prioritarie"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m05_s036",
+  "layout": "chiusura",
+  "kicker": "Chiusura modulo",
+  "titolo": "Quattro idee da portare in impianto",
+  "modNum": "05",
+  "punti": [
+   {
+    "h": "Preparazione prima dell'evento",
+    "d": "Piano scritto, ruoli, contatti, prove, stato sicuro"
+   },
+   {
+    "h": "Sequenza che evita errori tipici",
+    "d": "Rileva, classifica, contieni, elimina, ripristina, migliora"
+   },
+   {
+    "h": "In OT decide il processo reale",
+    "d": "Isolamento selettivo, validazione di produzione, riavvio progressivo"
+   },
+   {
+    "h": "Recupero e obblighi vanno provati",
+    "d": "Backup testati, cronologia accurata, notifiche tempestive"
+   }
+  ],
+  "prossimo": {
+   "modulo": "06",
+   "titolo": "Gestione delle modifiche, verifiche periodiche e miglioramento"
+  }
+ }
+]

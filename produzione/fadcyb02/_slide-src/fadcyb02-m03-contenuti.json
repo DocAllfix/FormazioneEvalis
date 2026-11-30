@@ -1,0 +1,1173 @@
+[
+ {
+  "id": "fadcyb02_m03_s001",
+  "layout": "apertura",
+  "kicker": "Modulo 03",
+  "titolo": "I cinque temi dell’hardening operativo",
+  "corsoLabel": "IEC 62443 · Esercizio e manutenzione OT",
+  "eyebrow": "Modulo 03",
+  "sottotitolo": "Obiettivo del modulo: ridurre la superficie di attacco senza compromettere continuità, qualità e stabilità del processo. I temi si tengono insieme: configurazione, riferimento sicuro, identità, supporti fisici e accessi remoti.",
+  "agenda": [
+   "Hardening",
+   "Guide e baseline",
+   "Gestione degli account",
+   "Malware e supporti rimovibili",
+   "Accesso remoto controllato"
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s002",
+  "layout": "cards",
+  "kicker": "Hardening",
+  "titolo": "Le sei misure che abbassano l’esposizione",
+  "intro": "Le azioni efficaci sono poche da ricordare e rigorose da mantenere. L’obiettivo non è aggiungere strumenti, ma togliere aperture inutili e rendere l’asset più leggibile, controllabile e difendibile.",
+  "cards": [
+   {
+    "h": "Servizi e porte",
+    "d": "disattiva ciò che il processo non usa"
+   },
+   {
+    "h": "Credenziali iniziali",
+    "d": "sostituiscile appena l’asset entra in esercizio"
+   },
+   {
+    "h": "USB e supporti",
+    "d": "blocca o governa ogni collegamento fisico"
+   },
+   {
+    "h": "Account nominativi",
+    "d": "minimo privilegio e responsabilità individuale"
+   },
+   {
+    "h": "Applicazioni autorizzate",
+    "d": "esegui solo ciò che è ammesso"
+   },
+   {
+    "h": "Registri di evento",
+    "d": "attivi, protetti, utili all’analisi"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s003",
+  "layout": "confronto",
+  "kicker": "Scorciatoie",
+  "titolo": "Le quattro scorciatoie che svuotano l’hardening",
+  "intro": "Le abitudini più comode sono spesso quelle che cancellano tracciabilità, aumentano i percorsi di propagazione e lasciano varchi permanenti. Il problema non è l’urgenza: è trasformare l’eccezione in routine.",
+  "a": {
+   "h": "Comodità apparente",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Admin condiviso tra più tecnici"
+    },
+    {
+     "d": "Workstation di ingegneria sulla rete uffici"
+    },
+    {
+     "d": "Accesso remoto del fornitore sempre attivo"
+    },
+    {
+     "d": "Log disattivati per spazio o prestazioni"
+    }
+   ]
+  },
+  "b": {
+   "h": "Costo reale",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Nessuna attribuzione personale delle azioni"
+    },
+    {
+     "d": "Più strade di propagazione verso asset critici"
+    },
+    {
+     "d": "Porta permanente su un ambiente sensibile"
+    },
+    {
+     "d": "Analisi cieca di fermo e anomalie"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m03_s004",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: scegli le misure di hardening",
+  "intro": "Stai preparando la nuova HMI della linea 2. Seleziona solo le misure corrette.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Disabilitare servizi e porte non necessari",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Sostituire le credenziali predefinite",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Bloccare le porte USB non utilizzate",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Creare account nominativi con il minimo privilegio",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Consentire l’esecuzione dei soli programmi autorizzati",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "Sì"
+    ],
+    "spiega": "Sì."
+   },
+   {
+    "h": "Creare un unico account amministratore condiviso per velocizzare gli interventi",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "Collegare la HMI alla rete uffici per scaricare gli aggiornamenti",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "Lasciare sempre attivo l’accesso remoto del fornitore",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   },
+   {
+    "h": "Disattivare i registri di evento per risparmiare spazio",
+    "tipo": "scelta",
+    "opzioni": [
+     "Sì",
+     "No"
+    ],
+    "giuste": [
+     "No"
+    ],
+    "spiega": "No."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s005",
+  "layout": "ciclo",
+  "kicker": "Esercizio",
+  "titolo": "L’hardening è una disciplina continua",
+  "intro": "Un asset può partire bene e peggiorare in pochi mesi per eccezioni, test rapidi e collegamenti temporanei mai chiusi. Per questo l’hardening va trattato come configurazione attesa, non come intenzione iniziale.",
+  "ciclo": true,
+  "centro": "Configurazione attesa",
+  "nodi": [
+   {
+    "h": "Motivo chiaro",
+    "d": "ogni apertura deve avere una ragione concreta"
+   },
+   {
+    "h": "Proprietario",
+    "d": "qualcuno risponde della modifica introdotta"
+   },
+   {
+    "h": "Chiusura",
+    "d": "il temporaneo va rimosso a fine attività"
+   },
+   {
+    "h": "Log attivi",
+    "d": "le variazioni restano leggibili nei fatti"
+   },
+   {
+    "h": "Ripristino coerente",
+    "d": "anche dopo guasto o reinstallazione"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s006",
+  "layout": "definizione",
+  "kicker": "IEC 62443-4-1",
+  "titolo": "Le guide del fornitore sono la base",
+  "eyebrow": "",
+  "definizione": "Le linee guida del fornitore indicano cosa disattivare, limitare e proteggere; poi vanno tradotte nel tuo contesto operativo, verificate in esercizio e trasformate in configurazione applicata.",
+  "punti": []
+ },
+ {
+  "id": "fadcyb02_m03_s007",
+  "layout": "flusso",
+  "kicker": "Baseline sicura",
+  "titolo": "Dalla guida tecnica alla baseline operativa",
+  "intro": "L’hardening diventa affidabile solo quando smette di essere memoria individuale e diventa riferimento ufficiale: abbastanza preciso da essere ripetuto, controllato e riapplicato dopo ogni sostituzione o ripristino.",
+  "passi": [
+   {
+    "h": "Leggere la guida",
+    "d": "opzioni raccomandate, impatti, prerequisiti"
+   },
+   {
+    "h": "Formalizzare la baseline",
+    "d": "servizi, porte, account, log, applicazioni"
+   },
+   {
+    "h": "Gestire le deroghe",
+    "d": "approvate, motivate, con scadenza"
+   },
+   {
+    "h": "Riapplicare dopo il ripristino",
+    "d": "nessun asset rientra con sicurezza ridotta"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s008",
+  "layout": "timeline",
+  "kicker": "Caso operativo",
+  "titolo": "Ripristino rapido, baseline invariata",
+  "intro": "Nel guasto urgente la tentazione è ripartire subito e rinviare la sicurezza. Una baseline ben preparata permette invece di sostituire l’asset in fretta senza improvvisare né riaprire esposizioni già chiuse.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Guasto serale",
+    "d": "HMI da sostituire con ricambio a magazzino"
+   },
+   {
+    "t": "02",
+    "h": "Riferimento unico",
+    "d": "guida valutata, baseline, deroghe aperte"
+   },
+   {
+    "t": "03",
+    "h": "Riapplicazione",
+    "d": "servizi, credenziali, account, USB, log"
+   },
+   {
+    "t": "04",
+    "h": "Rientro in produzione",
+    "d": "solo funzioni necessarie e deroghe autorizzate"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s009",
+  "layout": "organigramma",
+  "kicker": "Account management",
+  "titolo": "Quattro ruoli, privilegi diversi",
+  "intro": "Tre regole guidano la gestione degli account: identità nominative, profili per ruolo e minimo privilegio. La separazione dei compiti non crea burocrazia: crea tracciabilità, ordine operativo e impatto più contenuto degli errori.",
+  "radice": {
+   "h": "Gestione degli account",
+   "d": "identità tracciabili e permessi misurati"
+  },
+  "rami": [
+   {
+    "h": "Operatore",
+    "d": "conduzione del processo",
+    "voci": [
+     "avvio e arresto",
+     "allarmi e ricette autorizzate"
+    ]
+   },
+   {
+    "h": "Manutentore",
+    "d": "diagnosi e test consentiti",
+    "voci": [
+     "schermate tecniche",
+     "interventi autorizzati"
+    ]
+   },
+   {
+    "h": "Ingegnere di automazione",
+    "d": "modifiche controllate",
+    "voci": [
+     "strumenti di configurazione",
+     "finestre approvate"
+    ]
+   },
+   {
+    "h": "Amministratore",
+    "d": "configurazioni sensibili",
+    "voci": [
+     "utenze e privilegi",
+     "uso solo quando serve"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s010",
+  "layout": "cards",
+  "kicker": "Account",
+  "titolo": "Revisione continua e account da trattare con cura",
+  "intro": "Gestire gli account significa mantenerli allineati al contesto reale: persone, ruoli, fornitori e condizioni operative cambiano. La revisione periodica evita residui, opacità e misure che ostacolano l'esercizio.",
+  "cards": [
+   {
+    "h": "Revisione periodica",
+    "d": "Necessità, ruolo e privilegi ancora coerenti"
+   },
+   {
+    "h": "Utenze residue",
+    "d": "Disabilitare chi esce o cambia funzione"
+   },
+   {
+    "h": "Account di servizio",
+    "d": "Censiti, protetti, solo per lo scopo previsto"
+   },
+   {
+    "h": "Account di emergenza",
+    "d": "Noti, controllati, mai scorciatoia quotidiana"
+   },
+   {
+    "h": "Credenziali dei fornitori",
+    "d": "Personali, temporanee, disattive fuori intervento"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s011",
+  "layout": "numeri",
+  "kicker": "Ciclo di vita",
+  "titolo": "I quattro momenti dell'account",
+  "intro": "L'account va seguito dall'attivazione alla dismissione. Se uno solo dei passaggi manca, l'identità dichiarata smette di coincidere con l'uso reale e l'ambiente accumula privilegi residui.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Creazione con ruolo, asset, limiti e privilegi",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Uso ordinario entro il perimetro autorizzato",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Revisione periodica del minimo necessario",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Chiusura quando lo scopo termina",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s012",
+  "layout": "tabella",
+  "kicker": "Caso operativo",
+  "titolo": "Comodità iniziale, rischio reale",
+  "cols": [
+   "Aspetto",
+   "Con account condivisi",
+   "Con account distinti"
+  ],
+  "righe": [
+   [
+    "Tracciabilità",
+    "Azioni non attribuibili",
+    "Responsabilità visibili per ruolo"
+   ],
+   [
+    "Revoca accessi",
+    "Cambio ruolo impatta tutti",
+    "Revoca selettiva e puntuale"
+   ],
+   [
+    "Esposizione",
+    "Password circola e si riusa",
+    "Privilegi limitati al compito"
+   ],
+   [
+    "Revisione",
+    "Residui e profili impropri",
+    "Allineamento a persone e mansioni"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s013",
+  "layout": "evidenza",
+  "kicker": "Malware",
+  "titolo": "In impianto conta cosa può eseguire",
+  "eyebrow": "",
+  "testo": "Su asset industriali stabili, la difesa più coerente non è lasciare eseguire tutto e riconoscere il male dopo. È definire prima che cosa può partire e verificare con cura gli strumenti aggiuntivi.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m03_s014",
+  "layout": "split",
+  "kicker": "Ingressi fisici",
+  "titolo": "Supporti e portatili si governano all'ingresso",
+  "lead": "Segmentazione e controlli di rete perdono efficacia se supporti e portatili entrano senza governo. Il punto non è vietarli sempre, ma farli accedere solo dopo verifiche coerenti.",
+  "punti": [
+   {
+    "h": "Supporti rimovibili",
+    "d": "Scansione prima del contatto con gli asset"
+   },
+   {
+    "h": "Portatili di manutenzione",
+    "d": "Dedicati, aggiornati, mai usati per navigare"
+   },
+   {
+    "h": "Dispositivi dei fornitori",
+    "d": "Verifica preventiva o PC dell'asset owner"
+   },
+   {
+    "h": "Urgenza operativa",
+    "d": "Non giustifica collegamenti senza controlli"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s015",
+  "layout": "piramide",
+  "kicker": "Caso pratico",
+  "titolo": "Tre livelli contro il software non autorizzato",
+  "intro": "Nel caso di HMI, server e workstation autorizzata, la protezione efficace nasce dalla combinazione di tre livelli complementari: esecuzione ammessa, strumenti compatibili e ingresso fisico controllato.",
+  "livelli": [
+   {
+    "h": "Esecuzione autorizzata",
+    "d": "Allowlist su HMI e server"
+   },
+   {
+    "h": "Protezione compatibile",
+    "d": "Antimalware supportato e aggiornamenti provati"
+   },
+   {
+    "h": "Ingresso fisico controllato",
+    "d": "Scansione supporti, USB bloccate, portatili dedicati"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s016",
+  "layout": "cards",
+  "kicker": "Accesso remoto",
+  "titolo": "Teleassistenza utile solo se resta sotto controllo",
+  "intro": "Il collegamento remoto può essere necessario, ma diventa pericoloso quando nasce per comodità e resta aperto. La differenza sta nel trattarlo come attività autorizzata, limitata e osservabile.",
+  "cards": [
+   {
+    "h": "Serve davvero",
+    "d": "Diagnosi e supporto specialistico a distanza"
+   },
+   {
+    "h": "Rischio tipico",
+    "d": "Collegamenti permanenti lasciati socchiusi"
+   },
+   {
+    "h": "Logica corretta",
+    "d": "Funzione attivata su richiesta concreta"
+   },
+   {
+    "h": "Domande chiave",
+    "d": "Chi, perché, quale asset, per quanto tempo"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s017",
+  "layout": "numeri",
+  "kicker": "Procedura",
+  "titolo": "I cinque passaggi dell'accesso remoto",
+  "intro": "Una procedura chiara trasforma la teleassistenza da scorciatoia tecnica a intervento governato. Ogni passaggio riduce una parte diversa del rischio: ingresso, percorso, identità, portata e durata.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Richiesta con ticket e approvazione",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "VPN con autenticazione a più fattori",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Passaggio da jump host in DMZ",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Perimetro e durata strettamente limitati",
+    "d": ""
+   },
+   {
+    "n": "5",
+    "h": "Account personale del tecnico",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s018",
+  "layout": "evidenza",
+  "kicker": "Controllo",
+  "titolo": "Supervisione e registrazione chiudono il cerchio",
+  "eyebrow": "",
+  "testo": "Dopo approvazione, VPN, MFA e jump host, restano i controlli che rendono l'intervento davvero leggibile. Supervisione, registrazione e chiusura finale distinguono una sessione governata da un accesso semplicemente concesso.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m03_s019",
+  "layout": "esercizio",
+  "kicker": "Esercizio guidato",
+  "ref": "Prova tu",
+  "titolo": "Prova tu",
+  "intro": "Il costruttore della linea chiede di lasciare sempre attivo il proprio accesso remoto «per intervenire più in fretta». Che cosa si risponde?",
+  "campi": [
+   {
+    "h": "La tua risposta",
+    "tipo": "scelta",
+    "opzioni": [
+     "L’accesso si attiva su richiesta approvata, per l’asset e il tempo necessari, e si chiude a fine intervento",
+     "Va bene, purché la password sia lunga",
+     "Va bene, purché il collegamento avvenga di notte",
+     "L’accesso remoto è vietato in ogni caso"
+    ],
+    "giuste": [
+     "L’accesso si attiva su richiesta approvata, per l’asset e il tempo necessari, e si chiude a fine intervento"
+    ],
+    "spiega": "L’accesso remoto non si vieta: si governa, con attivazione su richiesta, limiti di tempo e di perimetro."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s020",
+  "layout": "esercizio",
+  "kicker": "Verifica",
+  "ref": "Prova tu",
+  "titolo": "Prova tu: valuta gli accessi remoti",
+  "intro": "Per ogni situazione indica se è conforme alla procedura di accesso remoto.",
+  "colonne": 2,
+  "campi": [
+   {
+    "h": "Il tecnico del fornitore si collega con VPN e autenticazione a più fattori, passando dal jump host in DMZ",
+    "tipo": "scelta",
+    "opzioni": [
+     "Conforme alla procedura",
+     "Non conforme"
+    ],
+    "giuste": [
+     "Conforme alla procedura"
+    ],
+    "spiega": "Il tecnico del fornitore si collega con VPN e autenticazione a più fattori, passando dal jump host in DMZ: Conforme alla procedura."
+   },
+   {
+    "h": "L’accesso è richiesto con ticket ed è limitato al solo asset oggetto di intervento",
+    "tipo": "scelta",
+    "opzioni": [
+     "Conforme alla procedura",
+     "Non conforme"
+    ],
+    "giuste": [
+     "Conforme alla procedura"
+    ],
+    "spiega": "L’accesso è richiesto con ticket ed è limitato al solo asset oggetto di intervento: Conforme alla procedura."
+   },
+   {
+    "h": "La sessione è registrata, supervisionata da personale interno e chiusa a fine intervento",
+    "tipo": "scelta",
+    "opzioni": [
+     "Conforme alla procedura",
+     "Non conforme"
+    ],
+    "giuste": [
+     "Conforme alla procedura"
+    ],
+    "spiega": "La sessione è registrata, supervisionata da personale interno e chiusa a fine intervento: Conforme alla procedura."
+   },
+   {
+    "h": "Un modem 4G è installato dal manutentore direttamente nel quadro del PLC",
+    "tipo": "scelta",
+    "opzioni": [
+     "Conforme alla procedura",
+     "Non conforme"
+    ],
+    "giuste": [
+     "Non conforme"
+    ],
+    "spiega": "Un modem 4G è installato dal manutentore direttamente nel quadro del PLC: Non conforme."
+   },
+   {
+    "h": "Un programma di desktop remoto gratuito resta attivo sulla HMI",
+    "tipo": "scelta",
+    "opzioni": [
+     "Conforme alla procedura",
+     "Non conforme"
+    ],
+    "giuste": [
+     "Non conforme"
+    ],
+    "spiega": "Un programma di desktop remoto gratuito resta attivo sulla HMI: Non conforme."
+   },
+   {
+    "h": "L’account del fornitore è condiviso tra tutti i suoi tecnici",
+    "tipo": "scelta",
+    "opzioni": [
+     "Conforme alla procedura",
+     "Non conforme"
+    ],
+    "giuste": [
+     "Non conforme"
+    ],
+    "spiega": "L’account del fornitore è condiviso tra tutti i suoi tecnici: Non conforme."
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s021",
+  "layout": "tabella",
+  "kicker": "Struttura",
+  "titolo": "Dieci anelli del collegamento governato",
+  "cols": [
+   "1-5",
+   "Controllo",
+   "6-10",
+   "Controllo"
+  ],
+  "righe": [
+   [
+    "1",
+    "Richiesta motivata",
+    "6",
+    "Tempo definito"
+   ],
+   [
+    "2",
+    "Approvazione interna",
+    "7",
+    "Identità personale"
+   ],
+   [
+    "3",
+    "VPN + MFA",
+    "8",
+    "Supervisione interna"
+   ],
+   [
+    "4",
+    "Jump host in DMZ",
+    "9",
+    "Registrazione sessione"
+   ],
+   [
+    "5",
+    "Solo asset autorizzato",
+    "10",
+    "Chiusura tecnica e organizzativa"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s022",
+  "layout": "cards",
+  "kicker": "Procedura",
+  "titolo": "Cinque elementi della richiesta approvata",
+  "intro": "La richiesta definisce l’intervento prima della tecnica. Se è vaga, si allargano accessi e ambiguità; se è chiara, delimita scopo, impatto operativo e distinzione tra diagnosi e modifica.",
+  "cards": [
+   {
+    "h": "Motivo",
+    "d": "Problema o attività prevista"
+   },
+   {
+    "h": "Asset coinvolto",
+    "d": "Componente preciso, non area generica"
+   },
+   {
+    "h": "Finestra temporale",
+    "d": "Quando e per quanto"
+   },
+   {
+    "h": "Tecnico atteso",
+    "d": "Fornitore e persona incaricata"
+   },
+   {
+    "h": "Presenza interna",
+    "d": "Referente che segue la sessione"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s023",
+  "layout": "ciclo",
+  "kicker": "Identità",
+  "titolo": "Tre pilastri dell’identità forte",
+  "intro": "Aprire un canale sicuro non basta: devi sapere chi lo usa davvero. VPN, autenticazione a più fattori e account personali lavorano insieme per rendere l’accesso governabile.",
+  "ciclo": false,
+  "centro": "Sapere chi entra davvero",
+  "nodi": [
+   {
+    "h": "VPN",
+    "d": "Percorso previsto e controllato"
+   },
+   {
+    "h": "Autenticazione a più fattori",
+    "d": "Una password non basta"
+   },
+   {
+    "h": "Account personali",
+    "d": "Tracciabilità e revoche selettive"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s024",
+  "layout": "organigramma",
+  "kicker": "Perimetro",
+  "titolo": "Tre limiti del perimetro tecnico",
+  "intro": "Dopo richiesta e identità, il controllo vero riguarda dove può arrivare il tecnico e per quanto tempo. Perimetro tecnico significa percorso ordinato, bersaglio preciso e durata strettamente necessaria.",
+  "radice": {
+   "h": "Perimetro tecnico governato",
+   "d": "Dove arriva il tecnico e per quanto"
+  },
+  "rami": [
+   {
+    "h": "Jump host in DMZ",
+    "d": "Transito controllato, niente accessi diretti",
+    "voci": []
+   },
+   {
+    "h": "Solo asset coinvolto",
+    "d": "Bersaglio preciso, niente espansioni",
+    "voci": []
+   },
+   {
+    "h": "Durata definita",
+    "d": "Finestra necessaria, poi chiusura",
+    "voci": []
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s025",
+  "layout": "cards",
+  "kicker": "Sessione",
+  "titolo": "Tre leve durante la sessione remota",
+  "intro": "Quando la sessione è attiva, l’accesso produce effetti reali sull’impianto. Per questo servono tre leve simultanee: presenza interna, chiarezza operativa e una traccia oggettiva di quanto accade.",
+  "cards": [
+   {
+    "h": "Supervisione interna",
+    "d": "Collega la sessione al processo reale"
+   },
+   {
+    "h": "Dialogo operativo",
+    "d": "Ogni passaggio significativo viene dichiarato"
+   },
+   {
+    "h": "Registrazione della sessione",
+    "d": "Ricostruisce azioni, tempi e impatti"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s026",
+  "layout": "numeri",
+  "kicker": "Rischi",
+  "titolo": "Quattro scorciatoie che aprono varchi",
+  "intro": "Nascono per comodità o urgenza, ma svuotano la procedura. Il risultato è sempre simile: un intervento pensato come temporaneo diventa esposizione continua dentro il perimetro industriale.",
+  "numeri": [
+   {
+    "n": "1",
+    "h": "Modem o router installato nel quadro",
+    "d": ""
+   },
+   {
+    "n": "2",
+    "h": "Desktop remoto lasciato attivo sulla HMI",
+    "d": ""
+   },
+   {
+    "n": "3",
+    "h": "Account fornitore condiviso tra tecnici",
+    "d": ""
+   },
+   {
+    "n": "4",
+    "h": "Accesso temporaneo lasciato aperto",
+    "d": ""
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s027",
+  "layout": "flusso",
+  "kicker": "Caso operativo",
+  "titolo": "Pastificio Matese: teleassistenza sotto controllo",
+  "intro": "Il caso mostra come la teleassistenza resti utile senza perdere governo. La differenza non sta nella disponibilità del fornitore, ma nella sequenza di regole applicate durante tutto l’intervento.",
+  "passi": [
+   {
+    "h": "Richiesta iniziale",
+    "d": "Problema, asset e finestra compatibile"
+   },
+   {
+    "h": "Diagnosi limitata",
+    "d": "Log e comunicazioni, senza modifiche"
+   },
+   {
+    "h": "Accesso nominativo",
+    "d": "VPN, MFA, jump host, soli asset necessari"
+   },
+   {
+    "h": "Cambio autorizzato",
+    "d": "Modifica solo dopo conferma interna"
+   },
+   {
+    "h": "Chiusura e verifica",
+    "d": "Sessione registrata, canale chiuso, storia aggiornata"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s028",
+  "layout": "tabella",
+  "kicker": "Esercizio guidato",
+  "titolo": "Cinque richieste, cinque segnali da leggere",
+  "cols": [
+   "Richiesta",
+   "Segnale da leggere"
+  ],
+  "righe": [
+   [
+    "Accesso urgente alla linea impasti per verifiche varie",
+    "Motivo generico, asset non preciso, perimetro troppo ampio"
+   ],
+   [
+    "HMI linea due, 20-21, blocco stampa etichette",
+    "Richiesta solida: obiettivo, finestra, tecnico, supervisione"
+   ],
+   [
+    "Accesso disponibile per una settimana",
+    "Finestra troppo larga: servono aperture separate"
+   ],
+   [
+    "Log server dati e visibilità anche workstation",
+    "Perimetro allargato in anticipo, da non concedere"
+   ],
+   [
+    "Uno dei reperibili con account condiviso",
+    "Identità personale assente, account non accettabile"
+   ]
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s029",
+  "layout": "confronto",
+  "kicker": "Controlli di contorno",
+  "titolo": "Verifiche prima e dopo la sessione",
+  "intro": "Il governo dell'accesso remoto non coincide con il solo collegamento attivo: la qualità della procedura si vede nelle conferme prima dell'apertura e nei controlli subito dopo la chiusura.",
+  "a": {
+   "h": "Prima dell'apertura",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Richiesta ancora valida"
+    },
+    {
+     "d": "Tecnico realmente identificato"
+    },
+    {
+     "d": "Asset, limiti e percorso confermati"
+    },
+    {
+     "d": "Presenza interna disponibile"
+    }
+   ]
+  },
+  "b": {
+   "h": "Dopo la chiusura",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Canale davvero disattivato"
+    },
+    {
+     "d": "Esito, osservazioni e modifiche sintetizzati"
+    },
+    {
+     "d": "Eventi rilevanti coerenti"
+    },
+    {
+     "d": "Nuovo bisogno, nuova attivazione"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m03_s030",
+  "layout": "timeline",
+  "kicker": "Riepilogo modulo",
+  "titolo": "Cinque passaggi verso il checkpoint",
+  "intro": "Il percorso del modulo converge in una catena coerente: ridurre l'esposizione, stabilizzare le configurazioni, governare le identità, controllare gli strumenti e rendere la teleassistenza osservabile e limitata.",
+  "tappe": [
+   {
+    "t": "01",
+    "h": "Hardening",
+    "d": "Attivo solo ciò che serve davvero"
+   },
+   {
+    "t": "02",
+    "h": "Baseline sicura",
+    "d": "Eccezioni motivate, temporanee, riapplicate"
+   },
+   {
+    "t": "03",
+    "h": "Account e ruoli",
+    "d": "Nominativi, minimo privilegio, emergenze gestite"
+   },
+   {
+    "t": "04",
+    "h": "Malware e supporti",
+    "d": "Applicazioni ammesse, scansione, portatili controllati"
+   },
+   {
+    "t": "05",
+    "h": "Accesso remoto controllato",
+    "d": "Ticket, VPN, MFA, jump host, chiusura certa"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s031",
+  "layout": "evidenza",
+  "kicker": "Principio operativo",
+  "titolo": "Urgenza ricorrente, accesso sempre temporaneo",
+  "eyebrow": "",
+  "testo": "Quando il guasto ritorna, la tentazione è trasformare la comodità del collegamento in permanenza del canale. La soluzione professionale è preparare più finestre, non lasciare aperto l'ingresso.",
+  "dark": true
+ },
+ {
+  "id": "fadcyb02_m03_s032",
+  "layout": "organigramma",
+  "kicker": "Ruoli interni",
+  "titolo": "Chi governa davvero la sessione remota",
+  "intro": "La procedura regge solo se le responsabilità sono esplicite: approvare, seguire, contestualizzare e autorizzare i cambi di scopo sono compiti distinti, non zone grigie da riempire nell'urgenza.",
+  "radice": {
+   "h": "Sessione remota governata",
+   "d": "Responsabilità chiare prima, durante e al cambio di scopo"
+  },
+  "rami": [
+   {
+    "h": "Approva l'intervento",
+    "d": "Valuta necessità, finestra e asset",
+    "voci": [
+     "Priorità produttive",
+     "Vincoli operativi",
+     "Rischio accettabile"
+    ]
+   },
+   {
+    "h": "Segue la sessione",
+    "d": "Accompagna il tecnico esterno",
+    "voci": [
+     "Legge le azioni",
+     "Controlla il perimetro",
+     "Ferma rischi inattesi"
+    ]
+   },
+   {
+    "h": "Porta il contesto di processo",
+    "d": "Operatore o figura di turno",
+    "voci": [
+     "Sintomi sul campo",
+     "Sequenze e tempi",
+     "Effetti visibili delle prove"
+    ]
+   },
+   {
+    "h": "Autorizza i cambi di scopo",
+    "d": "Decide il passaggio da diagnosi a modifica",
+    "voci": [
+     "Via libera esplicito",
+     "Decisione non ambigua"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s033",
+  "layout": "cards",
+  "kicker": "Preparazione preventiva",
+  "titolo": "Le regole da chiarire coi fornitori",
+  "intro": "Molti attriti nascono troppo tardi, quando il guasto è già aperto. Per questo il controllo migliore si costruisce prima, definendo identità, percorso, strumenti e aggiornamento delle persone autorizzate.",
+  "cards": [
+   {
+    "h": "Identità e account",
+    "d": "Tecnici nominati, niente credenziali condivise"
+   },
+   {
+    "h": "Percorso e finestra",
+    "d": "VPN controllata, tempi autorizzati, mai disponibilità continua"
+   },
+   {
+    "h": "Strumenti e file",
+    "d": "PC ammessi, verifiche, trasferimenti e supporti regolati"
+   },
+   {
+    "h": "Aggiornamento delle persone",
+    "d": "Quando cambia il tecnico, cambia l'abilitazione"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s034",
+  "layout": "punti",
+  "kicker": "Memoria minima",
+  "titolo": "Le sette tracce minime della sessione",
+  "intro": "Per ricostruire davvero un intervento remoto non servono dossier complessi: servono sette informazioni essenziali, abbastanza precise da leggere la sessione come evento governato e non come ricordo dei presenti.",
+  "punti": [
+   {
+    "h": "Motivo dell'accesso",
+    "d": "Problema specifico o attività autorizzata"
+   },
+   {
+    "h": "Asset coinvolto",
+    "d": "Componente preciso raggiunto"
+   },
+   {
+    "h": "Richiesta e approvazione",
+    "d": "Chi ha chiesto e chi ha autorizzato"
+   },
+   {
+    "h": "Tecnico esterno",
+    "d": "Identità della persona collegata"
+   },
+   {
+    "h": "Apertura e chiusura",
+    "d": "Orari reali della sessione"
+   },
+   {
+    "h": "Osservato e modificato",
+    "d": "Letture separate dalle azioni"
+   },
+   {
+    "h": "Esito e seguito",
+    "d": "Risultato dichiarato e attività aperte"
+   }
+  ]
+ },
+ {
+  "id": "fadcyb02_m03_s035",
+  "layout": "confronto",
+  "kicker": "Scenario realistico",
+  "titolo": "Cosa puoi tenere, cosa devi correggere",
+  "intro": "Uno scenario misto va valutato nell'insieme: alcuni elementi sono utili, ma non compensano identità deboli, perimetri troppo larghi o finestre che trasformano un'urgenza in esposizione prolungata.",
+  "a": {
+   "h": "Elementi utilizzabili",
+   "sub": "",
+   "punti": [
+    {
+     "d": "VPN sul percorso di accesso"
+    },
+    {
+     "d": "Fornitore reperibile rapidamente"
+    },
+    {
+     "d": "Operatore utile per il contesto"
+    }
+   ]
+  },
+  "b": {
+   "h": "Condizioni da imporre",
+   "sub": "",
+   "punti": [
+    {
+     "d": "Tecnico nominato, non account condiviso"
+    },
+    {
+     "d": "Perimetro limitato all'asset interessato"
+    },
+    {
+     "d": "Finestra chiusa a fine intervento"
+    },
+    {
+     "d": "Supervisione tecnica interna o sola osservazione"
+    }
+   ]
+  }
+ },
+ {
+  "id": "fadcyb02_m03_s036",
+  "layout": "chiusura",
+  "kicker": "Da portare al checkpoint",
+  "titolo": "La mappa essenziale dell'accesso remoto",
+  "modNum": "03",
+  "punti": [
+   {
+    "h": "Chiedi il perché preciso",
+    "d": "Motivo reale e asset esatto prima di aprire"
+   },
+   {
+    "h": "Lega l'accesso a persone e percorso",
+    "d": "Account personale, VPN, MFA, jump host"
+   },
+   {
+    "h": "Tieni stretto perimetro, tempo e presidio",
+    "d": "Solo ciò che serve, per quanto serve, con supervisione"
+   },
+   {
+    "h": "Pretendi una sessione osservabile e reversibile",
+    "d": "Sai cosa è successo e il canale si chiude davvero"
+   }
+  ],
+  "prossimo": {
+   "modulo": "04",
+   "titolo": "Monitoraggio, registri di evento e rilevamento"
+  }
+ }
+]

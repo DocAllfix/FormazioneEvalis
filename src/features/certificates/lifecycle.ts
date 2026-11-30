@@ -20,6 +20,8 @@ import { dataNascitaLeggibile, lucchettoAnagrafica } from "./anagrafica";
 import { isReadyForCertificate } from "./readiness";
 import { buildCertificatePdf } from "./pdf";
 import { buildAttestatoEvalisPdf } from "./attestato-evalis-pdf";
+import { buildAttestatoFrequenzaProfittoPdf, CORSI_FREQUENZA_PROFITTO } from "./attestato-frequenza-profitto-pdf";
+import { COMPANY } from "@/lib/legal/company";
 import {
   destinatarioCommittente,
   mailAccreditatoUtente,
@@ -193,6 +195,8 @@ type DatiCompleti = DatiCertificato & {
   enrollmentId: string;
   ownerId: string;
   accreditatoNumero: string | null;
+  /** slug del corso: sceglie il modello del provvisorio (CORSI_FREQUENZA_PROFITTO) */
+  courseSlug: string | null;
 };
 
 /** Tutto ciò che serve a PDF, mail e controlli di un certificato. null se non visibile/inesistente. */
@@ -215,6 +219,7 @@ async function datiCertificato(certificateId: string, ctx: TenantCtx): Promise<D
         learnerEmail: user.email,
         courseTitle: course.title,
         courseId: course.id,
+        courseSlug: course.slug,
         requiredMinutes: course.requiredMinutes,
         soloEvalis: course.attestatoSoloEvalis,
         codiceFiscale: sql<string | null>`coalesce(${certificate.codiceFiscale}, ${anagraficaCertificato.codiceFiscale})`,
@@ -256,11 +261,35 @@ async function datiCertificato(certificateId: string, ctx: TenantCtx): Promise<D
       dataNascita: r.dataNascita,
       luogoNascita: r.luogoNascita,
       soloEvalis: r.soloEvalis,
+      courseSlug: r.courseSlug,
     };
   });
 }
 
-function pdfProvvisorio(d: DatiCertificato): Promise<Uint8Array> {
+function pdfProvvisorio(d: DatiCompleti): Promise<Uint8Array> {
+  // i corsi col modello del committente (FAD-CYB, 30/11/2026): il provvisorio porta le diciture del suo
+  // fac-simile «Attestato di frequenza e profitto»; il certificato accreditato CERTIS segue come sempre
+  const modello = d.courseSlug ? CORSI_FREQUENZA_PROFITTO[d.courseSlug] : undefined;
+  if (modello) {
+    const nascita = d.luogoNascita && d.dataNascita ? `nato/a a ${d.luogoNascita} il ${dataNascitaLeggibile(d.dataNascita)}` : "";
+    const cf = d.codiceFiscale ? `C.F. ${d.codiceFiscale}` : "";
+    return buildAttestatoFrequenzaProfittoPdf({
+      learnerName: d.learnerName,
+      nascita: [nascita, cf].filter(Boolean).join(" – ") || undefined,
+      courseTitle: d.courseTitle,
+      codiceCorso: modello.codice,
+      contenuti: modello.contenuti,
+      prerequisito: modello.prerequisito,
+      durataMinuti: d.requiredMinutes,
+      punteggio: d.punteggio,
+      soglia: modello.soglia,
+      issuedAt: d.completatoIl,
+      number: d.number,
+      verifyUrl: d.verifyUrl,
+      luogo: "Aversa (CE)",
+      ente: `${COMPANY.legalName.toUpperCase()} – Aversa (CE) – www.${COMPANY.site}`,
+    });
+  }
   return buildCertificatePdf({
     learnerName: d.learnerName,
     courseTitle: d.courseTitle,

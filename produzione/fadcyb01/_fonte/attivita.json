@@ -1,0 +1,227 @@
+[
+  {
+    "modulo": "m01",
+    "dopoSlide": 8,
+    "tipo": "cls",
+    "titolo": "Esercitazione: componenti e livelli",
+    "consegna": "Assegna ogni componente al livello del modello di riferimento in cui si colloca.",
+    "categorie": [
+      "Livello 0 – Processo",
+      "Livello 1 – Controllo",
+      "Livello 2 – Supervisione",
+      "Livello 3 – Gestione operativa",
+      "Livello 4 – Enterprise"
+    ],
+    "voci": [
+      [
+        "Sensore di temperatura dell’essiccatoio",
+        0
+      ],
+      [
+        "Valvola motorizzata di dosaggio",
+        0
+      ],
+      [
+        "PLC della linea di confezionamento",
+        1
+      ],
+      [
+        "Server SCADA di stabilimento",
+        2
+      ],
+      [
+        "Pannello HMI a bordo linea",
+        2
+      ],
+      [
+        "Sistema MES di pianificazione della produzione",
+        3
+      ],
+      [
+        "ERP aziendale",
+        4
+      ]
+    ],
+    "commento": "Hai collocato correttamente i componenti: è il primo passo per ragionare su zone e flussi."
+  },
+  {
+    "modulo": "m02",
+    "dopoSlide": 7,
+    "tipo": "cls",
+    "titolo": "Esercitazione: chi fa che cosa",
+    "consegna": "Assegna ogni attività al ruolo che ne è responsabile.",
+    "categorie": [
+      "Asset owner",
+      "Fornitore di servizi",
+      "Fornitore di prodotto"
+    ],
+    "voci": [
+      [
+        "Definisce e gestisce il programma di sicurezza dell’impianto",
+        0
+      ],
+      [
+        "Approva il rischio tollerabile e i livelli di sicurezza obiettivo",
+        0
+      ],
+      [
+        "Progetta e mette in servizio la soluzione di automazione presso il cliente",
+        1
+      ],
+      [
+        "Esegue la manutenzione dell’impianto in base a un contratto di servizio",
+        1
+      ],
+      [
+        "Sviluppa il PLC secondo un ciclo di vita di sviluppo sicuro",
+        2
+      ],
+      [
+        "Dichiara le capacità di sicurezza del componente che vende",
+        2
+      ]
+    ],
+    "commento": "La chiarezza dei ruoli è la base per scrivere requisiti e contratti."
+  },
+  {
+    "modulo": "m03",
+    "dopoSlide": 8,
+    "tipo": "cls",
+    "titolo": "Esercitazione: SL-T, SL-C o SL-A",
+    "consegna": "Indica a quale tipo di livello di sicurezza si riferisce ogni affermazione.",
+    "categorie": [
+      "SL-T (obiettivo)",
+      "SL-C (capacità)",
+      "SL-A (raggiunto)"
+    ],
+    "voci": [
+      [
+        "Livello che l’asset owner richiede per una zona dopo la valutazione del rischio",
+        0
+      ],
+      [
+        "Valore inserito nella specifica dei requisiti di cybersecurity",
+        0
+      ],
+      [
+        "Livello che un componente può soddisfare se configurato correttamente",
+        1
+      ],
+      [
+        "Valore riportato nella documentazione del fornitore del PLC",
+        1
+      ],
+      [
+        "Livello effettivamente ottenuto dalla zona in esercizio",
+        2
+      ],
+      [
+        "Risultato di una verifica sul campo dopo la messa in servizio",
+        2
+      ]
+    ],
+    "commento": "Distinguere i tre tipi evita l’errore più comune: credere che un componente «SL 3» renda «SL 3» l’impianto."
+  },
+  {
+    "modulo": "m04",
+    "dopoSlide": 7,
+    "tipo": "cls",
+    "titolo": "Esercitazione: misure e requisiti fondamentali",
+    "consegna": "Assegna ogni misura al requisito fondamentale a cui contribuisce in modo principale.",
+    "categorie": [
+      "FR 1 – Identificazione e autenticazione",
+      "FR 2 – Controllo d’uso",
+      "FR 3 – Integrità del sistema",
+      "FR 4 – Riservatezza dei dati",
+      "FR 5 – Flusso dati ristretto",
+      "FR 6 – Risposta agli eventi",
+      "FR 7 – Disponibilità delle risorse"
+    ],
+    "voci": [
+      [
+        "Autenticazione a più fattori per l’accesso remoto",
+        0
+      ],
+      [
+        "Profili operatore e manutentore con permessi diversi",
+        1
+      ],
+      [
+        "Verifica dell’integrità del firmware prima dell’installazione",
+        2
+      ],
+      [
+        "Cifratura dei file di ricetta scambiati con l’ERP",
+        3
+      ],
+      [
+        "Firewall tra zona uffici e zona di supervisione",
+        4
+      ],
+      [
+        "Raccolta centralizzata dei registri di evento",
+        5
+      ],
+      [
+        "Backup periodico e gruppo di continuità del server SCADA",
+        6
+      ]
+    ],
+    "commento": "Ricondurre ogni misura a un requisito fondamentale aiuta a vedere dove la protezione è scoperta."
+  },
+  {
+    "modulo": "m05",
+    "dopoSlide": 7,
+    "tipo": "ord",
+    "titolo": "Esercitazione: ordina i passi della valutazione",
+    "consegna": "Metti in ordine i sette passi del processo della parte 3-2, dal primo all’ultimo.",
+    "voci": [
+      "Identificare il sistema in esame",
+      "Eseguire la valutazione iniziale del rischio",
+      "Suddividere il sistema in zone e condotti",
+      "Confrontare il rischio iniziale con quello tollerabile",
+      "Eseguire la valutazione dettagliata del rischio",
+      "Documentare requisiti, ipotesi e vincoli",
+      "Ottenere l’approvazione dell’asset owner"
+    ],
+    "commento": "La sequenza porta dal perimetro alla specifica approvata."
+  },
+  {
+    "modulo": "m06",
+    "dopoSlide": 6,
+    "tipo": "pick",
+    "titolo": "Esercitazione: le responsabilità dell’asset owner",
+    "consegna": "Seleziona solo le attività di cui è responsabile l’asset owner.",
+    "voci": [
+      [
+        "Definire politiche, ruoli e rischio tollerabile",
+        true
+      ],
+      [
+        "Gestire account e accessi durante l’esercizio dell’impianto",
+        true
+      ],
+      [
+        "Mantenere aggiornato l’inventario degli asset",
+        true
+      ],
+      [
+        "Definire i requisiti di sicurezza nei contratti con i fornitori",
+        true
+      ],
+      [
+        "Correggere le vulnerabilità nel firmware del PLC",
+        false
+      ],
+      [
+        "Pubblicare i bollettini di sicurezza del prodotto",
+        false
+      ],
+      [
+        "Garantire il ciclo di sviluppo sicuro del componente",
+        false
+      ]
+    ],
+    "commento": "Correzione del firmware, bollettini e sviluppo sicuro sono compiti del fornitore di prodotto."
+  }
+]
