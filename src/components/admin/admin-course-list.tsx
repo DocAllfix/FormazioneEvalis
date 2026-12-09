@@ -10,14 +10,10 @@ import { Check, Loader2, X } from "lucide-react";
 import { setCoursePublishedAction } from "@/features/courses/authoring-actions";
 import { setCoursePrice, removeCoursePrice, setCourseCategory } from "@/features/billing/pricing";
 import type { AdminCourse } from "@/features/courses/admin-catalog";
+import { CATEGORIE } from "@/features/catalog/categorie";
 
-const CATEGORIES = [
-  { value: "auditor", label: "Auditor ISO" },
-  { value: "ai", label: "Intelligenza Artificiale" },
-  { value: "mestieri", label: "Mestieri" },
-  { value: "bancario", label: "Bancario" },
-  { value: "sicurezza", label: "Sicurezza" },
-];
+// categorie da categorie.ts: le stesse del sito e del catalogo (09/12/2026)
+const CATEGORIES = CATEGORIE.map((c) => ({ value: c.id, label: c.label }));
 
 function hoursLabel(c: AdminCourse): string {
   if (c.durationHours && c.durationHours > 0) return `${c.durationHours} ore`;

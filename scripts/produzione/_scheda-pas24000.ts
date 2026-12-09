@@ -15,7 +15,7 @@ const SCHEDA = {
   description:
     "Il percorso completo sul sistema di gestione sociale secondo la specifica PAS 24000:2022: dal quadro internazionale ed europeo alla struttura della specifica, alla leadership e alla partecipazione dei lavoratori, alla valutazione dei rischi e alla due diligence sui diritti umani, fino ai requisiti minimi dell'Annex A su lavoro forzato e minorile, libertà di associazione, salute e sicurezza, orario, retribuzione, reclami ed etica, alla filiera, agli indicatori, all'audit interno e alla certificazione accreditata. Con un caso aziendale che accompagna tutte le dieci unità.",
   durationHours: 24,
-  category: "manageriale",
+  category: "sociale",
   imageUrl: "/covers/fadpas24000.webp",
   program: JSON.parse(readFileSync("produzione/fadpas24000/_programma-catalogo.json", "utf8")) as { title: string; summary: string }[],
 };

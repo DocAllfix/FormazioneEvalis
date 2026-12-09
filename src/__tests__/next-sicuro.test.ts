@@ -65,6 +65,9 @@ describe("fineLancio", () => {
     // passata la scadenza riparte sul mese dopo: novembre ha 30 giorni
     expect(iso(fineLancio(Date.parse("2026-10-31T23:00:00Z")))).toBe("2026-11-30T22:59:59.000Z");
     expect(iso(fineLancio(Date.parse("2027-02-10T08:00:00Z")))).toBe("2027-02-28T22:59:59.000Z");
+    // proroga del 09/12/2026: a dicembre e a gennaio il lancio scade il 31 gennaio
+    expect(iso(fineLancio(Date.parse("2026-12-09T10:00:00Z")))).toBe("2027-01-31T22:59:59.000Z");
+    expect(iso(fineLancio(Date.parse("2027-01-20T10:00:00Z")))).toBe("2027-01-31T22:59:59.000Z");
     // marzo: a fine mese è ora legale (CEST, +02:00)
     expect(iso(fineLancio(Date.parse("2027-03-15T08:00:00Z")))).toBe("2027-03-31T21:59:59.000Z");
   });

@@ -10,21 +10,15 @@ import {
   SheetClose,
 } from "@/components/ui/sheet";
 import { useSession } from "@/lib/auth/client";
+import { CATEGORIE } from "@/features/catalog/categorie";
 
 const navLinks = [
   { label: "Per le aziende", to: "/aziende" },
   { label: "Verifica certificato", href: "/#verifica" },
 ];
 
-const certAreas = [
-  {
-    title: "Auditor ISO",
-    desc: "9001, 14001, 45001, 27001, 22000, 50001",
-    href: "/#catalogo",
-  },
-  { title: "Intelligenza Artificiale", desc: "Claude AI operativo e avanzato", href: "/#catalogo" },
-  { title: "Energia e sostenibilità", desc: "ESG Manager, Energy Manager e altri", href: "/#catalogo" },
-];
+// voci del menu Corsi: tutte le categorie del catalogo (categorie.ts), ognuna apre il catalogo già filtrato
+const certAreas = CATEGORIE.map((c) => ({ title: c.label, desc: c.desc, href: `/catalogo#${c.id}` }));
 
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -68,8 +62,8 @@ export default function SiteHeader() {
               Corsi
               <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
-            <div className="absolute top-full left-0 pt-3 w-72">
-              <div className="bg-white rounded-xl border border-[#EAE4DB] shadow-[0_12px_32px_rgba(26,18,9,0.12)] p-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200">
+            <div className="absolute top-full left-0 pt-3 w-[560px]">
+              <div className="bg-white rounded-xl border border-[#EAE4DB] shadow-[0_12px_32px_rgba(26,18,9,0.12)] p-2 grid grid-cols-2 gap-0.5 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200">
                 {certAreas.map((area) => (
                   <a
                     key={area.title}

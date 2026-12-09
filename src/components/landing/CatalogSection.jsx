@@ -6,6 +6,7 @@ import ScrollReveal from "./ScrollReveal";
 import { PrezzoCorso, hasLaunchPrice } from "@/components/catalog/prezzo-corso";
 import { ScadenzaLancio } from "@/components/catalog/scadenza-lancio";
 import { registratiPer } from "@/lib/next-sicuro";
+import { CATEGORIE, etichettaCategoria } from "@/features/catalog/categorie";
 
 const areas = [
   {
@@ -122,53 +123,27 @@ function badgeFor(course) {
   return m ? `ISO ${m[0]}` : "Corso";
 }
 
-/** @param {{ auditorCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], aiCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], managerialiCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], mestieriCourses?: import("@/features/catalog/vetrina").VetrinaCourse[] }} props */
-export default function CatalogSection({ auditorCourses = [], aiCourses = [], managerialiCourses = [], mestieriCourses = [] }) {
-  const [activeArea, setActiveArea] = useState("auditor");
-  // l'area mestieri compare solo con almeno un corso pubblicato: nessuna scheda statica di ripiego
-  const aree = mestieriCourses.length ? [...areas, { id: "mestieri", label: "Mestieri e professioni", cards: [] }] : areas;
-  const current = aree.find((a) => a.id === activeArea);
+// badge di card: sigla ISO per gli auditor, livello per l'IA, l'area per gli altri
+function badgeCorso(c) {
+  if (c.category === "auditor") return badgeFor(c);
+  if (c.category === "ai") return c.slug.includes("operativo") ? "Base" : c.slug.includes("avanzato") ? "Avanzato" : "IA";
+  return etichettaCategoria(c.category);
+}
+
+/** @param {{ corsi?: import("@/features/catalog/vetrina").VetrinaCourse[] }} props */
+export default function CatalogSection({ corsi = [] }) {
+  // categorie con almeno un corso pubblicato (categorie.ts); senza DB resta la vetrina statica di ripiego
+  const aree = corsi.length
+    ? CATEGORIE.filter((cat) => corsi.some((c) => c.category === cat.id)).map((cat) => ({ ...cat, cards: [] }))
+    : areas;
+  const [activeArea, setActiveArea] = useState(aree[0]?.id ?? "auditor");
+  const current = aree.find((a) => a.id === activeArea) ?? aree[0];
   // la scadenza si mostra solo se c'è davvero almeno un corso a prezzo di lancio
-  const inLancio = [...auditorCourses, ...aiCourses, ...managerialiCourses, ...mestieriCourses].some(hasLaunchPrice);
-  // aree auditor/ai: corsi reali dal DB quando disponibili (fallback alla lista statica)
-  const dbAuditorCards = auditorCourses.map((c) => ({
-    name: c.title.split("—")[0].trim(),
-    badge: badgeFor(c),
-    line: c.description,
-    slug: c.slug,
-    ...prezzoDi(c),
-  }));
-  const dbAiCards = aiCourses.map((c) => ({
-    name: c.title.split("—")[0].trim(),
-    badge: c.slug.includes("operativo") ? "Base" : "Avanzato",
-    line: c.description,
-    slug: c.slug,
-    ...prezzoDi(c),
-  }));
-  const dbManagerialiCards = managerialiCourses.map((c) => ({
-    name: c.title.split("—")[0].trim(),
-    badge: c.slug.startsWith("esg") ? "UNI/PdR 109.1" : c.slug.startsWith("parita") ? "UNI/PdR 125" : "EGE",
-    line: c.description,
-    slug: c.slug,
-    ...prezzoDi(c),
-  }));
-  const dbMestieriCards = mestieriCourses.map((c) => ({
-    name: c.title.split("—")[0].trim(),
-    badge: "Professionale",
-    line: c.description,
-    slug: c.slug,
-    ...prezzoDi(c),
-  }));
-  const cards =
-    activeArea === "mestieri"
-      ? dbMestieriCards
-      : activeArea === "manageriale" && dbManagerialiCards.length > 0
-      ? dbManagerialiCards
-      : activeArea === "auditor" && dbAuditorCards.length > 0
-      ? dbAuditorCards
-      : activeArea === "ai" && dbAiCards.length > 0
-        ? dbAiCards
-        : current.cards;
+  const inLancio = corsi.some(hasLaunchPrice);
+  const dbCards = corsi
+    .filter((c) => c.category === current.id)
+    .map((c) => ({ name: c.title.split("—")[0].trim(), badge: badgeCorso(c), line: c.description, slug: c.slug, ...prezzoDi(c) }));
+  const cards = corsi.length ? dbCards : current.cards;
 
   return (
     <section

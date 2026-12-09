@@ -18,8 +18,8 @@ import FinalCTA from "@/components/landing/FinalCTA";
 import SiteFooter from "@/components/landing/SiteFooter";
 import { BundleStrip } from "@/components/catalog/bundle-strip";
 
-/** @param {{ auditorCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], aiCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], managerialiCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], mestieriCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], bundles?: import("@/features/catalog/queries").CatalogBundle[], opinioni?: import("@/features/recensioni/pubbliche").OpinionePubblica[], mediaPiattaforma?: import("@/features/recensioni/pubbliche").Media }} props */
-export default function Home({ auditorCourses = [], aiCourses = [], managerialiCourses = [], mestieriCourses = [], bundles = [], opinioni = [], mediaPiattaforma = null }) {
+/** @param {{ corsi?: import("@/features/catalog/vetrina").VetrinaCourse[], bundles?: any[], opinioni?: any[], mediaPiattaforma?: any }} props */
+export default function Home({ corsi = [], bundles = [], opinioni = [], mediaPiattaforma = null }) {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <a href="#main-content" className="skip-link">
@@ -30,7 +30,7 @@ export default function Home({ auditorCourses = [], aiCourses = [], managerialiC
         <BentoHero />
         <StatsSection />
         <ISOStrip />
-        <CatalogSection auditorCourses={auditorCourses} aiCourses={aiCourses} managerialiCourses={managerialiCourses} mestieriCourses={mestieriCourses} />
+        <CatalogSection corsi={corsi} />
         {bundles.length > 0 ? (
           // pacchetti subito dopo i corsi: stessa vetrina dell'area riservata, prezzo e risparmio compresi
           <section className="w-full bg-background pb-20 md:pb-24">

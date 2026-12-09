@@ -5,6 +5,7 @@
 // nell'area riservata. `id` serve a riportarlo alla scheda del corso dopo la registrazione.
 
 import { listPublishedCourses, type CatalogCourse } from "./queries";
+import { ordineCategoria } from "./categorie";
 
 export type VetrinaCourse = {
   id: string;
@@ -16,6 +17,7 @@ export type VetrinaCourse = {
   priceCents: number | null;
   listPriceCents: number | null;
   currency: string | null;
+  category: string | null;
 };
 
 function vetrina(c: CatalogCourse): VetrinaCourse {
@@ -29,6 +31,7 @@ function vetrina(c: CatalogCourse): VetrinaCourse {
     priceCents: c.priceCents,
     listPriceCents: c.listPriceCents,
     currency: c.currency,
+    category: c.category,
   };
 }
 
@@ -49,38 +52,23 @@ function edizione(slug: string): number {
   return m ? Number(m[0]) : 0;
 }
 
-export async function listAuditorVetrina(): Promise<VetrinaCourse[]> {
-  const all = await listPublishedCourses();
-  return all
-    .filter((c) => c.category === "auditor" && !!c.slug)
-    .sort((a, b) =>
-      rank(a.slug as string) - rank(b.slug as string) ||
-      edizione(b.slug as string) - edizione(a.slug as string))
-    .map(vetrina);
-}
-
-// Vetrina corsi Intelligenza Artificiale (Claude AI): operativo (base) prima, avanzato dopo.
-export async function listAiVetrina(): Promise<VetrinaCourse[]> {
-  const all = await listPublishedCourses();
-  return all
-    .filter((c) => c.category === "ai" && !!c.slug)
-    .sort((a, b) => (a.slug!.includes("operativo") ? 0 : 1) - (b.slug!.includes("operativo") ? 0 : 1))
-    .map(vetrina);
-}
-
-// Vetrina percorsi manageriali (ESG Manager, Energy Manager, Parità di genere): non sono corsi
-// auditor, hanno una loro area nel catalogo. Ordine: ESG, Energy, poi gli altri (come da listino).
+// Ordine dentro la categoria: auditor come il percorso reale (19011 → norme ISO → aggiornamenti,
+// edizione più recente prima); IA dal base all'avanzato; ESG ed Energy in testa alla loro area; il resto per titolo.
 const ordineManageriale = (slug: string) => (slug.startsWith("esg") ? 0 : slug.startsWith("energy") ? 1 : 2);
-export async function listManagerialiVetrina(): Promise<VetrinaCourse[]> {
-  const all = await listPublishedCourses();
-  return all
-    .filter((c) => c.category === "manageriale" && !!c.slug)
-    .sort((a, b) => ordineManageriale(a.slug!) - ordineManageriale(b.slug!))
-    .map(vetrina);
+function ordineInterno(a: CatalogCourse, b: CatalogCourse): number {
+  const sa = a.slug as string, sb = b.slug as string;
+  if (a.category === "auditor") return rank(sa) - rank(sb) || edizione(sb) - edizione(sa) || a.title.localeCompare(b.title, "it");
+  if (a.category === "ai") return (sa.includes("operativo") ? 0 : 1) - (sb.includes("operativo") ? 0 : 1) || a.title.localeCompare(b.title, "it");
+  if (a.category === "manageriale") return ordineManageriale(sa) - ordineManageriale(sb) || a.title.localeCompare(b.title, "it");
+  return a.title.localeCompare(b.title, "it");
 }
 
-// Vetrina mestieri e professioni (piastrellista e le prossime qualifiche): solo corsi pubblicati dal DB.
-export async function listMestieriVetrina(): Promise<VetrinaCourse[]> {
+// Vetrina unica (09/12/2026): tutti i corsi pubblicati con la loro categoria, nell'ordine delle categorie
+// (categorie.ts) e poi nell'ordine interno. Sostituisce le quattro liste fisse per area.
+export async function listVetrina(): Promise<VetrinaCourse[]> {
   const all = await listPublishedCourses();
-  return all.filter((c) => c.category === "mestieri" && !!c.slug).map(vetrina);
+  return all
+    .filter((c) => !!c.slug)
+    .sort((a, b) => ordineCategoria(a.category) - ordineCategoria(b.category) || ordineInterno(a, b))
+    .map(vetrina);
 }

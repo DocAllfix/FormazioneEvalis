@@ -44,7 +44,7 @@ const [c] = await sql`select id, details from course where slug in (${S.slug}, $
 if (!c) { console.error(`corso ${S.slug} non trovato (${prod ? "PRODUZIONE" : "sviluppo"})`); process.exit(1); }
 const details = { ...(c.details ?? {}), program };
 await sql`update course set slug = ${S.slug}, description = ${S.description}, duration_hours = ${S.durationHours},
-  category = ${"manageriale"}, image_url = ${`/covers/${corso}.webp`}, details = ${sql.json(details)},
+  category = ${"cybersecurity"}, image_url = ${`/covers/${corso}.webp`}, details = ${sql.json(details)},
   attestato_solo_evalis = false, updated_at = now()
   where id = ${c.id}`;
 console.log(`scheda aggiornata (${prod ? "PRODUZIONE" : "sviluppo"}): ${S.slug} · ${program.length} moduli · certificato accreditato`);

@@ -1,5 +1,5 @@
 "use client";
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect } from "react";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -17,13 +17,8 @@ import { PrezzoCorso, hasLaunchPrice } from "@/components/catalog/prezzo-corso";
 import { BundleStrip } from "@/components/catalog/bundle-strip";
 import { ScadenzaLancio } from "@/components/catalog/scadenza-lancio";
 import { registratiPer } from "@/lib/next-sicuro";
+import { CATEGORIE, etichettaCategoria } from "@/features/catalog/categorie";
 
-const areas = [
-  { id: "all", label: "Tutte" },
-  { id: "auditor", label: "Auditor ISO" },
-  { id: "ai", label: "Intelligenza Artificiale" },
-  { id: "manageriale", label: "Energia e sostenibilità" },
-];
 
 function CertCard({ card, index }) {
   const body = (
@@ -120,70 +115,51 @@ function CertCard({ card, index }) {
 // campi prezzo dal corso DB (VetrinaCourse): servono a mostrare il prezzo e a tornare al corso
 const prezzoDi = (c) => ({ id: c.id, priceCents: c.priceCents, listPriceCents: c.listPriceCents, currency: c.currency });
 
-// Badge di card dal corso DB: propedeutico / aggiornamento / sigla ISO.
+// Badge di card dal corso DB: propedeutico / aggiornamento / sigla ISO per gli auditor; livello per l'IA;
+// per le altre aree la sigla della norma o del riferimento quando c'è nello slug, altrimenti l'area.
 function badgeFor(course) {
+  if (course.category === "ai") return course.slug.includes("operativo") ? "Base" : course.slug.includes("avanzato") ? "Avanzato" : "IA";
   if (course.slug.includes("19011")) return "Propedeutico";
   if (course.slug.startsWith("aggiornamento")) return "Aggiornamento";
   const m = course.slug.match(/\d{4,5}/);
-  return m ? `ISO ${m[0]}` : "Corso";
+  if (course.category === "auditor") return m ? `ISO ${m[0]}` : "Auditor";
+  return etichettaCategoria(course.category);
 }
 
-/** @param {{ auditorCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], aiCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], managerialiCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], mestieriCourses?: import("@/features/catalog/vetrina").VetrinaCourse[], bundles?: import("@/features/catalog/queries").CatalogBundle[] }} props */
-export default function Catalogo({ auditorCourses = [], aiCourses = [], managerialiCourses = [], mestieriCourses = [], bundles = [] }) {
+/** @param {{ corsi?: import("@/features/catalog/vetrina").VetrinaCourse[], bundles?: import("@/features/catalog/queries").CatalogBundle[] }} props */
+export default function Catalogo({ corsi = [], bundles = [] }) {
   const [activeArea, setActiveArea] = useState("all");
   const [query, setQuery] = useState("");
+  // dal menu si arriva con /catalogo#<categoria>: il filtro parte già su quell'area
+  useEffect(() => {
+    const leggi = () => {
+      const h = decodeURIComponent(window.location.hash.slice(1));
+      if (CATEGORIE.some((c) => c.id === h)) setActiveArea(h);
+    };
+    leggi();
+    window.addEventListener("hashchange", leggi);
+    return () => window.removeEventListener("hashchange", leggi);
+  }, []);
   // la scadenza si mostra solo se c'è davvero almeno un corso a prezzo di lancio
-  const inLancio = [...auditorCourses, ...aiCourses, ...managerialiCourses, ...mestieriCourses].some(hasLaunchPrice);
-  // l'area mestieri compare solo quando c'è almeno un corso pubblicato (mai una vetrina vuota)
-  const aree = mestieriCourses.length ? [...areas, { id: "mestieri", label: "Mestieri e professioni" }] : areas;
+  const inLancio = corsi.some(hasLaunchPrice);
+  // una categoria compare solo con almeno un corso pubblicato (mai una vetrina vuota)
+  const aree = [{ id: "all", label: "Tutte" }, ...CATEGORIE.filter((cat) => corsi.some((c) => c.category === cat.id))];
 
-  const allCerts = useMemo(() => {
-    const dbCards = auditorCourses.map((c) => ({
-      area: "auditor",
-      areaLabel: "Auditor ISO",
-      name: c.title.split("—")[0].trim(),
-      badge: badgeFor(c),
-      line: c.description,
-      slug: c.slug,
-      imageUrl: c.imageUrl,
-      hours: c.durationHours,
-      ...prezzoDi(c),
-    }));
-    const aiCards = aiCourses.map((c) => ({
-      area: "ai",
-      areaLabel: "Intelligenza Artificiale",
-      name: c.title.split("—")[0].trim(),
-      badge: c.slug.includes("operativo") ? "Base" : "Avanzato",
-      line: c.description,
-      slug: c.slug,
-      imageUrl: c.imageUrl,
-      hours: c.durationHours,
-      ...prezzoDi(c),
-    }));
-    const managerialiCards = managerialiCourses.map((c) => ({
-      area: "manageriale",
-      areaLabel: "Energia e sostenibilità",
-      name: c.title.split("—")[0].trim(),
-      badge: "Manageriale",
-      line: c.description,
-      slug: c.slug,
-      imageUrl: c.imageUrl,
-      hours: c.durationHours,
-      ...prezzoDi(c),
-    }));
-    const mestieriCards = mestieriCourses.map((c) => ({
-      area: "mestieri",
-      areaLabel: "Mestieri e professioni",
-      name: c.title.split("—")[0].trim(),
-      badge: "Professionale",
-      line: c.description,
-      slug: c.slug,
-      imageUrl: c.imageUrl,
-      hours: c.durationHours,
-      ...prezzoDi(c),
-    }));
-    return [...dbCards, ...aiCards, ...managerialiCards, ...mestieriCards];
-  }, [auditorCourses, aiCourses, managerialiCourses, mestieriCourses]);
+  const allCerts = useMemo(
+    () =>
+      corsi.map((c) => ({
+        area: c.category,
+        areaLabel: etichettaCategoria(c.category),
+        name: c.title.split("—")[0].trim(),
+        badge: badgeFor(c),
+        line: c.description,
+        slug: c.slug,
+        imageUrl: c.imageUrl,
+        hours: c.durationHours,
+        ...prezzoDi(c),
+      })),
+    [corsi],
+  );
 
   const filtered = useMemo(() => {
     return allCerts.filter((cert) => {
@@ -294,7 +270,7 @@ export default function Catalogo({ auditorCourses = [], aiCourses = [], manageri
             {filtered.length > 0 ? (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                 {filtered.map((cert, i) => (
-                  <CertCard key={cert.name} card={cert} index={i} />
+                  <CertCard key={cert.slug ?? cert.name} card={cert} index={i} />
                 ))}
               </div>
             ) : (

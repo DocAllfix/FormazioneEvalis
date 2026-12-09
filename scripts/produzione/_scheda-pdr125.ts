@@ -13,7 +13,7 @@ const SCHEDA = {
   description:
     "Il percorso completo sulla certificazione della parità di genere secondo la UNI/PdR 125:2022: dal quadro di legge alla politica, al comitato guida e al piano strategico sui sei temi, fino ai trentatré indicatori, al calcolo del punteggio ponderato, all'equità remunerativa, all'audit di certificazione e ai benefici. Con un caso aziendale che accompagna tutto il corso.",
   durationHours: 8,
-  category: "manageriale",
+  category: "sociale",
   imageUrl: "/covers/fadpdr125.webp",
   program: [
     { title: "Modulo 1 · La prassi di riferimento e il quadro di legge",

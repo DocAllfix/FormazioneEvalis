@@ -24,8 +24,13 @@ export function fineLancio(ora: number = Date.now()): number {
   const comeUtc = Date.UTC(year, month, 1) - 1000;
   const r = parti(comeUtc);
   const scarto = Date.UTC(r.year, r.month - 1, r.day, r.hour, r.minute, r.second) - comeUtc;
-  return comeUtc - scarto;
+  const fine = comeUtc - scarto;
+  // PROROGA decisa dall'utente il 09/12/2026: da dicembre il lancio vale fino al 31/01/2027 (23:59:59 di Roma),
+  // poi riprende la rotazione mensile.
+  return ora >= PROROGA_DA && fine < PROROGA_FINO ? PROROGA_FINO : fine;
 }
+const PROROGA_DA = Date.parse("2026-11-30T23:00:00Z"); // 1 dicembre 2026, mezzanotte di Roma
+const PROROGA_FINO = Date.parse("2027-01-31T22:59:59Z"); // 31 gennaio 2027, 23:59:59 di Roma
 
 // scontoAzienda: sconto aziendale PROPRIO del corso, fisso dal 2° iscritto della stessa azienda, al
 // posto della regola generale −20%/−30% (corsi privacy obbligatori, prezzi decisi dal committente).

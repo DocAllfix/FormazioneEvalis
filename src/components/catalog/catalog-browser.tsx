@@ -8,16 +8,12 @@ import Link from "next/link";
 import { Check, Clock, Search } from "lucide-react";
 import type { CatalogCourse } from "@/features/catalog/queries";
 import { categoryVisual } from "./category-visual";
+import { CATEGORIE } from "@/features/catalog/categorie";
 import { euro } from "@/lib/formato";
 import { PrezzoCorso, hasLaunchPrice } from "./prezzo-corso";
 
-const AREAS = [
-  { id: "all", label: "Tutti" },
-  { id: "auditor", label: "Auditor ISO" },
-  { id: "ai", label: "Intelligenza Artificiale" },
-  { id: "sicurezza", label: "Sicurezza" },
-  { id: "mestieri", label: "Mestieri e professioni" },
-];
+// categorie da categorie.ts (unica fonte, 09/12/2026); nei filtri compaiono solo quelle con corsi
+const AREAS = [{ id: "all", label: "Tutti" }, ...CATEGORIE.map((c) => ({ id: c.id, label: c.label }))];
 
 function hoursLabel(c: CatalogCourse): string {
   if (c.durationHours && c.durationHours > 0) return `${c.durationHours} ore`;
@@ -106,7 +102,7 @@ export function CatalogBrowser({
     <div className="flex flex-col gap-6">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-wrap gap-2">
-          {AREAS.map((area) => (
+          {AREAS.filter((a) => a.id === "all" || courses.some((c) => c.category === a.id)).map((area) => (
             <button
               key={area.id}
               onClick={() => setActiveArea(area.id)}
