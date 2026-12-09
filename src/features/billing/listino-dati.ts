@@ -79,6 +79,49 @@ const S = {
   fadpdr192: "conciliazione-vita-familiare-lavoro-uni-pdr-192-2026",
   fadcyb01: "cybersecurity-industriale-secondo-la-iec-62443-fondamenti",
   fadcyb02: "cybersecurity-industriale-iec-62443-esercizio-e-manutenzione-della-sicurezza-ot",
+  // catalogo di dicembre 2026 e FAD-AI-04 (09/12/2026): slug da produzione/_pubblica-dic2026.json
+  fad23105: "d-lgs-231-2001-modulo-monografico-reati-ambientali",
+  fad23106: "d-lgs-231-2001-modulo-monografico-reati-in-materia-di-salute-e-sicurezza",
+  fad23107: "d-lgs-231-2001-modulo-monografico-reati-tributari",
+  fadac01: "prevenzione-della-corruzione-per-il-personale-iso-37001-2025",
+  fadcyb03: "cyber-awareness-per-il-personale-sicurezza-informatica-nel-lavoro-di-tutti",
+  fadwb01: "whistleblowing-per-il-personale-segnalare-in-sicurezza-d-lgs-24-2023",
+  fadai03: "alfabetizzazione-in-materia-di-ia-per-il-personale-ai-act-articolo-4",
+  fadwb02: "whistleblowing-il-gestore-del-canale-interno-di-segnalazione",
+  fadaml01: "antiriciclaggio-obblighi-adeguata-verifica-e-segnalazione-per-soggetti",
+  fadcbam01: "cbam-il-meccanismo-di-adeguamento-del-carbonio-alle-frontiere-per-chi-importa",
+  fadcra01: "cyber-resilience-act-sicurezza-informatica-dei-prodotti-con-elementi-digitali",
+  faddnsh01: "dnsh-e-cam-requisiti-ambientali-negli-interventi-finanziati-e-negli-appalti",
+  faddora01: "dora-resilienza-operativa-digitale-del-settore-finanziario",
+  fadecov01: "ecovadis-preparazione-alla-valutazione-di-sostenibilita",
+  fadeudr01: "eudr-il-regolamento-europeo-sui-prodotti-a-deforestazione-zero",
+  fadgri01: "gri-standards-bilancio-di-sostenibilita-indice-dei-contenuti",
+  fadnis201: "nis2-per-gli-organi-di-amministrazione-e-direttivi-articolo-23-del-d-lgs-138",
+  fadnis202: "nis2-per-il-punto-di-contatto-e-il-referente-csirt-ruoli-piattaforma-notifiche",
+  fadesg03: "rendicontazione-di-sostenibilita-dopo-lomnibus-csrd-esrs-rivisti-e-standard",
+  fadlca01: "lca-ed-epd-analisi-del-ciclo-di-vita-e-dichiarazione-ambientale-di-prodotto",
+  fadrm01: "risk-manager-gestione-del-rischio-secondo-iso-31000",
+  fadai1702101: "auditor-interno-iso-iec-17021-1-2015-organismi-di-certificazione-di-sistemi",
+  fadai1702501: "auditor-interno-iso-iec-17025-2017-laboratori-di-prova-e-taratura",
+  fadai3041501: "valutatore-interno-iso-30415-2021-diversita-e-inclusione",
+  fadcyb04: "cybersecurity-industriale-secondo-la-iec-62443-valutazione-del-rischio",
+  fadla1348501: "auditor-lead-auditor-iso-13485-2016-sistemi-di-gestione-per-la-qualita",
+  fadla2000001: "auditor-lead-auditor-iso-iec-20000-1-sistemi-di-gestione-dei-servizi",
+  fadla2230101: "auditor-lead-auditor-iso-22301-sistemi-di-gestione-per-la-continuita-operativa",
+  fadla2770101: "auditor-lead-auditor-iso-iec-27701-2025-sistemi-di-gestione-delle-informazioni",
+  fadla3730101: "auditor-lead-auditor-iso-37301-sistemi-di-gestione-per-la-compliance",
+  fadla383401: "auditor-lead-auditor-iso-3834-e-en-1090-saldatura-e-strutture-metalliche",
+  fadver1406401: "verificatore-di-gas-serra-iso-14064-1-iso-14067-e-iso-14064-3",
+  fadetics01: "installatore-di-sistemi-di-isolamento-a-cappotto-uni-11716-e-uni-tr-11715",
+  fadpit01: "pittore-e-decoratore-edile-uni-11704",
+  fadsal01: "saldatore-processi-qualificazione-iso-9606-1-qualita-e-sicurezza",
+  fadser01: "posatore-di-serramenti-posa-in-opera-secondo-la-serie-uni-11673",
+  fadbank02: "impiegato-bancario-operatore-di-sportello-e-servizi-bancari",
+  fadbim01: "esperto-bim-gestione-informativa-secondo-uni-en-iso-19650-e-uni-11337",
+  fadpm01: "project-manager-gestione-dei-progetti-secondo-uni-iso-21502-e-uni-11648",
+  fadval01: "valutatore-immobiliare-stima-del-valore-di-mercato-secondo-uni-11558-e-uni-11612",
+  fadamm01: "amministratore-di-condominio-corso-di-formazione-iniziale-d-m-140-2014",
+  fadai04: "claude-skill-plugin-e-connettori-installazione-e-gestione",
 } as const;
 
 export const CORSI: CorsoListino[] = [
@@ -129,6 +172,50 @@ export const CORSI: CorsoListino[] = [
   // IEC 62443 FAD-CYB-01 (20h) e FAD-CYB-02 (16h): 30/11, prezzo del committente 300 €, barrato classico 549 €.
   { slug: S.fadcyb01, attivoCents: 30000, listinoCents: 54900 },
   { slug: S.fadcyb02, attivoCents: 30000, listinoCents: 54900 },
+  // catalogo di dicembre 2026 (09/12/2026): prezzo = «prezzo suggerito» del Word del committente (EVALIS Academy - Nuovi corsi
+  // FAD durate e prezzi, verificato riga per riga), barrato col sistema solito ≈ +80%. FAD-AI-04 come FAD-AI-03 (89/159).
+  { slug: S.fad23105, attivoCents: 5900, listinoCents: 10900 }, // FAD-231-05
+  { slug: S.fad23106, attivoCents: 5900, listinoCents: 10900 }, // FAD-231-06
+  { slug: S.fad23107, attivoCents: 5900, listinoCents: 10900 }, // FAD-231-07
+  { slug: S.fadac01, attivoCents: 3900, listinoCents: 6900 }, // FAD-AC-01
+  { slug: S.fadcyb03, attivoCents: 3900, listinoCents: 6900 }, // FAD-CYB-03
+  { slug: S.fadwb01, attivoCents: 3900, listinoCents: 6900 }, // FAD-WB-01
+  { slug: S.fadai03, attivoCents: 8900, listinoCents: 15900 }, // FAD-AI-03
+  { slug: S.fadwb02, attivoCents: 14900, listinoCents: 26900 }, // FAD-WB-02
+  { slug: S.fadaml01, attivoCents: 12900, listinoCents: 22900 }, // FAD-AML-01
+  { slug: S.fadcbam01, attivoCents: 12900, listinoCents: 22900 }, // FAD-CBAM-01
+  { slug: S.fadcra01, attivoCents: 14900, listinoCents: 26900 }, // FAD-CRA-01
+  { slug: S.faddnsh01, attivoCents: 12900, listinoCents: 22900 }, // FAD-DNSH-01
+  { slug: S.faddora01, attivoCents: 14900, listinoCents: 26900 }, // FAD-DORA-01
+  { slug: S.fadecov01, attivoCents: 12900, listinoCents: 22900 }, // FAD-ECOV-01
+  { slug: S.fadeudr01, attivoCents: 12900, listinoCents: 22900 }, // FAD-EUDR-01
+  { slug: S.fadgri01, attivoCents: 12900, listinoCents: 22900 }, // FAD-GRI-01
+  { slug: S.fadnis201, attivoCents: 14900, listinoCents: 26900 }, // FAD-NIS2-01
+  { slug: S.fadnis202, attivoCents: 14900, listinoCents: 26900 }, // FAD-NIS2-02
+  { slug: S.fadesg03, attivoCents: 19900, listinoCents: 35900 }, // FAD-ESG-03
+  { slug: S.fadlca01, attivoCents: 19900, listinoCents: 35900 }, // FAD-LCA-01
+  { slug: S.fadrm01, attivoCents: 24900, listinoCents: 44900 }, // FAD-RM-01
+  { slug: S.fadai1702101, attivoCents: 34900, listinoCents: 62900 }, // FAD-AI17021-01
+  { slug: S.fadai1702501, attivoCents: 34900, listinoCents: 62900 }, // FAD-AI17025-01
+  { slug: S.fadai3041501, attivoCents: 34900, listinoCents: 62900 }, // FAD-AI30415-01
+  { slug: S.fadcyb04, attivoCents: 44900, listinoCents: 80900 }, // FAD-CYB-04
+  { slug: S.fadla1348501, attivoCents: 64900, listinoCents: 116900 }, // FAD-LA13485-01
+  { slug: S.fadla2000001, attivoCents: 59900, listinoCents: 107900 }, // FAD-LA20000-01
+  { slug: S.fadla2230101, attivoCents: 59900, listinoCents: 107900 }, // FAD-LA22301-01
+  { slug: S.fadla2770101, attivoCents: 59900, listinoCents: 107900 }, // FAD-LA27701-01
+  { slug: S.fadla3730101, attivoCents: 59900, listinoCents: 107900 }, // FAD-LA37301-01
+  { slug: S.fadla383401, attivoCents: 59900, listinoCents: 107900 }, // FAD-LA3834-01
+  { slug: S.fadver1406401, attivoCents: 59900, listinoCents: 107900 }, // FAD-VER14064-01
+  { slug: S.fadetics01, attivoCents: 34900, listinoCents: 62900 }, // FAD-ETICS-01
+  { slug: S.fadpit01, attivoCents: 34900, listinoCents: 62900 }, // FAD-PIT-01
+  { slug: S.fadsal01, attivoCents: 34900, listinoCents: 62900 }, // FAD-SAL-01
+  { slug: S.fadser01, attivoCents: 34900, listinoCents: 62900 }, // FAD-SER-01
+  { slug: S.fadbank02, attivoCents: 49000, listinoCents: 87900 }, // FAD-BANK-02
+  { slug: S.fadbim01, attivoCents: 69000, listinoCents: 123900 }, // FAD-BIM-01
+  { slug: S.fadpm01, attivoCents: 59000, listinoCents: 105900 }, // FAD-PM-01
+  { slug: S.fadval01, attivoCents: 59000, listinoCents: 105900 }, // FAD-VAL-01
+  { slug: S.fadamm01, attivoCents: 49000, listinoCents: 87900 }, // FAD-AMM-01
+  { slug: S.fadai04, attivoCents: 8900, listinoCents: 15900 }, // FAD-AI-04
 ];
 
 // Nei pacchetti entra l'EDIZIONE CORRENTE di ogni norma: dalla 9001 è la 2026. La 2015 resta

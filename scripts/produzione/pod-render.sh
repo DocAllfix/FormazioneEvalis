@@ -34,7 +34,8 @@ rclone copyto "$R2/audio-master/$CORSO/audio-map.json" /workspace/produzione/"$C
 python - "$CORSO" <<'PY' > /workspace/pending.txt
 import json,sys,subprocess,os,hashlib
 c=sys.argv[1]; b=os.environ["R2_BUCKET"]
-si=int(os.environ.get("SHARD_INDEX","0")); st=int(os.environ.get("SHARD_TOTAL","1"))
+# SHARD_INDEX puo essere un elenco "3,17": una macchina con piu schede prende piu fette (08/12/2026)
+si={int(x) for x in os.environ.get("SHARD_INDEX","0").split(",")}; st=int(os.environ.get("SHARD_TOTAL","1"))
 solo=os.environ.get("SOLO_MODULO","")  # es. m01 -> pilota su un solo modulo
 am=json.load(open(f"/workspace/produzione/{c}/audio-map.json"))
 ids=[k for k in am if not k.startswith("_")]
@@ -43,18 +44,22 @@ env=dict(os.environ)
 out=subprocess.run(["rclone","lsf",f"r2:{b}/avatar-clips/{c}/","--include","*.mp4.ok"],
                    capture_output=True,text=True,env=env).stdout.split()
 done={x[:-7] for x in out if x.endswith(".mp4.ok")}
-def inshard(x): return st<=1 or (int(hashlib.md5(x.encode()).hexdigest(),16) % st) == si
+def inshard(x): return st<=1 or (int(hashlib.md5(x.encode()).hexdigest(),16) % st) in si
 for i in ids:
     if i not in done and inshard(i): print(i)
 PY
+# macchine con piu schede: NPROC processi PER SCHEDA, ognuno vede solo la sua (CUDA_VISIBLE_DEVICES).
+# Con una scheda sola il comportamento e identico a prima.
+NGPU=$(nvidia-smi -L 2>/dev/null | grep -c "^GPU" || true); [ "${NGPU:-0}" -ge 1 ] || NGPU=1
+NTOT=$((NPROC * NGPU))
 N=$(wc -l < /workspace/pending.txt)
-echo "== $CORSO: $N slide pendenti, $NPROC processi su questa GPU"
+echo "== $CORSO: $N slide pendenti, $NPROC processi per scheda su $NGPU schede"
 [ "$N" -eq 0 ] && { echo "niente da fare"; exit 0; }
 
 # PREP BASE UNA VOLTA prima di sdoppiare: se N processi partono insieme, tutti vedono la base
 # "non preparata" e la preparano sulla STESSA cartella results/.../avatars/<id> -> corruzione.
 # Renderizzo la prima clip da solo (fa la prep + 1 clip), poi le altre in parallelo (prep gia' fatta).
-if [ "$NPROC" -gt 1 ]; then
+if [ "$NTOT" -gt 1 ]; then
   FIRST=$(head -1 /workspace/pending.txt)
   echo "== prep base una volta (render della prima clip $FIRST) ..."
   python /workspace/toolkit/render-avatar.py "$CORSO" --only "$FIRST" --base "$BASE" --batch 20 --purge-local \
@@ -70,7 +75,7 @@ fi
 # avatar clonati per-processo: la prep (latents/imgs/mask) e' riusata via hardlink, 0 disco.
 AV="$MUSETALK_DIR/results/v15/avatars"
 BSTEM=$(basename "$BASE" .mp4)
-split -n l/"$NPROC" -d /workspace/pending.txt /workspace/shard-
+split -n l/"$NTOT" -d -a 3 /workspace/pending.txt /workspace/shard-
 pids=()
 i=0
 for f in /workspace/shard-*; do
@@ -84,7 +89,7 @@ for f in /workspace/shard-*; do
     cp -n "$(dirname "$BASE")/$BSTEM-pingpong.mp4" "$(dirname "$BASE")/$BSTEM-w$i-pingpong.mp4"
     [ -d "$AV/evalis_$BSTEM-w$i-pingpong" ] || cp -al "$AV/evalis_$BSTEM-pingpong" "$AV/evalis_$BSTEM-w$i-pingpong"
   fi
-  ( python /workspace/toolkit/render-avatar.py "$CORSO" --only "$ids" --base "$PBASE" --batch 20 --purge-local \
+  ( CUDA_VISIBLE_DEVICES=$((i % NGPU)) python /workspace/toolkit/render-avatar.py "$CORSO" --only "$ids" --base "$PBASE" --batch 20 --purge-local \
       > "/workspace/render-$(basename $f).log" 2>&1 ) &
   pids+=($!)
   i=$((i+1))

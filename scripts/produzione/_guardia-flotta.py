@@ -67,6 +67,9 @@ def offerta_libera(usate):
     except Exception:
         return None
     for x in sorted(d, key=lambda y: (-y.get("cpu_ghz", 0), y["dph_total"])):
+        if ((x.get("inet_down_cost") or 1) > 0.02 or (x.get("inet_up_cost") or 1) > 0.02
+                or str(x.get("geolocation") or "").endswith("CN")):
+            continue           # traffico caro o host in Cina (08/12/2026)
         if x["machine_id"] not in BLACKLIST and x["machine_id"] not in usate:
             return x
     return None
