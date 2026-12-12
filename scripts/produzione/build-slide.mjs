@@ -3,7 +3,7 @@
 // lavoro creativo (distillazione dei copioni, che faccio io) dall'assemblaggio HTML (meccanico
 // e sempre corretto). Ogni slide è un <section> 1280×min-720, self-contained, file = <id>.html.
 //
-// Uso: node scripts/produzione/build-slide.mjs <contenuti.json> --out slide-in/<corso> [--tema ambra|navy]
+// Uso: node scripts/produzione/build-slide.mjs <contenuti.json> --out slide-in/<corso> [--tema ambra|navy|<categoria>]
 // Il JSON è un array di slide, ognuna: { id, layout, ... } (vedi i layout sotto).
 // --tema ambra (default, caldo) | navy ("blu petrolio", freddo) — cambia SOLO la palette.
 
@@ -32,8 +32,12 @@ const TEMI = {
 };
 const temaIx = process.argv.indexOf("--tema");
 const temaNome = temaIx !== -1 ? process.argv[temaIx + 1] : "ambra";
-const C = TEMI[temaNome];
-if (!C) { console.error(`Tema sconosciuto "${temaNome}". Usa: ambra | navy`); process.exit(2); }
+// temi di categoria (compliance, privacy, manageriale, sociale, ai, mestieri): palette complete
+// ricavate in _temi-categoria.mjs, stessi ruoli di ambra e navy. Ambra e navy restano quelli sopra.
+const { TEMI_CATEGORIA } = TEMI[temaNome] ? { TEMI_CATEGORIA: {} } : await import("./_temi-categoria.mjs");
+const temaCat = Object.values(TEMI_CATEGORIA).find((t) => t.tema === temaNome && !TEMI[temaNome]);
+const C = TEMI[temaNome] ?? temaCat;
+if (!C) { console.error(`Tema sconosciuto "${temaNome}". Usa: ambra | navy | compliance | privacy | manageriale | sociale | ai | mestieri`); process.exit(2); }
 
 const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
@@ -44,7 +48,11 @@ function header(kicker, ref, dark) {
 }
 function footer(label, dark) {
   const ac = dark ? C.accentDark : C.accent;
-  return `<div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid ${dark ? C.onDarkLine : C.line}; padding-top:22px;"><div style="display:flex; flex-direction:column; line-height:1; gap:5px;"><div style="font-family:${F.grot}; font-weight:700; font-size:16px; letter-spacing:-.02em; color:${ac};">evalis</div><div style="font-family:${F.mono}; font-size:8px; letter-spacing:.34em; color:${C.taupe2};">ACADEMY</div></div><span style="font-family:${F.mono}; font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:${C.taupe2};">${esc(label)}</span></div>`;
+  // temi di categoria: le due scritte piccole prendono la tinta secondaria del fondo su cui stanno
+  // (una sola tinta non regge la soglia di leggibilità sia sul chiaro sia sullo scuro). Ambra e navy
+  // restano come sono stati pubblicati.
+  const pc = temaCat ? (dark ? C.onDarkMuted : C.muted) : C.taupe2;
+  return `<div style="display:flex; justify-content:space-between; align-items:center; border-top:1px solid ${dark ? C.onDarkLine : C.line}; padding-top:22px;"><div style="display:flex; flex-direction:column; line-height:1; gap:5px;"><div style="font-family:${F.grot}; font-weight:700; font-size:16px; letter-spacing:-.02em; color:${ac};">evalis</div><div style="font-family:${F.mono}; font-size:8px; letter-spacing:.34em; color:${pc};">ACADEMY</div></div><span style="font-family:${F.mono}; font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:${pc};">${esc(label)}</span></div>`;
 }
 function shell(inner, bg, label) {
   return `<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;background:#E7DECD;"><section data-screen-label="${esc(label)}" style="box-sizing:border-box; width:1280px; min-height:720px; background:${bg}; font-family:${F.sans}; display:flex; flex-direction:column; padding:58px 80px;">${inner}</section></body></html>`;
@@ -72,17 +80,19 @@ function rigaPunto(n, p, dark) {
 const SERIE = {
   ambra: ["#EA580C", "#8A7B66", "#C7A06A", "#3B3226", "#F0A06A", "#A0917B"],
   navy: ["#0E7490", "#8FB0C4", "#15293C", "#6B7E90", "#34D3C0", "#33475B"],
-}[temaNome];
+}[temaNome] ?? temaCat.serie;
 // rampa scuro → chiaro per piramidi (i primi tre gradini portano testo chiaro)
 const RAMPA = {
   ambra: ["#231A12", "#6B3414", "#EA580C", "#F2AC7A", "#F7D9C1"],
   navy: ["#15293C", "#1F4E6B", "#0E7490", "#86BACB", "#CFE3EA"],
-}[temaNome];
+}[temaNome] ?? temaCat.rampa;
 const CELLA = "box-sizing:border-box; min-width:0; overflow-wrap:anywhere;";
 const numIt = (v) => (typeof v === "number" ? v.toLocaleString("it-IT", { maximumFractionDigits: 1 }) : esc(v));
 // valori DICHIARATI di grafici e voci: tutti i decimali dati (fino a 3), mai arrotondati a uno
 // (0,16 diventava 0,2 in una barra: fadpia01 m09_s029, 28/10/2026); le tacche degli assi restano numIt
 const numVal = (v) => (typeof v === "number" ? v.toLocaleString("it-IT", { maximumFractionDigits: 3 }) : esc(v));
+// unità dopo il numero: "%" resta attaccato, una parola ("euro", "ore") vuole lo spazio (era "15.000euro", 08/12/2026)
+const conU = (u) => (/^[A-Za-zÀ-ú]/.test(String(u || "")) ? " " : "") + esc(u);
 // numeri dei calcoli (layout calcolo e simulatore): stessi arrotondamenti del materiale del committente
 const numDec = (v, d) => (typeof v === "number" ? v.toLocaleString("it-IT", { maximumFractionDigits: d, useGrouping: "always" }) : esc(v));
 const numRis = (v) => { const a = Math.abs(v); return numDec(v, a >= 100 ? 0 : a >= 10 ? 1 : a >= 1 ? 2 : 3); };
@@ -482,10 +492,10 @@ const LAYOUTS = {
       // l'obiettivo è un segno verticale DENTRO la traccia: nessun testo, non cambia l'altezza
       const segno = x.obiettivo != null
         ? `<div style="position:absolute; top:-5px; bottom:-5px; left:${Math.min(100, (100 * x.obiettivo) / max).toFixed(1)}%; width:3px; margin-left:-1px; background:${C.ink}; border-radius:2px;"></div>` : "";
-      let valore = vs.map((v) => `${numVal(v)}${esc(u)}`).join("<br>");
+      let valore = vs.map((v) => `${numVal(v)}${conU(u)}`).join("<br>");
       if (x.obiettivo != null) {
         const ok = x.meglioBasso ? vs[0] <= x.obiettivo : vs[0] >= x.obiettivo;
-        valore += `<span style="color:${C.muted}; font-weight:400;"> / ob. ${numVal(x.obiettivo)}${esc(u)}</span><br><span style="font-family:${F.mono}; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:${ok ? C.accent : C.ink};">${ok ? "in linea" : "da migliorare"}</span>`;
+        valore += `<span style="color:${C.muted}; font-weight:400;"> / ob. ${numVal(x.obiettivo)}${conU(u)}</span><br><span style="font-family:${F.mono}; font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:${ok ? C.accent : C.ink};">${ok ? "in linea" : "da migliorare"}</span>`;
       }
       return `<div style="display:grid; grid-template-columns:minmax(0,30%) minmax(0,1fr) minmax(0,170px); gap:18px; align-items:center; padding:9px 0; border-top:1px solid ${C.line};">` +
         `<div style="font-size:15px; line-height:1.35; color:${C.body}; text-align:right; ${CELLA}">${esc(x.l)}</div>` +
@@ -511,7 +521,7 @@ const LAYOUTS = {
     const legenda = s.voci.map((x, i) =>
       `<div style="display:grid; grid-template-columns:auto minmax(0,1fr) auto auto; gap:14px; align-items:center; padding:11px 0; border-top:1px solid ${C.line};">${pastiglia(SERIE[i % SERIE.length])}` +
       `<span style="font-size:16px; line-height:1.35; color:${C.body}; ${CELLA}">${esc(x.l)}</span>` +
-      `<span style="font-family:${F.grot}; font-weight:600; font-size:16px; color:${C.ink}; font-variant-numeric:tabular-nums;">${numVal(x.v)}${esc(u)}</span>` +
+      `<span style="font-family:${F.grot}; font-weight:600; font-size:16px; color:${C.ink}; font-variant-numeric:tabular-nums;">${numVal(x.v)}${conU(u)}</span>` +
       `<span style="font-family:${F.mono}; font-size:13px; color:${C.muted}; min-width:58px; text-align:right; font-variant-numeric:tabular-nums;">${numIt(Math.round((1000 * x.v) / tot) / 10)}%</span></div>`).join("");
     const totale = s.totale
       ? `<div style="display:flex; gap:14px; align-items:baseline; margin-bottom:10px;"><span style="font-family:${F.grot}; font-weight:700; font-size:48px; line-height:1; color:${C.accent};">${esc(s.totale.n)}</span><span style="font-size:16px; color:${C.muted}; ${CELLA}">${esc(s.totale.eti || "")}</span></div>` : "";
@@ -541,7 +551,7 @@ const LAYOUTS = {
     const tick = [4, 3, 2, 1, 0].map((t) => `<span style="font-family:${F.mono}; font-size:12px; line-height:1; color:${C.muted};">${numIt(min + ((max - min) * t) / 4)}</span>`).join("");
     const etichette = s.periodi.map((p) => `<span style="font-family:${F.mono}; font-size:12px; color:${C.muted}; text-align:center; ${CELLA}">${esc(p)}</span>`).join("");
     const legenda = `<div style="display:flex; flex-wrap:wrap; gap:8px 26px; margin:0 0 16px;">${s.serie.map((x, i) =>
-      `<span style="display:flex; gap:8px; align-items:center; font-size:14px; color:${C.body}; ${CELLA}">${pastiglia(SERIE[i % SERIE.length])}${esc(x.nome)} <b style="font-family:${F.grot}; color:${C.ink};">${numVal(x.v[x.v.length - 1])}${esc(u)}</b></span>`).join("")}</div>`;
+      `<span style="display:flex; gap:8px; align-items:center; font-size:14px; color:${C.body}; ${CELLA}">${pastiglia(SERIE[i % SERIE.length])}${esc(x.nome)} <b style="font-family:${F.grot}; color:${C.ink};">${numVal(x.v[x.v.length - 1])}${conU(u)}</b></span>`).join("")}</div>`;
     return pagina(s, legenda +
       `<div style="display:grid; grid-template-columns:56px ${W}px; gap:0 24px;">` +
       `<div style="display:flex; flex-direction:column; justify-content:space-between; align-items:flex-end; height:${H + 12}px; margin:-6px 0;">${tick}</div>` +
@@ -563,7 +573,7 @@ const LAYOUTS = {
       for (let p = 1; p <= 5; p++) {
         const qui = s.punti.filter((x) => x.p === p && x.g === g);
         celle += `<div style="min-height:52px; background:${TINTE[livello(p * g)]}; border-radius:6px; padding:5px 6px; display:flex; flex-direction:column; gap:4px; ${CELLA}">` +
-          `<span style="font-family:${F.mono}; font-size:10px; color:rgba(36,28,19,.55); text-align:right;">${p * g}</span>` +
+          `<span style="font-family:${F.mono}; font-size:10px; color:${temaCat ? C.body : "rgba(36,28,19,.55)"}; text-align:right;">${p * g}</span>` +
           `<div style="display:flex; flex-wrap:wrap; gap:4px;">${qui.map((x) => chip(x.id)).join("")}</div></div>`;
       }
     }

@@ -12,12 +12,31 @@ import { chromium } from "@playwright/test";
 import sharp from "sharp";
 
 const W = 1586, H = 992;
-const C = {
+// Palette ORIGINALE (arancione): resta quella delle copertine di Auditor ISO. Le altre categorie usano
+// il loro colore (12/12/2026), ricavato dai temi delle slide in _temi-categoria.mjs: stessa cornice,
+// stesse proporzioni di chiaro e scuro, cambia solo la tinta. --categoria <id> forza la categoria
+// (default: quella del corso in produzione/_categorie-corsi.json).
+const ARANCIO = {
   cremaA: "#F2E6DD", cremaB: "#F4E8DC", disco: "#F7EDE5", discoOmbra: "#EFE2D6",
   arancio: "#EA650B", arancioCaldo: "#EC7A26", arancioScuro: "#C9540A",
   puntoArancio: "#DE6611", puntoNero: "#2F281B", puntoBeige: "#EBC299",
   oro: "#D9A441", linea: "#E6D8C9",
 };
+let C = ARANCIO;
+const { TEMI_CATEGORIA } = await import("./_temi-categoria.mjs");
+const CATEGORIE = JSON.parse(fs.readFileSync("produzione/_categorie-corsi.json", "utf8"));
+const forzataIx = process.argv.indexOf("--categoria");
+const forzata = forzataIx !== -1 ? process.argv[forzataIx + 1] : null;
+function paletteDi(cat) {
+  if (!cat || cat === "auditor") return ARANCIO;
+  const t = TEMI_CATEGORIA[cat];
+  return {
+    cremaA: t.line, cremaB: t.cream, disco: "#FFFFFF", discoOmbra: t.line,
+    arancio: t.accent, arancioCaldo: t.serie[1] === t.accent ? t.rampa[3] : t.rampa[3], arancioScuro: t.rampa[1],
+    puntoArancio: t.accent, puntoNero: t.dark, puntoBeige: t.rampa[4],
+    oro: t.rampa[3], linea: t.line,
+  };
+}
 
 // --- icone: disegnate nel riquadro 0..360 (il centro del disco), tinta piena + rilievo morbido
 const ICONE = {
@@ -387,11 +406,17 @@ const CORSI = {
   fadamm01: ICONE.conciliazione,
   fadval01: ICONE.conciliazione,
   fadbank02: ICONE.conciliazione,
+  // 12/12/2026: le quattro copertine che erano immagini di stile diverso entrano nella famiglia, con
+  // l'icona della loro area (come fadai03/04, fadcbam01, fadesg03)
+  fadai01: ICONE.otEsercizio,
+  fadai02: ICONE.otEsercizio,
+  fadeen02: ICONE.carbonio,
+  fadesg02: ICONE.sociale,
 };
 
 const DISCO = { x: 790, y: 478 };
 
-const voluti = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+const voluti = process.argv.slice(2).filter((a, i, v) => !a.startsWith("--") && v[i - 1] !== "--categoria");
 const nomi = voluti.length ? voluti : Object.keys(CORSI);
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
@@ -399,6 +424,7 @@ fs.mkdirSync("public/covers", { recursive: true });
 
 for (const nome of nomi) {
   const icona = CORSI[nome];
+  C = paletteDi(forzata ?? CATEGORIE[nome]);
   if (!icona) { console.log(`skip ${nome}: nessuna icona definita`); continue; }
   const [cx, cy] = icona.centro, k = icona.scala;
   const posa = `translate(${(DISCO.x - cx * k).toFixed(1)},${(DISCO.y - cy * k).toFixed(1)}) scale(${k})`;
