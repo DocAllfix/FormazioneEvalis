@@ -9,6 +9,7 @@
 // Regola, senza eccezioni: WordPress fornisce i VALORI, il frontend decide gli URL.
 
 import type { SeoArticolo } from "./tipi";
+import { senzaMarcatori } from "./schede-corso";
 
 /** Un URL del CMS diventa lo stesso percorso sul dominio pubblico. Gli altri restano intatti. */
 export function riportaSuPubblico(url: string | undefined, cms: string, pubblico: string): string | undefined {
@@ -52,9 +53,12 @@ export function seoDaYoast(
   const y = (yoast ?? {}) as Record<string, unknown>;
   const og = (y["og_image"] as Array<{ url?: string }> | undefined)?.[0]?.url;
 
+  // senza meta description scritta a mano Yoast la ricava dal testo: il marcatore delle schede
+  // corso ([course_card ...]) non deve finire nei risultati di Google
   const stringa = (k: string): string | undefined => {
     const v = y[k];
-    return typeof v === "string" && v.trim() ? v.trim() : undefined;
+    const t = typeof v === "string" ? senzaMarcatori(v) : "";
+    return t ? t : undefined;
   };
 
   return {

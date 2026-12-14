@@ -6,13 +6,14 @@ import SiteHeader from "@/components/landing/SiteHeader";
 import SiteFooter from "@/components/landing/SiteFooter";
 import ScrollReveal from "@/components/landing/ScrollReveal";
 import { dataItaliana } from "@/features/blog/data";
+import { SchedaCorso } from "@/components/blog/scheda-corso";
 
 /**
  * L'articolo e i correlati arrivano dalla pagina server: il componente non conosce la fonte.
- * `article.content` e' HTML GIA' SANIFICATO da `src/features/blog/sanitize.ts` — mai HTML
- * grezzo del CMS.
+ * `corpo` e' il testo diviso in pezzi (HTML e schede corso): HTML GIA' SANIFICATO da
+ * `src/features/blog/sanitize.ts` — mai HTML grezzo del CMS.
  */
-export default function BlogPost({ article, related }) {
+export default function BlogPost({ article, related, corpo }) {
   const correlati = related ?? [];
 
   if (!article) {
@@ -118,7 +119,22 @@ export default function BlogPost({ article, related }) {
             <ScrollReveal delay={0.15}>
               {/* gia' sanificato lato server: la lista bianca di sanitize.ts ha tolto script,
                   gestori di eventi e schemi pericolosi prima che l'HTML arrivasse qui */}
-              <div className="articolo-blog" dangerouslySetInnerHTML={{ __html: article.content }} />
+              {/* `corpo`: il contenuto diviso nella pagina server, con le schede corso al posto dei
+                  marcatori [course_card]. Le schede stanno FUORI da .articolo-blog, cosi' gli stili
+                  del testo (paragrafi, link, immagini) non le toccano. */}
+              {corpo.map((p, i) =>
+                p.tipo === "corso" ? (
+                  <SchedaCorso
+                    key={i}
+                    scheda={p.scheda}
+                    posizione={p.posizione}
+                    articolo={article.slug}
+                    cluster={article.category}
+                  />
+                ) : (
+                  <div key={i} className="articolo-blog" dangerouslySetInnerHTML={{ __html: p.html }} />
+                ),
+              )}
             </ScrollReveal>
 
             {/* Chi ha scritto. Non e' decorazione: e' il segnale che dice a chi legge — e a

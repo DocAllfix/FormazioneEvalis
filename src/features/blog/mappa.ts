@@ -4,6 +4,7 @@
 
 import { sanificaHtml, soloTesto } from "./sanitize";
 import { riscriviLinkInterni } from "./seo";
+import { senzaMarcatori } from "./schede-corso";
 import type { Articolo, Autore, PostWP } from "./tipi";
 
 // Entita' nominali che compaiono davvero in un blog italiano. Le accentate NON sono un
@@ -75,7 +76,9 @@ export function mappaPost(post: PostWP, opts: { cms: string; pubblico: string })
   return {
     slug: post.slug,
     title: decodificaEntita(post.title?.rendered),
-    excerpt: soloTesto(post.excerpt?.rendered),
+    // l'estratto automatico di WordPress copia l'inizio del testo: il marcatore delle schede corso
+    // non deve finire come testo nelle card dell'elenco
+    excerpt: senzaMarcatori(soloTesto(post.excerpt?.rendered)),
     category: categoriaDaPost(post),
     author: autore?.nome ?? "",
     autore,

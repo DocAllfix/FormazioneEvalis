@@ -7,6 +7,8 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { articoloBlog, slugBlog, slugSostitutivo } from "@/features/blog/fonte";
 import { soloGiorno } from "@/features/blog/data";
 import { soloTesto } from "@/features/blog/sanitize";
+import { componiPezzi, dividiPerSchede, senzaMarcatori } from "@/features/blog/schede-corso";
+import { schedaCorsoBlog } from "@/features/catalog/scheda-blog";
 
 const APP = (process.env.NEXT_PUBLIC_APP_URL ?? "https://evalisacademy.it").replace(/\/$/, "");
 
@@ -75,11 +77,18 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   }
   const { articolo: a, correlati } = trovato;
 
+  // Schede corso al posto dei marcatori [course_card slug="..."]: dati dal catalogo, lato server.
+  // Un corso inesistente o non pubblicato non lascia traccia (nessun marcatore grezzo in pagina).
+  const pezzi = dividiPerSchede(a.content);
+  const slugCorsi = [...new Set(pezzi.flatMap((p) => (p.tipo === "corso" ? [p.slug] : [])))];
+  const schede = new Map(await Promise.all(slugCorsi.map(async (s) => [s, await schedaCorsoBlog(s)] as const)));
+  const corpo = componiPezzi(pezzi, schede);
+
   const ld = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: a.title,
-    description: a.excerpt || soloTesto(a.content).slice(0, 200),
+    description: a.excerpt || senzaMarcatori(soloTesto(a.content)).slice(0, 200),
     image: a.image ? (a.image.startsWith("http") ? a.image : `${APP}${a.image}`) : undefined,
     datePublished: soloGiorno(a.date),
     dateModified: soloGiorno(a.dateModified) ?? soloGiorno(a.date),
@@ -106,7 +115,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       ) : (
         <JsonLd data={ld} />
       )}
-      <BlogPost article={a} related={correlati} />
+      {/* il testo viaggia solo dentro `corpo`: mandarlo anche intero raddoppierebbe il peso */}
+      <BlogPost article={{ ...a, content: "" }} related={correlati} corpo={corpo} />
     </>
   );
 }

@@ -757,6 +757,36 @@ Cose che il consulente deve sapere, e che non sono ovvie:
 - **Il campo «Ruolo mostrato sul sito»** sta in fondo al profilo utente: compare sotto il nome
   nella pagina autore. La biografia e' il campo «Informazioni biografiche» di WordPress.
 
+### Le schede corso dentro gli articoli
+
+Per mostrare un corso in un articolo si scrive, **in un paragrafo da solo**:
+
+```
+[course_card slug="auditor-iso-50001"]
+```
+
+Lo slug e' l'ultima parte dell'indirizzo del corso in catalogo: per
+`evalisacademy.it/catalogo/auditor-iso-50001` e' `auditor-iso-50001`. Immagine, titolo, categoria,
+durata, moduli, prezzo e promozione arrivano dal catalogo e si aggiornano da soli: in WordPress
+non si scrive mai un prezzo.
+
+- **Il marcatore sta da solo**: blocco Paragrafo o blocco Shortcode, niente testo prima o dopo, uno
+  per paragrafo. Dentro elenchi, citazioni, tabelle, colonne o gruppi non diventa scheda.
+- **Solo `slug`**, minuscole, cifre e trattini. Le virgolette possono essere di qualunque tipo.
+- Piu' schede nello stesso articolo vanno bene, anche dello stesso corso.
+- **Slug sbagliato o corso non pubblicato = nessuna scheda e nessun avviso** per chi legge: il
+  marcatore sparisce. Percio' si controlla sempre con **Anteprima** prima di pubblicare. Se il corso
+  viene pubblicato dopo, la scheda compare da sola.
+- Se cambia lo slug di un corso, i marcatori che usano quello vecchio vanno aggiornati.
+
+Click: evento GA4 `course_card_click` con `course_id`, `course_slug`, `course_name`, `article_slug`,
+`cluster` (la **categoria** dell'articolo in WordPress) e `card_position` (1 = prima scheda). Parte
+solo con il consenso alle statistiche. Per leggerli nei rapporti vanno registrati una volta in GA4
+come dimensioni personalizzate (Amministrazione → Definizioni personalizzate).
+
+Codice: `src/features/blog/schede-corso.ts` (trova i marcatori), `src/features/catalog/scheda-blog.ts`
+(dati), `src/components/blog/scheda-corso.tsx` (grafica ed evento).
+
 ### Gli utenti
 
 | Ruolo | Chi | Puo' |
