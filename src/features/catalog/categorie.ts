@@ -13,6 +13,8 @@ export const CATEGORIE: Categoria[] = [
   { id: "manageriale", label: "Energia e sostenibilità", desc: "ESG, energia, carbon footprint, CBAM, LCA" },
   { id: "sociale", label: "Sociale", desc: "Parità di genere, SA8000, conciliazione vita-lavoro" },
   { id: "ai", label: "Intelligenza Artificiale", desc: "Claude AI, alfabetizzazione IA, skill e connettori" },
+  { id: "automotive", label: "Qualità e automotive", desc: "IATF 16949, EN 9100, Core Tools, Lean Six Sigma, strumenti della qualità" },
+  { id: "alimentare", label: "Sicurezza alimentare", desc: "FSSC 22000, BRCGS, IFS, HACCP, allergeni, tracciabilità" },
   { id: "mestieri", label: "Mestieri e professioni", desc: "Qualifiche tecniche e professionali" },
 ];
 
