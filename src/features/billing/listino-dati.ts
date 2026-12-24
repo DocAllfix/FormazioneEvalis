@@ -346,7 +346,7 @@ export const BUNDLES: BundleListino[] = [
   {
     slug: "master-auditor",
     title: "Master Auditor Evalis",
-    description: "Tutti i 10 percorsi Auditor e Lead Auditor della piattaforma, nell'edizione corrente di ogni norma.",
+    description: "I 10 percorsi Auditor e Lead Auditor sui sistemi di gestione principali: ISO 19011 e Lead Auditor ISO 9001, 14001, 45001, 22000, 50001, 39001, 37001, 27001 e 42001, nell'edizione corrente di ogni norma.",
     kind: "fixed",
     attivoCents: 399000,
     listinoCents: 499000,

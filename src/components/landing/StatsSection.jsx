@@ -1,11 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useInView } from "motion/react";
-
-const stats = [
-  { value: 15, suffix: "+", label: "Corsi" },
-  { value: 3, suffix: "", label: "Aree" },
-  { value: 100, suffix: "%", label: "Verificabile" },
-];
+import { CATEGORIE } from "@/features/catalog/categorie";
 
 function AnimatedNumber({ value, suffix, duration = 1.2 }) {
   const ref = useRef(null);
@@ -28,7 +23,16 @@ function AnimatedNumber({ value, suffix, duration = 1.2 }) {
   return <span ref={ref}>{display}{suffix}</span>;
 }
 
-export default function StatsSection() {
+// Numeri calcolati dal catalogo pubblicato (non scritti a mano): si aggiornano da soli a ogni corso nuovo.
+/** @param {{ corsi?: import("@/features/catalog/vetrina").VetrinaCourse[] }} props */
+export default function StatsSection({ corsi = [] }) {
+  if (corsi.length === 0) return null; // catalogo non leggibile: meglio nessun numero che un numero sbagliato
+  const aree = CATEGORIE.filter((cat) => corsi.some((c) => c.category === cat.id)).length;
+  const stats = [
+    { value: corsi.length, suffix: "", label: "Corsi" },
+    { value: aree, suffix: "", label: "Aree" },
+    { value: 100, suffix: "%", label: "Verificabile" },
+  ];
   return (
     <section className="w-full bg-near-black py-16 md:py-20">
       <div className="max-w-[1400px] mx-auto px-6 md:px-10">

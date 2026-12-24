@@ -28,7 +28,7 @@ export default function Home({ corsi = [], bundles = [], opinioni = [], mediaPia
       <SiteHeader />
       <main id="main-content" className="flex-1">
         <BentoHero />
-        <StatsSection />
+        <StatsSection corsi={corsi} />
         <ISOStrip />
         <CatalogSection corsi={corsi} />
         {bundles.length > 0 ? (
